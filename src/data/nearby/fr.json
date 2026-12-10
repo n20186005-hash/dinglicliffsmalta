@@ -1,0 +1,298 @@
+{
+  "chapel": [
+    "Chapelle Sainte-Marie-Madeleine",
+    "Chapelle au sommet d'une falaise",
+    "Découvrez la petite chapelle en pierre du côté intérieur de la route côtière. Sa façade simple et sa croix marquent une étape distincte sur le plateau de Dingli.",
+    "Commencez dans le village de Dingli et suivez l'approche de Triq Panoramika. Observez la porte et le calcaire taillé depuis le bord de la voie publique, puis continuez le long du côté intérieur de la route.",
+    "Encadrez la façade et le ciel depuis un sol ferme. Laissez le bord de la falaise bien en dehors de votre itinéraire.",
+    "Utilisez les bus 52 ou 56 jusqu'à Dingli, puis marchez jusqu'à la route côtière."
+  ],
+  "buskett": [
+    "Jardins Buskett",
+    "Forêt",
+    "La forêt située sous le palais de Verdala offre un changement par rapport au plateau calcaire exposé de Dingli. Suivez les sentiers existants pour constater le passage du terrain découvert aux arbres et à l'ombre de la vallée.",
+    "Commencez par l'accès au bois public. Parcourez les sentiers principaux sous la canopée, puis faites demi-tour à un carrefour dégagé pour éviter les terrains privés attenants.",
+    "Cherchez une trouée dans les arbres qui encadrent la vallée boisée sans quitter le chemin.",
+    "Approchez via Triq il-Buskett depuis Rabat ou Dingli et utilisez l'épingle de jardin pour l'approche finale."
+  ],
+  "verdala": [
+    "Palais Verdala",
+    "Palais historique",
+    "Le palais carré Renaissance et ses tours d'angle se dressent au-dessus de Buskett. Le palais sert de résidence d'été au président de Malte.",
+    "Visitez d'abord Buskett et admirez le palais perché depuis la forêt publique. Utilisez une vue plus large pour lire la relation entre le palais et la vallée en contrebas.",
+    "Une lentille plus longue d'un point de vue public ouvert sépare les tours de la limite des arbres.",
+    "Accédez aux jardins Buskett pour une approche publique du paysage environnant."
+  ],
+  "cart-ruts": [
+    "Ornières de chariot de Clapham Junction",
+    "Paysage archéologique",
+    "Des paires de canaux creusés dans le calcaire exposé traversent le plateau près de Buskett. Les rainures sont visibles en surface et leur fonction originelle reste controversée.",
+    "Partez de l'approche publique de Misraħ Għar il-Kbir et tracez une paire de canaux à travers le rocher. Restez à la surface et évitez les ouvertures des grottes.",
+    "La faible lumière latérale permet de distinguer plus facilement les canaux sculptés des fissures dans le calcaire.",
+    "Approchez-vous de Buskett par la route et vérifiez l'approche finale à pied avant de partir."
+  ],
+  "laferla-cross": [
+    "Croix de Laferla",
+    "Monument au sommet d'une colline",
+    "La croix au-dessus de Siġġiewi surplombe les terres agricoles situées en contrebas du plateau. L'approche en montée fait autant partie de la visite que le monument lui-même.",
+    "Commencez à Siġġiewi et suivez l'approche publique balisée en montée. Faites une pause sur un terrain plat en contrebas de la croix et descendez par le même itinéraire.",
+    "Incluez la croix et les champs dans un cadre large à partir d'une section réglée de l'approche.",
+    "Commencez à Siġġiewi et parcourez la dernière section en montée à la lumière du jour."
+  ],
+  "girgenti": [
+    "Palais Girgenti",
+    "Demeure historique",
+    "Le palais se trouve dans un domaine rural au-delà de Siġġiewi. Son emplacement au milieu de champs en terrasses confère à l'approche un caractère différent de celui du centre bâti de la ville.",
+    "Suivez la voie publique à travers Girgenti et observez le décor depuis un point d'arrêt sûr. Laissez les passerelles et les lecteurs privés dégagés.",
+    "Utilisez une lentille longue à partir d’un arrêt de route public si vous en avez une.",
+    "Utilisez l'épingle de la carte du palais pour identifier la voie publique et planifier le retour via Siġġiewi."
+  ],
+  "st-nicholas": [
+    "Église Saint-Nicolas",
+    "Église paroissiale",
+    "L'église paroissiale de Siġġiewi domine la place principale. Sa façade en pierre calcaire et ses tours font face à un espace civique à découvrir à pied.",
+    "Commencez du côté opposé de la place, puis traversez pour étudier l’entrée. Laissez la porte principale libre pendant les offices.",
+    "Le bord opposé de la place offre une vue plus large sur les tours.",
+    "Allez au centre de Siġġiewi et marchez jusqu'à Pjazza San Nikola."
+  ],
+  "st-pauls-catacombs": [
+    "Catacombes de Saint-Paul",
+    "Site archéologique",
+    "Des escaliers mènent à un réseau de chambres funéraires au-delà des murs de Mélite romaine. Recherchez différentes formes de tombes et des tables circulaires creusées dans la roche.",
+    "Commencez au centre d’accueil du Triq Sant’ Agata. Lisez le plan du site avant de descendre et choisissez les chambres en fonction de votre aisance avec les petits escaliers et passages.",
+    "Utilisez la zone d'entrée pour une photo extérieure et suivez les règles du site en sous-sol.",
+    "Prenez un bus pour Rabat et continuez à pied jusqu'au Triq Sant' Agata."
+  ],
+  "st-agathas-catacombs": [
+    "Catacombes de Sainte-Agathe",
+    "Crypte et catacombes",
+    "Ce complexe séparé de Rabat combine une crypte peinte associée à Sainte Agathe avec un réseau de sépultures taillées dans la roche.",
+    "Trouvez l'entrée Sainte-Agathe sur le Triq Sant'Agata et renseignez-vous sur la prochaine visite avant de planifier le reste de votre promenade à Rabat. La visite souterraine implique des escaliers et des espaces confinés.",
+    "Photographiez l'extérieur depuis le niveau de la rue et suivez les règles du guide à l'intérieur.",
+    "Traversez Rabat jusqu'au Triq Sant' Agata et utilisez le pin d'entrée Sainte-Agathe."
+  ],
+  "domvs-romana": [
+    "Domvs Romana",
+    "Maison-musée romaine",
+    "Le musée conserve des mosaïques provenant d'une maison romaine près de Mdina. Les sols et les objets domestiques contrastent utilement avec les chambres funéraires situées plus loin à Rabat.",
+    "Entrez par l'esplanade et commencez par le plan de la maison, puis observez les surfaces en mosaïque visibles depuis les allées désignées.",
+    "Recherchez les angles autorisés qui montrent la bordure complète de la mosaïque sans flash.",
+    "Utilisez les arrêts de bus de Rabat ou marchez depuis l'approche principale de Mdina jusqu'à l'esplanade du musée."
+  ],
+  "wignacourt-museum": [
+    "Musée de Wignacourt",
+    "Musée et grotte",
+    "Le musée relie une ancienne collégiale à la grotte Saint-Paul et aux passages souterrains. La collection à l'étage fait un deuxième arrêt après les espaces creusés dans la roche.",
+    "Commencez à l’accueil du musée et renseignez-vous sur l’ordre des visites au sous-sol et aux étages. Prévoyez du temps pour les anciens passages d'abris de guerre.",
+    "Utilisez l'extérieur et la cour pour les détails architecturaux où la photographie est autorisée.",
+    "Marchez jusqu'à la rue College, près de la basilique Saint-Paul, dans le centre de Rabat."
+  ],
+  "rabat-basilica": [
+    "Basilique Saint-Paul",
+    "Basilique",
+    "La basilique Saint-Paul de Rabat est le point d'ancrage de la place paroissiale et est associée à la tradition du séjour de Paul à Malte. L'église et le musée voisin ont des approches différentes pour les visiteurs.",
+    "Commencez par la place et lisez la façade de l'église de l'autre côté du pavé. Vérifiez les avis de service avant d'entrer et laissez le temps de trouver l'entrée du musée séparément.",
+    "De l’autre côté de la place, encadrez l’entrée et les tours ensemble.",
+    "Marchez jusqu'au centre de Rabat depuis les arrêts de bus près de Mdina."
+  ],
+  "mdina-gate": [
+    "Porte de Mdina",
+    "Porte de la ville",
+    "Le pont de pierre et la porte voûtée constituent la principale entrée dans la ville fortifiée. Les armoiries et la maçonnerie sont mieux visibles depuis l'approche à l'extérieur des murs.",
+    "Commencez à l'extérieur du pont, traversez l'arc, puis faites une pause sur la place Saint-Publius pour voir la relation entre la porte et le palais à côté.",
+    "Encadrez le pont et la porte du côté extérieur sans bloquer le passage à niveau très fréquenté.",
+    "Utilisez les arrêts de bus de Rabat desservant Mdina et approchez-vous à pied."
+  ],
+  "mdina-cathedral": [
+    "Cathédrale Saint-Paul",
+    "Cathédrale",
+    "La façade baroque de la cathédrale s'ouvre sur une place formelle au milieu de Mdina. Le trottoir et les œuvres d'art à l'intérieur complètent le musée de la cathédrale voisine.",
+    "Commencez sur la place, puis enregistrez-vous au musée de la cathédrale pour la visite combinée. Prévoir les services liturgiques lors du choix de l'ordre des deux visites.",
+    "L'autre côté de la Pjazza San Pawl offre une vue directe sur les tours jumelles.",
+    "Depuis la porte Mdina, suivez les voies principales jusqu'à Pjazza San Pawl."
+  ],
+  "natural-history-museum": [
+    "Muséum national d'histoire naturelle",
+    "Musée",
+    "Le Musée national d'histoire naturelle occupe le palais de Vilhena, juste à l'intérieur de la porte Mdina. Ses salles interprètent la géologie, les fossiles et la faune maltaises.",
+    "Franchissez le portail et entrez par la place Saint-Publius. Commencez par les expositions expliquant le calcaire de l'île avant d'explorer les collections d'espèces vivantes.",
+    "Reculez sur la place pour photographier l'entrée du palais et son encadrement architectural.",
+    "Descendez à Rabat pour Mdina et utilisez la porte principale à pied."
+  ],
+  "palazzo-falson": [
+    "Palais Falson",
+    "Maison-musée historique",
+    "Une collection d'objets rassemblés par Olof Gollcher remplit les pièces de cette maison historique. La séquence des intérieurs meublés est la principale raison de la visite.",
+    "Longez le Triq Villegaignon jusqu'à l'entrée. Récupérez l'audioguide, suivez les salles dans l'ordre et utilisez les informations de visite pour planifier les étapes et les règles d'âge.",
+    "Une vue depuis la rue étroite fait ressortir les détails autour de la porte.",
+    "Traversez la porte Mdina et suivez le Triq Villegaignon dans la ville."
+  ],
+  "carmelite-priory": [
+    "Prieuré des Carmélites",
+    "Église et prieuré",
+    "L’église des Carmélites de Mdina offre une vue rapprochée d’un espace de culte baroque situé dans le réseau de rues étroites de la ville.",
+    "Commencez par le Triq Villegaignon et identifiez l'entrée de l'église. Vérifiez les avis de service et les avis aux visiteurs avant d’entrer dans l’église ou dans les espaces du prieuré.",
+    "Sur rue, composez l’entrée sous un angle qui laisse le passage dégagé.",
+    "Longez le Triq Villegaignon depuis la porte principale."
+  ],
+  "greek-gate": [
+    "Porte grecque",
+    "Porte de la ville",
+    "La porte secondaire de Mdina donne une lecture plus tranquille des fortifications et une descente vers le fossé. Il s'agit d'une deuxième approche de la ville depuis l'entrée cérémonielle principale.",
+    "Commencez par la ruelle à l’intérieur, traversez le passage et revenez sur la relation entre la porte et le mur. Évitez de vous arrêter dans la partie la plus raide de l'approche.",
+    "Composez l'arc avec la maçonnerie attenante à partir du bord de la passerelle.",
+    "Marchez du côté de Mdina ou de Rabat et utilisez l’épingle de la porte grecque pour l’approche finale."
+  ],
+  "chadwick-lakes": [
+    "Lacs Chadwick",
+    "Vallée et réservoirs",
+    "De petits barrages interrompent le fond de la vallée et retiennent l'eau certaines parties de l'année. Même lors d'une visite à sec, les barrages expliquent comment la vallée capte le débit saisonnier.",
+    "Rejoignez la vallée depuis une approche publique et suivez le chemin jusqu'au premier barrage accessible. Faites demi-tour si des tronçons du chemin sont inondés ou boueux.",
+    "Admirez une vue latérale du barrage et du lit du ruisseau depuis le sentier aménagé.",
+    "Planifiez le dernier tronçon à pied et consultez le plan pour connaître l'entrée de la vallée qui correspond à votre sens de déplacement."
+  ],
+  "victoria-lines": [
+    "Lignes Victoria",
+    "Fortifications historiques",
+    "À Binġemma Gap, les lignes Victoria suivent l'escarpement naturel et profitent du changement d'altitude. Cette visite se concentre sur la brèche accessible près de Mġarr.",
+    "Commencez par une approche publique près de Binġemma Gap et utilisez le mur visible comme point de repère. Tenez-vous-en aux sections ouvertes et revenez par le même chemin si le chemin devient cassé ou envahi par la végétation.",
+    "Photographiez le mur qui traverse le paysage depuis un chemin public ferme.",
+    "Accédez spécifiquement à Binġemma Gap près de Mġarr pour éviter d'être envoyé vers une autre partie des lignes."
+  ],
+  "fomm-ir-rih": [
+    "Baie de Fomm ir-Riħ",
+    "Point de vue sur la baie",
+    "Des couches pliées et inclinées de roches côtières sont visibles autour de cette baie isolée à l'ouest de Baħrija. Le panorama vers la terre est la visite la plus simple.",
+    "Commencez à Baħrija et suivez les routes publiques en direction de la côte. Profitez de la baie depuis un point de vue sécurisé et évitez les descentes raides, surtout après la pluie.",
+    "Profitez d’une large vue sur le rivage depuis une position ferme à l’intérieur des terres.",
+    "Prenez le bus pour Baħrija ou organisez un trajet aller-retour, puis planifiez l'approche finale à pied."
+  ],
+  "skorba": [
+    "Site préhistorique de Skorba",
+    "Site préhistorique",
+    "Les murets et les dépôts fouillés à Skorba retracent plusieurs phases d'occupation préhistorique. Ce site du patrimoine mondial est compact et le plan au sol est essentiel à sa compréhension.",
+    "Lisez d’abord le matériel d’interprétation. Suivez le chemin d'observation désigné et comparez les lignes murales survivantes sans marcher dessus.",
+    "Utilisez une image large du chemin de visualisation marqué afin que les restes bas aient un contexte.",
+    "Dirigez-vous vers le côté Żebbiegħ de Mġarr et utilisez Triq Sant' Anna pour l'approche finale."
+  ],
+  "ta-hagrat": [
+    "Site mégalithique de Ta'Ħaġrat",
+    "Site préhistorique",
+    "Ta' Ħaġrat conserve de grands montants et l'entrée d'un complexe de temples préhistoriques au sein de Mġarr. Il appartient à la liste du patrimoine mondial de l'UNESCO de Malte.",
+    "Trouvez l'entrée du Triq San Pietru et commencez par l'interprétation de la porte principale. Comparez les plus petits vestiges attenants du chemin des visiteurs.",
+    "Encadrez les pierres verticales de la zone désignée, en gardant les visiteurs et les barrières dégagés.",
+    "Rendez-vous au centre de Mġarr et marchez jusqu'au Triq San Pietru."
+  ],
+  "gnejna-bay": [
+    "Baie de Nejna",
+    "Plage",
+    "Ġnejna est une baie de sable située au-dessous de la campagne de Mġarr. Des pentes et un promontoire entourent la plage, lui donnant un aspect différent des deux baies plus au nord.",
+    "Descendre par la route d'accès principale, puis longer le sable le long du rivage. Choisissez un point de demi-tour avant d’atteindre des rochers glissants ou des pentes érodées.",
+    "Du côté terre du sable, encadrez la baie et les pentes argileuses environnantes.",
+    "Approchez-vous de Mġarr sur Triq il-Ġnejna et laissez le temps pour le retour en montée."
+  ],
+  "ghajn-tuffieha-bay": [
+    "Baie de Għajn Tuffieħa",
+    "Plage",
+    "Également appelée Riviera Bay, cette plage de sable se trouve au pied d'un long escalier. L'approche supérieure regarde à travers la courbe de sable et les promontoires.",
+    "Commencez en haut des escaliers pour la vue. Descendez seulement si tout le monde peut faire la montée de retour, puis explorez la plage ouverte avant de remonter les mêmes marches.",
+    "Utilisez le palier public supérieur pour prendre une large photo de la baie.",
+    "Utilisez le terminus de bus Għajn Tuffieħa et marchez jusqu'aux escaliers indiqués pour Riviera Bay."
+  ],
+  "golden-bay": [
+    "Baie Dorée",
+    "Plage",
+    "Golden Bay s'ouvre à l'ouest vers la mer et possède un large littoral sablonneux. Son propre accès à la plage se trouve au nord de l'escalier menant à Riviera Bay.",
+    "Utilisez l'approche de Golden Bay, traversez sur le sable et marchez vers l'extrémité la plus calme tout en restant à l'écart des pentes rocheuses. Retour par l'accès principal.",
+    "Du côté terre de la plage, incluez la largeur du sable et la courbe de la baie.",
+    "Utilisez le terminus de bus Għajn Tuffieħa et suivez l'approche de la plage de Golden Bay."
+  ],
+  "ghajn-tuffieha-tower": [
+    "Tour Għajn Tuffieħa",
+    "Tour de guet côtière",
+    "La tour de guet en pierre occupe le promontoire entre deux plages exposées à l'ouest. Vu du public, sa forme montre à quel point les tours côtières commandaient des vues dégagées.",
+    "Montez depuis la zone publique au-dessus de Riviera Bay. Regardez à travers les deux baies depuis un terrain sûr et suivez le même itinéraire jusqu'à la route.",
+    "Utilisez l'approche signée pour encadrer la tour contre la mer sans vous déplacer vers le bord.",
+    "Descendez au terminus Għajn Tuffieħa et suivez le sentier du promontoire supérieur."
+  ],
+  "lippija-tower": [
+    "Tour Lippija",
+    "Tour de guet côtière",
+    "La tour Lippija surplombe Ġnejna depuis la crête, entourée de terrasses sur la mer et les fermes. Il s'agit d'un point de repère distinct de la tour surplombant la baie de Riviera.",
+    "Prévoyez une approche de jour du côté de Mġarr. Restez sur les voies publiques établies et profitez de la tour de l'extérieur, puis revenez par le même chemin.",
+    "Utilisez un cadre plus large depuis l'approche publique pour montrer comment la tour se trouve au-dessus de la baie.",
+    "Utilisez l’épingle de la tour Lippija depuis Mġarr et vérifiez l’itinéraire à pied avant de quitter la route."
+  ],
+  "mosta-rotunda": [
+    "Rotonde de Mosta",
+    "Basilique",
+    "L'église en forme de dôme de Mosta est construite sur un plan circulaire. L'intérieur central s'ouvre immédiatement au-delà de l'entrée et montre l'ampleur du dôme.",
+    "Commencez à l’extérieur pour voir le portique, puis utilisez l’entrée des visiteurs et levez les yeux depuis le centre si l’accès le permet. Laissez de la place aux fidèles.",
+    "De l’autre côté de la place, incluez le portique et le dôme dans le même cadre.",
+    "Utilisez les arrêts de bus du centre de Mosta et marchez jusqu'à la place de la Rotonde."
+  ],
+  "san-anton-gardens": [
+    "Jardins de San Antón",
+    "Jardins publics",
+    "Les jardins publics entourant le palais San Anton offrent des allées formelles, des fontaines et des zones ombragées. Le palais lui-même joue un rôle distinct en tant que résidence présidentielle.",
+    "Passez les portes du jardin public et suivez les allées principales autour des fontaines. Utilisez les bancs et les étendues ombragées pour une pause plus lente entre les visites de la ville.",
+    "Encadrez la fontaine ou une allée ombragée depuis l'allée principale.",
+    "Rendez-vous à Attard et utilisez l’épingle de la porte du jardin sur Triq Birbal pour la promenade finale."
+  ],
+  "ta-qali-park": [
+    "Parc national de Ta' Qali",
+    "Parc",
+    "Ce parc situé sur l'ancien aérodrome de Ta' Qali offre un espace pour une promenade et du temps en plein air entre les escales d'artisanat et d'aviation à proximité.",
+    "Utilisez l'entrée du parc pour une promenade aller-retour sur les sentiers publics. Choisissez un lieu de rendez-vous à la porte si votre groupe souhaite des distances de marche différentes.",
+    "Utilisez les sentiers ouverts pour encadrer les zones plantées ou la ligne d’horizon basse autour du parc.",
+    "Accédez au parc national de Ta' Qali et vérifiez la dernière promenade depuis l'arrêt de bus de Ta' Qali."
+  ],
+  "aviation-museum": [
+    "Musée de l'aviation de Malte",
+    "Musée",
+    "Les projets d'avions et de restauration dans les hangars relient le musée à l'ancien aérodrome. Regardez les cellules complètes ainsi que les pièces et outils autour des écrans.",
+    "Commencez à la réception et demandez quels hangars sont ouverts. Prévoyez le temps de vous promener autour du plus gros avion et de comparer la construction des différentes expositions.",
+    "Utilisez l'allée d'observation autorisée pour cadrer un avion entier avant de rechercher des détails en gros plan.",
+    "Dirigez-vous vers Ta' Qali et sélectionnez l'entrée du musée de l'aviation pour la promenade finale."
+  ],
+  "hagar-qim-mnajdra": [
+    "Parc archéologique de Hagar Qim et Mnajdra",
+    "Parc archéologique",
+    "Le parc relie deux complexes de temples préhistoriques sur le plateau et la pente de Qrendi. La promenade entre les sites abrités permet de distinguer facilement leurs différentes positions dans le paysage.",
+    "Commencez au centre d'accueil et visitez Ħaġar Qim avant de suivre le sentier du parc jusqu'à Mnajdra. Prévoyez du temps pour la montée du retour.",
+    "Depuis le chemin désigné, prenez une vue inclinée qui montre comment les gros blocs encadrent les entrées.",
+    "Accédez au centre d'accueil de Triq Ħaġar Qim, où l'entrée des deux complexes est organisée."
+  ],
+  "blue-grotto": [
+    "Grotte Bleue",
+    "Grottes marines",
+    "La Grotte Bleue fait partie d'un groupe de grottes marines situées sous la route côtière. Le belvédère supérieur et le départ du bateau à Wied iż-Żurrieq offrent deux perspectives distinctes.",
+    "Commencez au belvédère supérieur avec une vue sur l'arche naturelle. Descendez au départ des bateaux séparément si des bateaux sont en opération et que vous souhaitez une visite au niveau de l'eau.",
+    "Au point de vue supérieur public, encadrez l'arche avec suffisamment d'eau pour montrer la forme de l'entrée.",
+    "Choisissez le belvédère supérieur ou le port sur la carte selon la visite que vous souhaitez."
+  ],
+  "ghar-lapsi": [
+    "Ghar Lapsi",
+    "Crique rocheuse",
+    "La route se termine au-dessus d'une petite crique rocheuse et d'une cale de halage. La forme abritée de la crique contraste avec le littoral exposé qui l'entoure.",
+    "Suivez l'accès public jusqu'à la crique et marchez dans les zones situées au-dessus de la ligne de flottaison. Choisissez un terrain ferme et laissez de la place aux nageurs et aux plongeurs à l’entrée.",
+    "Depuis le dessus de la cale de halage, encadrez la crique dans son ensemble et évitez toute roche mouillée.",
+    "Approchez-vous de Siġġiewi sur Triq Għar Lapsi et planifiez le retour en montée."
+  ],
+  "ta-bistra": [
+    "Catacombes de Ta' Bistra",
+    "Site archéologique",
+    "Les chambres funéraires de Ta’ Bistra bordent une crête taillée dans la roche près de Mosta. La relation entre la paroi rocheuse et les entrées individuelles est plus facile à lire depuis l'extérieur des chambres.",
+    "Vérifiez l'avis d'accès actuel d'Heritage Malta avant de voyager, puis utilisez l'entrée visiteur spécifiée lorsque des visites sont disponibles.",
+    "Prenez toute photo extérieure depuis un espace public autorisé et gardez les entrées dégagées.",
+    "Utilisez le pin d’entrée Ta’ Bistra à l’extérieur du centre de Mosta."
+  ],
+  "roman-baths": [
+    "Bains romains Għajn Tuffieħa",
+    "Site archéologique",
+    "Les vestiges des thermes romains à l'intérieur des terres de Għajn Tuffieħa illustrent un chapitre différent de la région par rapport aux plages voisines. Les espaces et les surfaces survivants reflètent la disposition d'un complexe thermal.",
+    "Vérifiez Heritage Malta pour y accéder avant de voyager. Utilisez l’épingle du site archéologique et suivez les instructions de l’opérateur pour toute visite programmée.",
+    "Photographie des zones spécifiées par l'opérateur lorsque les visites sont disponibles.",
+    "Naviguez jusqu'aux thermes romains à l'intérieur des terres, en suivant les instructions de l'opérateur pour l'approche finale."
+  ]
+}

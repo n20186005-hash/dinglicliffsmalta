@@ -1,3 +1,7 @@
+import Link from 'next/link';
+import { notFound } from 'next/navigation';
+import { isNearbyLocale, nearbyLabels } from '@/lib/nearby';
+import { nearbyLinkClass } from '@/components/NearbyGuide';
 import { setRequestLocale } from 'next-intl/server';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
@@ -21,6 +25,7 @@ export default async function HomePage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  if (!isNearbyLocale(locale)) notFound();
   setRequestLocale(locale);
 
   return (
@@ -39,6 +44,11 @@ export default async function HomePage({
         <Gallery />
         <Reviews />
         <MapEmbed />
+        <div className="section-padding [background:var(--bg-secondary)]">
+          <div className="mx-auto max-w-5xl">
+            <Link className={nearbyLinkClass} href={`/${locale}/nearby`}>{nearbyLabels(locale).nearby}</Link>
+          </div>
+        </div>
       </main>
       <Footer />
       <AttractionJsonLd locale={locale} />
