@@ -8,7 +8,17 @@
     "source": "https://www.publictransport.com.mt/goaroundmaltabybus/dingli/",
     "official": true,
     "photo": "https://commons.wikimedia.org/wiki/File:Chapel_of_Mary_Magdalene_in_Dingli%2C_Malta.jpg",
-    "mapQuery": "St Mary Magdalene Chapel, Triq Panoramika, Dingli, Malta"
+    "mapQuery": "St Mary Magdalene Chapel, Triq Panoramika, Dingli, Malta",
+    "operator": "Dingli Parish",
+    "operatorRole": "parish",
+    "operatorSource": "https://tvmnews.mt/en/news/feast-of-mary-magdalene-at-chapel-on-dingli-cliffs/",
+    "googleRating": {
+      "score": 4.4,
+      "count": 245,
+      "date": "2026-12-11",
+      "listing": "St. Mary Magdalene Chapel",
+      "cid": "11474233687333915894"
+    }
   },
   {
     "slug": "buskett",
@@ -19,7 +29,14 @@
     "source": "https://ambjentmalta.gov.mt/what-we-do/managed-sites/buskett-woodland/",
     "official": true,
     "photo": "https://commons.wikimedia.org/wiki/File:BuskettGardens.jpg",
-    "operator": "Ambjent Malta"
+    "operator": "Ambjent Malta",
+    "googleRating": {
+      "score": 4.6,
+      "count": 235,
+      "date": "2026-12-11",
+      "listing": "Buskett Woodlands",
+      "cid": "5578024340864970679"
+    }
   },
   {
     "slug": "verdala",
@@ -40,7 +57,17 @@
     "access": "outdoor",
     "source": "https://en.wikipedia.org/wiki/Clapham_Junction_(Malta)",
     "official": false,
-    "photo": "https://commons.wikimedia.org/wiki/File:Misrah_Ghar_il-Kbir_5.jpg"
+    "photo": "https://commons.wikimedia.org/wiki/File:Misrah_Ghar_il-Kbir_5.jpg",
+    "operator": "Malta Planning Authority",
+    "operatorRole": "protection",
+    "operatorSource": "https://www.maltatoday.com.mt/environment/environment/121442/pa_turns_down_request_to_deschedule_area_of_archaeological_importance_in_siiewi_",
+    "googleRating": {
+      "score": 4.3,
+      "count": 579,
+      "date": "2026-12-11",
+      "listing": "Clapham Junction cart ruts",
+      "cid": "3794859139932087370"
+    }
   },
   {
     "slug": "laferla-cross",
@@ -50,7 +77,17 @@
     "access": "outdoor",
     "source": "https://en.wikipedia.org/wiki/Laferla_Cross",
     "official": false,
-    "photo": "https://commons.wikimedia.org/wiki/File:LaFerlaCrossPix006.jpg"
+    "photo": "https://commons.wikimedia.org/wiki/File:LaFerlaCrossPix006.jpg",
+    "operator": "Siġġiewi Local Council",
+    "operatorRole": "maintenance",
+    "operatorSource": "https://siggiewilc.gov.mt/wp-content/uploads/2025/05/skeda-ta-pagamenti-472.pdf#page=1",
+    "googleRating": {
+      "score": 4.6,
+      "count": 67,
+      "date": "2026-12-11",
+      "listing": "Laferla Cross",
+      "cid": "18383830065893519734"
+    }
   },
   {
     "slug": "girgenti",
@@ -60,7 +97,10 @@
     "access": "exterior",
     "source": "https://en.wikipedia.org/wiki/Girgenti_Palace",
     "official": false,
-    "photo": "https://commons.wikimedia.org/wiki/File:Il-Palazz_tal-Girgenti_-_panoramio_%281%29.jpg"
+    "photo": "https://commons.wikimedia.org/wiki/File:Il-Palazz_tal-Girgenti_-_panoramio_%281%29.jpg",
+    "operator": "Prime Minister of Malta",
+    "operatorRole": "residence",
+    "operatorSource": "https://standardscommissioner.mt/wp-content/uploads/Commissioner-for-Standards-case-report-K019-EN.pdf#page=5"
   },
   {
     "slug": "st-nicholas",
@@ -71,7 +111,14 @@
     "source": "https://church.mt/parishes/",
     "official": true,
     "photo": "https://commons.wikimedia.org/wiki/File:Parish_Church_of_St_Nicholas_of_Bari_02.jpg",
-    "operator": "Siġġiewi Parish"
+    "operator": "Siġġiewi Parish",
+    "googleRating": {
+      "score": 4.8,
+      "count": 302,
+      "date": "2026-12-11",
+      "listing": "Siġġiewi Church Of St Nicholas",
+      "cid": "14589007667448928602"
+    }
   },
   {
     "slug": "st-pauls-catacombs",
@@ -82,7 +129,14 @@
     "source": "https://heritagemalta.mt/opening-hours/",
     "official": true,
     "photo": "https://heritagemalta.mt/news/st-pauls-catacombs-awarded-european-heritage-label-in-landmark-recognition-for-malta/",
-    "operator": "Heritage Malta"
+    "operator": "Heritage Malta",
+    "googleRating": {
+      "score": 4.3,
+      "count": 12936,
+      "date": "2026-12-11",
+      "listing": "St Paul’s Catacombs",
+      "cid": "5943911172334018688"
+    }
   },
   {
     "slug": "st-agathas-catacombs",
@@ -104,7 +158,14 @@
     "source": "https://heritagemalta.mt/opening-hours/",
     "official": true,
     "photo": "https://commons.wikimedia.org/wiki/File:Sudika_Rabat_Domus_Romana.jpg",
-    "operator": "Heritage Malta"
+    "operator": "Heritage Malta",
+    "googleRating": {
+      "score": 4.2,
+      "count": 1916,
+      "date": "2026-12-11",
+      "listing": "Domvs Romana",
+      "cid": "11891120858972676985"
+    }
   },
   {
     "slug": "wignacourt-museum",
@@ -115,7 +176,14 @@
     "source": "https://www.wignacourtmuseum.com/",
     "official": true,
     "photo": "https://commons.wikimedia.org/wiki/File:Wignacourt_museum.jpeg",
-    "operator": "Wignacourt Museum"
+    "operator": "Wignacourt Museum",
+    "googleRating": {
+      "score": 4.5,
+      "count": 534,
+      "date": "2026-12-11",
+      "listing": "The Wignacourt Museum",
+      "cid": "4394996655216669257"
+    }
   },
   {
     "slug": "rabat-basilica",
@@ -126,7 +194,14 @@
     "source": "https://church.mt/parishes/",
     "official": true,
     "photo": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_San_Pablo%2C_Rabat%2C_isla_de_Malta%2C_Malta%2C_2021-08-25%2C_DD_167.jpg",
-    "operator": "Rabat Parish"
+    "operator": "Rabat Parish",
+    "googleRating": {
+      "score": 4.7,
+      "count": 1521,
+      "date": "2026-12-11",
+      "listing": "Kolleġġjata u Proto-Parroċċa ta' San Pawl",
+      "cid": "7401761194795263089"
+    }
   },
   {
     "slug": "mdina-gate",
@@ -136,7 +211,17 @@
     "access": "outdoor",
     "source": "https://en.wikipedia.org/wiki/Mdina_Gate",
     "official": false,
-    "photo": "https://commons.wikimedia.org/wiki/File:Malta_Mdina_BW_2011-10-05_13-41-26.JPG"
+    "photo": "https://commons.wikimedia.org/wiki/File:Malta_Mdina_BW_2011-10-05_13-41-26.JPG",
+    "operator": "Restoration and Preservation Department",
+    "operatorRole": "restoration",
+    "operatorSource": "https://www.parlament.mt/media/136315/06095.pdf#page=3",
+    "googleRating": {
+      "score": 4.8,
+      "count": 47578,
+      "date": "2026-12-11",
+      "listing": "Mdina Gate",
+      "cid": "7609753842025461737"
+    }
   },
   {
     "slug": "mdina-cathedral",
@@ -147,7 +232,14 @@
     "source": "https://museum.metropolitanchapter.com/opening-hours-tickets/visitor-information/",
     "official": true,
     "photo": "https://culture-malta.org/mdina-cathedral-2/",
-    "operator": "Metropolitan Chapter of Malta"
+    "operator": "Metropolitan Chapter of Malta",
+    "googleRating": {
+      "score": 4.6,
+      "count": 3283,
+      "date": "2026-12-11",
+      "listing": "St. Paul's Cathedral",
+      "cid": "8519634896014035114"
+    }
   },
   {
     "slug": "natural-history-museum",
@@ -158,7 +250,14 @@
     "source": "https://heritagemalta.mt/opening-hours/",
     "official": true,
     "photo": "https://guiademalta.com/museos-mdina",
-    "operator": "Heritage Malta"
+    "operator": "Heritage Malta",
+    "googleRating": {
+      "score": 3.6,
+      "count": 470,
+      "date": "2026-12-11",
+      "listing": "National Museum Of Natural History",
+      "cid": "17764678840851140487"
+    }
   },
   {
     "slug": "palazzo-falson",
@@ -169,7 +268,14 @@
     "source": "https://www.palazzofalson.com/palazzo-falson-plan-your-visit",
     "official": true,
     "photo": "https://commons.wikimedia.org/wiki/File:Palazzo_in_historical_Mdina.jpg",
-    "operator": "Fondazzjoni Patrimonju Malti"
+    "operator": "Fondazzjoni Patrimonju Malti",
+    "googleRating": {
+      "score": 4.6,
+      "count": 804,
+      "date": "2026-12-11",
+      "listing": "Palazzo Falson",
+      "cid": "14269338287403351644"
+    }
   },
   {
     "slug": "carmelite-priory",
@@ -179,7 +285,17 @@
     "access": "worship",
     "source": "https://en.wikipedia.org/wiki/Carmelite_Church,_Mdina",
     "official": false,
-    "photo": "https://emalta.com/churches/Annunciation-our-Lady-Mdina.html"
+    "photo": "https://emalta.com/churches/Annunciation-our-Lady-Mdina.html",
+    "operator": "Order of Carmelites",
+    "operatorRole": "operator",
+    "operatorSource": "https://www.carmelitepriory.org/",
+    "googleRating": {
+      "score": 4.8,
+      "count": 108,
+      "date": "2026-12-11",
+      "listing": "Carmelite Priory",
+      "cid": "3115285455353827319"
+    }
   },
   {
     "slug": "greek-gate",
@@ -189,7 +305,10 @@
     "access": "outdoor",
     "source": "https://en.wikipedia.org/wiki/Greek_Gate,_Mdina",
     "official": false,
-    "photo": "https://wikimapia.org/3811910/Greeks-Gate"
+    "photo": "https://wikimapia.org/3811910/Greeks-Gate",
+    "operator": "Restoration and Preservation Department",
+    "operatorRole": "restoration",
+    "operatorSource": "https://www.gov.mt/en/Government/DOI/Press%20Releases/Pages/2023/07/18/pr231130en.aspx"
   },
   {
     "slug": "chadwick-lakes",
@@ -200,7 +319,14 @@
     "source": "https://chadwicklakes.mt/contact/",
     "official": true,
     "photo": "https://commons.wikimedia.org/wiki/File:Malta_-_Rabat_-_Wied_il-Qlejgha_-_Chadwick_Lakes_05_ies.jpg",
-    "operator": "Energy and Water Agency"
+    "operator": "Energy and Water Agency",
+    "googleRating": {
+      "score": 4.2,
+      "count": 32,
+      "date": "2026-12-11",
+      "listing": "Chadwick Lakes",
+      "cid": "18096703513653999723"
+    }
   },
   {
     "slug": "victoria-lines",
@@ -211,7 +337,10 @@
     "source": "https://en.wikipedia.org/wiki/Victoria_Lines",
     "official": false,
     "photo": "https://commons.wikimedia.org/wiki/File:Victoria_Lines_Malta_1.jpg",
-    "mapQuery": "Victoria Lines Binġemma Gap, Mġarr, Malta"
+    "mapQuery": "Victoria Lines Binġemma Gap, Mġarr, Malta",
+    "operator": "Malta Tourism Authority",
+    "operatorRole": "plan",
+    "operatorSource": "https://www.etenders.gov.mt/epps/notices/viewPublishedContractNotice.do?documentId=12664058&extId=f5669e24-71a6-4e1e-bc5f-715ef4ec3d38&isNational=false&lang=en&noticeId=12664040&noticeType=29&resourceId=11721968"
   },
   {
     "slug": "fomm-ir-rih",
@@ -221,7 +350,10 @@
     "access": "outdoor",
     "source": "https://en.wikipedia.org/wiki/Fomm_ir-Ri%C4%A7",
     "official": false,
-    "photo": "https://commons.wikimedia.org/wiki/File:Fomm_ir-Ri%C4%A7_Bay_from_Ras_ir-Ra%C4%A7eb_%2812523862915%29.jpg"
+    "photo": "https://commons.wikimedia.org/wiki/File:Fomm_ir-Ri%C4%A7_Bay_from_Ras_ir-Ra%C4%A7eb_%2812523862915%29.jpg",
+    "operator": "Environment and Resources Authority",
+    "operatorRole": "protection",
+    "operatorSource": "https://era.org.mt/wp-content/uploads/2019/05/Rdumijiet_Ramla_ta_GhajnTuffieha_sax-Xaqqa_ManagementPlan.pdf"
   },
   {
     "slug": "skorba",
@@ -232,7 +364,14 @@
     "source": "https://heritagemalta.mt/explore/skorba-temples/",
     "official": true,
     "photo": "https://commons.wikimedia.org/wiki/File:Skorba1.jpg",
-    "operator": "Heritage Malta"
+    "operator": "Heritage Malta",
+    "googleRating": {
+      "score": 3.8,
+      "count": 644,
+      "date": "2026-12-11",
+      "listing": "Skorba Prehistoric Site",
+      "cid": "10154540436037016276"
+    }
   },
   {
     "slug": "ta-hagrat",
@@ -243,7 +382,14 @@
     "source": "https://heritagemalta.mt/explore/ta-hagrat-temples/",
     "official": true,
     "photo": "https://commons.wikimedia.org/wiki/File:Ta%27Hagrat2.jpg",
-    "operator": "Heritage Malta"
+    "operator": "Heritage Malta",
+    "googleRating": {
+      "score": 3.9,
+      "count": 671,
+      "date": "2026-12-11",
+      "listing": "Ta' Ħaġrat Temples",
+      "cid": "6623005109085861731"
+    }
   },
   {
     "slug": "gnejna-bay",
@@ -253,7 +399,17 @@
     "access": "outdoor",
     "source": "https://en.wikipedia.org/wiki/%C4%A0nejna_Bay",
     "official": false,
-    "photo": "https://commons.wikimedia.org/wiki/File:Gnejna_3151.jpg"
+    "photo": "https://commons.wikimedia.org/wiki/File:Gnejna_3151.jpg",
+    "operator": "Mġarr Local Council",
+    "operatorRole": "operator",
+    "operatorSource": "https://era.org.mt/wp-content/uploads/2021/06/PA03858_20-PDS.pdf#page=11",
+    "googleRating": {
+      "score": 4.5,
+      "count": 488,
+      "date": "2026-12-11",
+      "listing": "Ġnejna Bay",
+      "cid": "4857349381088112558"
+    }
   },
   {
     "slug": "ghajn-tuffieha-bay",
@@ -264,7 +420,17 @@
     "source": "https://en.wikipedia.org/wiki/G%C4%A7ajn_Tuffie%C4%A7a",
     "official": false,
     "photo": "https://commons.wikimedia.org/wiki/File:Tuffieha_Bay_Malta.jpg",
-    "mapQuery": "Riviera Beach Għajn Tuffieħa, Malta"
+    "mapQuery": "Riviera Beach Għajn Tuffieħa, Malta",
+    "operator": "Gaia Foundation",
+    "operatorRole": "operator",
+    "operatorSource": "https://blueflagmalta.org/awarded-beaches/ghajn-tuffieha-bay-mgarr",
+    "googleRating": {
+      "score": 4.6,
+      "count": 1530,
+      "date": "2026-12-11",
+      "listing": "Riviera Beach",
+      "cid": "516968802120237521"
+    }
   },
   {
     "slug": "golden-bay",
@@ -274,7 +440,17 @@
     "access": "outdoor",
     "source": "https://en.wikipedia.org/wiki/Golden_Bay,_Malta",
     "official": false,
-    "photo": "https://commons.wikimedia.org/wiki/File:Golden_Bay_-_panoramio.jpg"
+    "photo": "https://commons.wikimedia.org/wiki/File:Golden_Bay_-_panoramio.jpg",
+    "operator": "Malta Tourism Authority",
+    "operatorRole": "operator",
+    "operatorSource": "https://blueflagmalta.org/awarded-beaches/golden-bay-mellieha",
+    "googleRating": {
+      "score": 4.3,
+      "count": 17068,
+      "date": "2026-12-11",
+      "listing": "Golden Bay",
+      "cid": "11309509360987420450"
+    }
   },
   {
     "slug": "ghajn-tuffieha-tower",
@@ -284,7 +460,17 @@
     "access": "exterior",
     "source": "https://en.wikipedia.org/wiki/G%C4%A7ajn_Tuffie%C4%A7a_Tower",
     "official": false,
-    "photo": "https://commons.wikimedia.org/wiki/File:Malta_-_Mgarr_-_Triq_Ghajn_Tuffieha_-_Ghajn_Tuffieha_Tower_08_ies.jpg"
+    "photo": "https://commons.wikimedia.org/wiki/File:Malta_-_Mgarr_-_Triq_Ghajn_Tuffieha_-_Ghajn_Tuffieha_Tower_08_ies.jpg",
+    "operator": "Restoration and Preservation Department",
+    "operatorRole": "restoration",
+    "operatorSource": "https://www.parlament.mt/media/136315/06095.pdf#page=8",
+    "googleRating": {
+      "score": 4.7,
+      "count": 508,
+      "date": "2026-12-11",
+      "listing": "Torri ta' Għajn Tuffieħa",
+      "cid": "16030448984677327435"
+    }
   },
   {
     "slug": "lippija-tower",
@@ -294,7 +480,10 @@
     "access": "exterior",
     "source": "https://en.wikipedia.org/wiki/Lippija_Tower",
     "official": false,
-    "photo": "https://commons.wikimedia.org/wiki/File:Lippija_Tower_Overlooking_Gnejna_Bay.jpg"
+    "photo": "https://commons.wikimedia.org/wiki/File:Lippija_Tower_Overlooking_Gnejna_Bay.jpg",
+    "operator": "Government of Malta",
+    "operatorRole": "owner",
+    "operatorSource": "https://schmalta.mt/wp-content/uploads/2023/08/DC-00058.pdf#page=1"
   },
   {
     "slug": "mosta-rotunda",
@@ -305,7 +494,14 @@
     "source": "https://mostachurch.com/",
     "official": true,
     "photo": "https://commons.wikimedia.org/wiki/File:Malta_-_Mosta_-_Triq_il-Kbira_%2B_Rotunda_01_ies.jpg",
-    "operator": "Mosta Parish"
+    "operator": "Mosta Parish",
+    "googleRating": {
+      "score": 4.7,
+      "count": 15480,
+      "date": "2026-12-11",
+      "listing": "Mosta Rotunda",
+      "cid": "11706589281979536603"
+    }
   },
   {
     "slug": "san-anton-gardens",
@@ -316,7 +512,14 @@
     "source": "https://ambjentmalta.gov.mt/what-we-do/managed-sites/san-anton-gardens/",
     "official": true,
     "photo": "https://ambjentmalta.gov.mt/what-we-do/managed-sites/san-anton-gardens/",
-    "operator": "Ambjent Malta"
+    "operator": "Ambjent Malta",
+    "googleRating": {
+      "score": 4.5,
+      "count": 7924,
+      "date": "2026-12-11",
+      "listing": "Il-Ġnien ta' Sant Anton",
+      "cid": "557069740392363972"
+    }
   },
   {
     "slug": "ta-qali-park",
@@ -326,7 +529,17 @@
     "access": "outdoor",
     "source": "https://en.wikipedia.org/wiki/Ta%27_Qali_National_Park",
     "official": false,
-    "photo": "https://commons.wikimedia.org/wiki/File:Malta_-_Attard_-_Ta%27_Qali_National_Park_28_ies.jpg"
+    "photo": "https://commons.wikimedia.org/wiki/File:Malta_-_Attard_-_Ta%27_Qali_National_Park_28_ies.jpg",
+    "operator": "Ta’ Qali National Park Unit",
+    "operatorRole": "operator",
+    "operatorSource": "https://legislation.mt/getpdf/6996d7470831ed1f38f607e8#page=43",
+    "googleRating": {
+      "score": 4.5,
+      "count": 6450,
+      "date": "2026-12-11",
+      "listing": "Ta' Qali National Park",
+      "cid": "8002533690229195830"
+    }
   },
   {
     "slug": "aviation-museum",
@@ -337,7 +550,14 @@
     "source": "https://www.maltaaviationmuseum.com/",
     "official": true,
     "photo": "https://commons.wikimedia.org/wiki/File:Malta_Aviation_Museum_240915_Hurricane_Z3055_02.jpg",
-    "operator": "Malta Aviation Museum Foundation"
+    "operator": "Malta Aviation Museum Foundation",
+    "googleRating": {
+      "score": 4.4,
+      "count": 1875,
+      "date": "2026-12-11",
+      "listing": "Malta Aviation Museum",
+      "cid": "15621788687234029009"
+    }
   },
   {
     "slug": "hagar-qim-mnajdra",
@@ -349,7 +569,14 @@
     "official": true,
     "photo": "https://commons.wikimedia.org/wiki/File:Facade_Hagar_Qim.jpg",
     "operator": "Heritage Malta",
-    "mapQuery": "Ħaġar Qim and Mnajdra Visitor Centre, Qrendi, Malta"
+    "mapQuery": "Ħaġar Qim and Mnajdra Visitor Centre, Qrendi, Malta",
+    "googleRating": {
+      "score": 4.6,
+      "count": 8999,
+      "date": "2026-12-11",
+      "listing": "Ħaġar Qim Archaeological Site",
+      "cid": "4331738857626706315"
+    }
   },
   {
     "slug": "blue-grotto",
@@ -359,7 +586,10 @@
     "access": "boats",
     "source": "https://en.wikipedia.org/wiki/Blue_Grotto_(Malta)",
     "official": false,
-    "photo": "https://commons.wikimedia.org/wiki/File:Blue_Grotto_Malta.jpg"
+    "photo": "https://commons.wikimedia.org/wiki/File:Blue_Grotto_Malta.jpg",
+    "operator": "Blue Grotto Malta Boat Service",
+    "operatorRole": "boat",
+    "operatorSource": "https://www.bluegrottomalta.com.mt/contact-us"
   },
   {
     "slug": "ghar-lapsi",
@@ -369,7 +599,17 @@
     "access": "outdoor",
     "source": "https://en.wikipedia.org/wiki/G%C4%A7ar_Lapsi",
     "official": false,
-    "photo": "https://commons.wikimedia.org/wiki/File:Ghar_Lapsi%2C_isla_de_Malta%2C_Malta%2C_2021-08-21%2C_DD_60-68_HDR_PAN.jpg"
+    "photo": "https://commons.wikimedia.org/wiki/File:Ghar_Lapsi%2C_isla_de_Malta%2C_Malta%2C_2021-08-21%2C_DD_60-68_HDR_PAN.jpg",
+    "operator": "Public Works Department",
+    "operatorRole": "restoration",
+    "operatorSource": "https://www.gov.mt/en/Government/DOI/Press%20Releases/Pages/2026/03/13/PR260417en.aspx",
+    "googleRating": {
+      "score": 4.5,
+      "count": 587,
+      "date": "2026-12-11",
+      "listing": "Għar Lapsi",
+      "cid": "8995186836633871320"
+    }
   },
   {
     "slug": "ta-bistra",
@@ -380,7 +620,14 @@
     "source": "https://heritagemalta.mt/whats-on/ta-bistra-catacombs-monthly-openings/",
     "official": true,
     "photo": "https://heritagemalta.mt/whats-on/ta-bistra-catacombs-monthly-openings/",
-    "operator": "Heritage Malta"
+    "operator": "Heritage Malta",
+    "googleRating": {
+      "score": 4,
+      "count": 198,
+      "date": "2026-12-11",
+      "listing": "Ta' Bistra Catacombs",
+      "cid": "9868159308745407745"
+    }
   },
   {
     "slug": "roman-baths",
@@ -391,6 +638,13 @@
     "source": "https://heritagemalta.mt/explore/",
     "official": true,
     "photo": "https://commons.wikimedia.org/wiki/File:Malta_-_Mgarr_-_Triq_Ghajn_Tuffieha_-_Roman_Baths_10_ies.jpg",
-    "operator": "Heritage Malta"
+    "operator": "Heritage Malta",
+    "googleRating": {
+      "score": 1.8,
+      "count": 5,
+      "date": "2026-12-11",
+      "listing": "Għajn Tuffieħa Roman Baths",
+      "cid": "11338820938688316118"
+    }
   }
 ]

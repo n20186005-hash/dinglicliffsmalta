@@ -1,6 +1,7 @@
 import { routing, type Locale } from '@/i18n/routing';
 import records from '@/data/nearby/places.json';
 import labels from '@/data/nearby/labels.json';
+import operatorNames from '@/data/nearby/operator-names.json';
 import en from '@/data/nearby/en.json';
 import zh from '@/data/nearby/zh.json';
 import mt from '@/data/nearby/mt.json';
@@ -22,6 +23,15 @@ type Attraction = {
   source: string;
   official: boolean;
   operator?: string;
+  operatorRole?: 'operator' | 'parish' | 'protection' | 'maintenance' | 'residence' | 'restoration' | 'plan' | 'owner' | 'boat';
+  operatorSource?: string;
+  googleRating?: {
+    score: number;
+    count: number;
+    date: string;
+    listing: string;
+    cid: string;
+  };
   photo?: string;
   mapQuery?: string;
 };
@@ -42,7 +52,19 @@ export function nearbyLabels(locale: Locale) {
 export function describeAttraction(place: Attraction, locale: Locale) {
   const [name, type, introduction, route, photoTip, transport] = translations[locale][place.slug];
   const query = encodeURIComponent(place.mapQuery ?? `${place.name}, ${place.town}, Malta`);
+  const rating = place.googleRating;
+  const operator = place.operator && (locale === 'en'
+    ? place.operator
+    : (operatorNames[locale] as Record<string, string>)[place.operator]);
   return {
+    operator,
+    rating: rating && {
+      ...rating,
+      url: `https://www.google.com/maps?cid=${rating.cid}`,
+      scoreText: new Intl.NumberFormat(locale, { maximumFractionDigits: 1 }).format(rating.score),
+      countText: new Intl.NumberFormat(locale).format(rating.count),
+      dateText: new Intl.DateTimeFormat(locale, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(rating.date)),
+    },
     name, type, introduction, route, photoTip, transport,
     map: `https://www.google.com/maps/search/?api=1&query=${query}`,
   };

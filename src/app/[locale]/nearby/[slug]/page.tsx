@@ -86,7 +86,12 @@ export default async function AttractionPage({ params }: Props) {
           <dl className="grid gap-4 sm:grid-cols-2">
             <div><dt className="font-semibold">{t.place}</dt><dd>{address}</dd></div>
             <div><dt className="font-semibold">{t.type}</dt><dd>{guide.type}</dd></div>
-            {place.operator && <div><dt className="font-semibold">{t.operator}</dt><dd><a className={nearbyLinkClass} href={place.source}>{place.operator}</a></dd></div>}
+            {guide.operator && (
+              <div>
+                <dt className="font-semibold">{t[place.operatorRole ?? 'operator']}</dt>
+                <dd><a className={nearbyLinkClass} href={place.operatorSource ?? place.source}>{guide.operator}</a></dd>
+              </div>
+            )}
           </dl>
           <div className="mt-6 space-y-4">
             <div><h3 className="font-semibold">{t.hours}</h3><p>{hours}</p></div>
@@ -108,7 +113,19 @@ export default async function AttractionPage({ params }: Props) {
         <GuideSection title={t.stayTitle}><p>{t.stay}</p></GuideSection>
         <GuideSection title={t.reviews}>
           <p>{t.reviewsTip}</p>
-          <a className={nearbyLinkClass} href={guide.map}>{t.rating}</a>
+          {guide.rating ? (
+            <div className="mt-3 space-y-1">
+              <p className="font-semibold">{guide.rating.scoreText}/5 · {guide.rating.countText} {t.reviewCount}</p>
+              <p>
+                <a className={nearbyLinkClass} href={guide.rating.url}>{t.googleMaps} · {guide.rating.listing}</a>
+              </p>
+              <p className="text-sm [color:var(--text-muted)]">
+                {t.ratingDate} <time dateTime={guide.rating.date}>{guide.rating.dateText}</time>
+              </p>
+            </div>
+          ) : (
+            <a className={nearbyLinkClass} href={guide.map}>{t.rating}</a>
+          )}
         </GuideSection>
         <GuideSection title={t.faq}>
           <div className="space-y-4">

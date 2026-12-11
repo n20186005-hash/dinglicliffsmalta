@@ -41,7 +41,18 @@
     "stayTitle": "Where to stay",
     "notices": "Photography and access",
     "noticesText": "Keep to marked or publicly accessible areas, follow local signs and leave entrances free.",
-    "reviewsTip": "Look for the latest access comments before you set out."
+    "reviewsTip": "Look for the latest access comments before you set out.",
+    "parish": "Parish responsible for services",
+    "protection": "Heritage or environmental protection",
+    "maintenance": "Public-area upkeep",
+    "residence": "Official residence of",
+    "restoration": "Restoration authority",
+    "plan": "Conservation planning",
+    "owner": "Owner",
+    "boat": "Boat service operator",
+    "googleMaps": "Google Maps",
+    "reviewCount": "Reviews",
+    "ratingDate": "Checked on"
   },
   "zh": {
     "nearby": "附近景点",
@@ -85,7 +96,18 @@
     "stayTitle": "住宿建议",
     "notices": "摄影和访问",
     "noticesText": "留在有标记或公共可进入的区域，遵循当地标志并保持入口畅通。",
-    "reviewsTip": "出发前查找最新的访问评论。"
+    "reviewsTip": "出发前查找最新的访问评论。",
+    "parish": "宗教活动负责堂区",
+    "protection": "文物或环境保护机构",
+    "maintenance": "公共区域维护",
+    "residence": "官邸使用方",
+    "restoration": "修缮负责机构",
+    "plan": "保护规划负责机构",
+    "owner": "业主",
+    "boat": "游船运营方",
+    "googleMaps": "Google 地图",
+    "reviewCount": "条评价",
+    "ratingDate": "查询日期"
   },
   "mt": {
     "nearby": "Attrazzjonijiet fil-qrib",
@@ -129,7 +151,18 @@
     "stayTitle": "Fejn toqgħod",
     "notices": "Fotografija u aċċess",
     "noticesText": "Żomm f'żoni mmarkati jew aċċessibbli għall-pubbliku, segwi sinjali lokali u ħalli l-entraturi ħielsa.",
-    "reviewsTip": "Fittex l-aħħar kummenti ta' aċċess qabel ma titlaq."
+    "reviewsTip": "Fittex l-aħħar kummenti ta' aċċess qabel ma titlaq.",
+    "parish": "Parroċċa responsabbli għas-servizzi",
+    "protection": "Protezzjoni tal-wirt jew tal-ambjent",
+    "maintenance": "Manutenzjoni taż-żona pubblika",
+    "residence": "Residenza uffiċjali ta’",
+    "restoration": "Awtorità għar-restawr",
+    "plan": "Ippjanar tal-konservazzjoni",
+    "owner": "Sid",
+    "boat": "Operatur tas-servizz tad-dgħajjes",
+    "googleMaps": "Google Maps",
+    "reviewCount": "Reviżjonijiet",
+    "ratingDate": "Data tal-verifika"
   },
   "it": {
     "nearby": "Attrazioni vicine",
@@ -173,7 +206,18 @@
     "stayTitle": "Dove alloggiare",
     "notices": "Fotografia e accesso",
     "noticesText": "Rimani nelle aree segnalate o accessibili al pubblico, segui la segnaletica locale e lascia gli ingressi liberi.",
-    "reviewsTip": "Cerca gli ultimi commenti di accesso prima di partire."
+    "reviewsTip": "Cerca gli ultimi commenti di accesso prima di partire.",
+    "parish": "Parrocchia responsabile delle funzioni",
+    "protection": "Tutela del patrimonio o dell’ambiente",
+    "maintenance": "Manutenzione dell’area pubblica",
+    "residence": "Residenza ufficiale di",
+    "restoration": "Ente responsabile del restauro",
+    "plan": "Pianificazione della conservazione",
+    "owner": "Proprietario",
+    "boat": "Gestore del servizio in barca",
+    "googleMaps": "Google Maps",
+    "reviewCount": "Recensioni",
+    "ratingDate": "Data di verifica"
   },
   "es": {
     "nearby": "Atracciones cercanas",
@@ -217,7 +261,18 @@
     "stayTitle": "Dónde alojarse",
     "notices": "Fotografía y acceso",
     "noticesText": "Manténgase en las áreas marcadas o de acceso público, siga las señales locales y deje las entradas libres.",
-    "reviewsTip": "Busque los últimos comentarios de acceso antes de partir."
+    "reviewsTip": "Busque los últimos comentarios de acceso antes de partir.",
+    "parish": "Parroquia responsable de los servicios religiosos",
+    "protection": "Protección patrimonial o ambiental",
+    "maintenance": "Mantenimiento del espacio público",
+    "residence": "Residencia oficial de",
+    "restoration": "Autoridad responsable de la restauración",
+    "plan": "Planificación de la conservación",
+    "owner": "Propietario",
+    "boat": "Operador del servicio de barcas",
+    "googleMaps": "Google Maps",
+    "reviewCount": "Reseñas",
+    "ratingDate": "Fecha de consulta"
   },
   "pl": {
     "nearby": "Pobliskie atrakcje",
@@ -261,7 +316,18 @@
     "stayTitle": "Gdzie się zatrzymać",
     "notices": "Fotografia i dostęp",
     "noticesText": "Trzymaj się wyznaczonych lub publicznie dostępnych miejsc, kieruj się lokalnymi znakami i pozostaw wolne wejścia.",
-    "reviewsTip": "Zanim wyruszysz, poszukaj najnowszych komentarzy dotyczących dostępu."
+    "reviewsTip": "Zanim wyruszysz, poszukaj najnowszych komentarzy dotyczących dostępu.",
+    "parish": "Parafia odpowiedzialna za nabożeństwa",
+    "protection": "Ochrona zabytków lub środowiska",
+    "maintenance": "Utrzymanie przestrzeni publicznej",
+    "residence": "Oficjalna rezydencja",
+    "restoration": "Instytucja odpowiedzialna za renowację",
+    "plan": "Planowanie ochrony",
+    "owner": "Właściciel",
+    "boat": "Operator rejsów",
+    "googleMaps": "Mapy Google",
+    "reviewCount": "Opinie",
+    "ratingDate": "Data sprawdzenia"
   },
   "de": {
     "nearby": "Sehenswürdigkeiten in der Nähe",
@@ -305,7 +371,18 @@
     "stayTitle": "Wo übernachten",
     "notices": "Fotografie und Zugang",
     "noticesText": "Bleiben Sie in gekennzeichneten oder öffentlich zugänglichen Bereichen, folgen Sie den örtlichen Schildern und lassen Sie die Eingänge frei.",
-    "reviewsTip": "Achten Sie vor Ihrer Abreise auf die neuesten Zugriffskommentare."
+    "reviewsTip": "Achten Sie vor Ihrer Abreise auf die neuesten Zugriffskommentare.",
+    "parish": "Für Gottesdienste zuständige Pfarrei",
+    "protection": "Denkmal- oder Umweltschutz",
+    "maintenance": "Pflege des öffentlichen Bereichs",
+    "residence": "Amtssitz von",
+    "restoration": "Für die Restaurierung zuständige Stelle",
+    "plan": "Planung des Erhalts",
+    "owner": "Eigentümer",
+    "boat": "Betreiber der Bootstouren",
+    "googleMaps": "Google Maps",
+    "reviewCount": "Rezensionen",
+    "ratingDate": "Abgerufen am"
   },
   "fr": {
     "nearby": "Attractions à proximité",
@@ -349,7 +426,18 @@
     "stayTitle": "Où loger",
     "notices": "Photographie et accès",
     "noticesText": "Restez dans les zones balisées ou accessibles au public, suivez les panneaux locaux et laissez les entrées libres.",
-    "reviewsTip": "Recherchez les derniers commentaires d’accès avant de partir."
+    "reviewsTip": "Recherchez les derniers commentaires d’accès avant de partir.",
+    "parish": "Paroisse responsable des offices",
+    "protection": "Protection du patrimoine ou de l’environnement",
+    "maintenance": "Entretien de l’espace public",
+    "residence": "Résidence officielle de",
+    "restoration": "Organisme chargé de la restauration",
+    "plan": "Planification de la conservation",
+    "owner": "Propriétaire",
+    "boat": "Exploitant des excursions en bateau",
+    "googleMaps": "Google Maps",
+    "reviewCount": "Avis",
+    "ratingDate": "Date de consultation"
   },
   "nl": {
     "nearby": "Attracties in de buurt",
@@ -393,6 +481,17 @@
     "stayTitle": "Waar te verblijven",
     "notices": "Fotografie en toegang",
     "noticesText": "Blijf op gemarkeerde of openbaar toegankelijke gebieden, volg de lokale borden en laat de ingangen vrij.",
-    "reviewsTip": "Zoek naar de nieuwste toegangsopmerkingen voordat u vertrekt."
+    "reviewsTip": "Zoek naar de nieuwste toegangsopmerkingen voordat u vertrekt.",
+    "parish": "Parochie verantwoordelijk voor de vieringen",
+    "protection": "Erfgoed- of milieubescherming",
+    "maintenance": "Onderhoud van de openbare ruimte",
+    "residence": "Ambtswoning van",
+    "restoration": "Instantie verantwoordelijk voor restauratie",
+    "plan": "Planning van het behoud",
+    "owner": "Eigenaar",
+    "boat": "Aanbieder van boottochten",
+    "googleMaps": "Google Maps",
+    "reviewCount": "Reviews",
+    "ratingDate": "Geraadpleegd op"
   }
 }
