@@ -10,8 +10,6 @@ import { BASE_URL, buildAlternates } from '@/lib/seo';
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
 
-export const dynamicParams = false;
-
 export function generateStaticParams() {
   return attractions.map(({ slug }) => ({ slug }));
 }
