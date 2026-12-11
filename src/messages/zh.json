@@ -4,6 +4,8 @@
     "description": "探索马耳他最高点丁利悬崖（Ħad-Dingli，海拔253米）。壮阔地中海全景、绝美日落、免费入场、巴士路线与在地美食，规划您的行程。"
   },
   "header": {
+    "languageSwitch": "切换语言",
+    "themeSwitch": "切换明暗主题",
     "home": "首页",
     "gallery": "图库",
     "reviews": "评价",

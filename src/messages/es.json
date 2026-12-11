@@ -4,6 +4,8 @@
     "description": "Visita los Acantilados de Dingli (Ħad-Dingli), el punto más alto de Malta a 253m. Vistas panorámicas del Mediterráneo, atardeceres, acceso gratuito, rutas de autobús y comida local."
   },
   "header": {
+    "languageSwitch": "Cambiar idioma",
+    "themeSwitch": "Alternar entre tema claro y oscuro",
     "home": "Inicio",
     "gallery": "Galería",
     "reviews": "Opiniones",

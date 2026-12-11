@@ -4,6 +4,8 @@
     "description": "Visit Dingli Cliffs (Ħad-Dingli), the highest point in Malta at 253m. Panoramic Mediterranean views, sunset spots, free access, bus routes and local dining. Plan your trip."
   },
   "header": {
+    "languageSwitch": "Switch language",
+    "themeSwitch": "Toggle colour theme",
     "home": "Home",
     "gallery": "Gallery",
     "reviews": "Reviews",
