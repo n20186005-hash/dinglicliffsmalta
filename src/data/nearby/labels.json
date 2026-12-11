@@ -55,7 +55,16 @@
     "ratingDate": "Checked on",
     "aboutAttraction": "About this attraction",
     "observation": "What to look for",
-    "nearbyTrips": "Nearby trips"
+    "nearbyTrips": "Nearby trips",
+    "exploreVisit": "Explore the site",
+    "planVisit": "Plan your visit",
+    "highlights": "Highlights",
+    "discoverVisit": "Discover the site",
+    "visitDuration": "Suggested visit length",
+    "mobility": "Terrain and access",
+    "durationQuestion": "How much time should I allow?",
+    "mobilityQuestion": "What is the ground like on the visitor route?",
+    "visitInformation": "Visitor information"
   },
   "zh": {
     "nearby": "附近景点",
@@ -113,7 +122,16 @@
     "ratingDate": "查询日期",
     "aboutAttraction": "关于这处景点",
     "observation": "现场观察重点",
-    "nearbyTrips": "周边游览"
+    "nearbyTrips": "周边游览",
+    "exploreVisit": "探索景点",
+    "planVisit": "游览建议",
+    "highlights": "景区特色",
+    "discoverVisit": "发现魅力",
+    "visitDuration": "建议游览时长",
+    "mobility": "路面与通行",
+    "durationQuestion": "游览需要预留多久？",
+    "mobilityQuestion": "现场路面和通行条件如何？",
+    "visitInformation": "参观信息"
   },
   "mt": {
     "nearby": "Attrazzjonijiet fil-qrib",
@@ -171,7 +189,16 @@
     "ratingDate": "Data tal-verifika",
     "aboutAttraction": "Dwar din l-attrazzjoni",
     "observation": "X’għandek tosserva",
-    "nearbyTrips": "Żjarat fil-qrib"
+    "nearbyTrips": "Żjarat fil-qrib",
+    "exploreVisit": "Skopri s-sit",
+    "planVisit": "Ippjana ż-żjara",
+    "highlights": "X’hemm x’tara",
+    "discoverVisit": "Skopri l-karattru tas-sit",
+    "visitDuration": "Tul issuġġerit taż-żjara",
+    "mobility": "Art u aċċess",
+    "durationQuestion": "Kemm għandi nħalli ħin għaż-żjara?",
+    "mobilityQuestion": "Kif inhi l-art fir-rotta tal-viżitaturi?",
+    "visitInformation": "Informazzjoni għall-viżitaturi"
   },
   "it": {
     "nearby": "Attrazioni vicine",
@@ -229,7 +256,16 @@
     "ratingDate": "Data di verifica",
     "aboutAttraction": "Informazioni sul luogo",
     "observation": "Cosa osservare",
-    "nearbyTrips": "Luoghi da visitare nei dintorni"
+    "nearbyTrips": "Luoghi da visitare nei dintorni",
+    "exploreVisit": "Esplora il luogo",
+    "planVisit": "Organizza la visita",
+    "highlights": "Punti di interesse",
+    "discoverVisit": "Scopri il luogo",
+    "visitDuration": "Durata consigliata",
+    "mobility": "Terreno e accesso",
+    "durationQuestion": "Quanto tempo devo prevedere?",
+    "mobilityQuestion": "Com’è il terreno sul percorso di visita?",
+    "visitInformation": "Informazioni per la visita"
   },
   "es": {
     "nearby": "Atracciones cercanas",
@@ -287,7 +323,16 @@
     "ratingDate": "Fecha de consulta",
     "aboutAttraction": "Sobre este lugar",
     "observation": "En qué fijarse",
-    "nearbyTrips": "Visitas en los alrededores"
+    "nearbyTrips": "Visitas en los alrededores",
+    "exploreVisit": "Explora el lugar",
+    "planVisit": "Planifica tu visita",
+    "highlights": "Qué ver",
+    "discoverVisit": "Descubre el lugar",
+    "visitDuration": "Duración recomendada",
+    "mobility": "Terreno y acceso",
+    "durationQuestion": "¿Cuánto tiempo debo reservar?",
+    "mobilityQuestion": "¿Cómo es el terreno del recorrido?",
+    "visitInformation": "Información para la visita"
   },
   "pl": {
     "nearby": "Pobliskie atrakcje",
@@ -345,7 +390,16 @@
     "ratingDate": "Data sprawdzenia",
     "aboutAttraction": "O tym miejscu",
     "observation": "Na co zwrócić uwagę",
-    "nearbyTrips": "Wycieczki w okolicy"
+    "nearbyTrips": "Wycieczki w okolicy",
+    "exploreVisit": "Poznaj miejsce",
+    "planVisit": "Zaplanuj wizytę",
+    "highlights": "Najciekawsze miejsca",
+    "discoverVisit": "Odkryj charakter miejsca",
+    "visitDuration": "Zalecany czas zwiedzania",
+    "mobility": "Nawierzchnia i dostęp",
+    "durationQuestion": "Ile czasu przeznaczyć na zwiedzanie?",
+    "mobilityQuestion": "Jaka jest nawierzchnia trasy zwiedzania?",
+    "visitInformation": "Informacje dla zwiedzających"
   },
   "de": {
     "nearby": "Sehenswürdigkeiten in der Nähe",
@@ -403,7 +457,16 @@
     "ratingDate": "Abgerufen am",
     "aboutAttraction": "Über diesen Ort",
     "observation": "Worauf sich ein Blick lohnt",
-    "nearbyTrips": "Ausflüge in der Nähe"
+    "nearbyTrips": "Ausflüge in der Nähe",
+    "exploreVisit": "Den Ort erkunden",
+    "planVisit": "Besuch planen",
+    "highlights": "Sehenswertes",
+    "discoverVisit": "Den Ort entdecken",
+    "visitDuration": "Empfohlene Besuchsdauer",
+    "mobility": "Untergrund und Zugang",
+    "durationQuestion": "Wie viel Zeit sollte ich einplanen?",
+    "mobilityQuestion": "Wie ist der Untergrund auf dem Besuchsweg?",
+    "visitInformation": "Besucherinformationen"
   },
   "fr": {
     "nearby": "Attractions à proximité",
@@ -461,7 +524,16 @@
     "ratingDate": "Date de consultation",
     "aboutAttraction": "À propos du lieu",
     "observation": "Que regarder",
-    "nearbyTrips": "Visites à proximité"
+    "nearbyTrips": "Visites à proximité",
+    "exploreVisit": "Explorer le lieu",
+    "planVisit": "Préparer la visite",
+    "highlights": "À voir sur place",
+    "discoverVisit": "Découvrir le lieu",
+    "visitDuration": "Durée de visite conseillée",
+    "mobility": "Terrain et accès",
+    "durationQuestion": "Combien de temps prévoir pour la visite ?",
+    "mobilityQuestion": "Quel est l’état du terrain sur le parcours ?",
+    "visitInformation": "Informations pour la visite"
   },
   "nl": {
     "nearby": "Attracties in de buurt",
@@ -519,6 +591,15 @@
     "ratingDate": "Geraadpleegd op",
     "aboutAttraction": "Over deze plek",
     "observation": "Waar je op kunt letten",
-    "nearbyTrips": "Uitstapjes in de buurt"
+    "nearbyTrips": "Uitstapjes in de buurt",
+    "exploreVisit": "Verken de plek",
+    "planVisit": "Plan je bezoek",
+    "highlights": "Wat je kunt zien",
+    "discoverVisit": "Ontdek de plek",
+    "visitDuration": "Aanbevolen bezoekduur",
+    "mobility": "Terrein en toegang",
+    "durationQuestion": "Hoeveel tijd moet ik uittrekken?",
+    "mobilityQuestion": "Hoe is de ondergrond op de bezoekersroute?",
+    "visitInformation": "Bezoekersinformatie"
   }
 }

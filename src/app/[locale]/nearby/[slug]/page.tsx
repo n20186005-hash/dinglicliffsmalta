@@ -7,6 +7,7 @@ import Footer from '@/components/Footer';
 import { AttractionPhoto, GuideSection, nearbyLinkClass } from '@/components/NearbyGuide';
 import { attractions, describeAttraction, isNearbyLocale, nearbyLabels } from '@/lib/nearby';
 import { BASE_URL, buildAlternates } from '@/lib/seo';
+import visitSources from '@/data/nearby/visit-sources.json';
 
 import enEditorial from '@/data/nearby/en-editorial.json';
 import zhEditorial from '@/data/nearby/zh-editorial.json';
@@ -20,6 +21,11 @@ import nlEditorial from '@/data/nearby/nl-editorial.json';
 
 type Editorial = {
   history: string;
+  tagline: string;
+  hours: string;
+  fee: string;
+  duration: string;
+  mobility: string;
   accessNote: string;
   walkNote: string;
   observation: string;
@@ -31,6 +37,15 @@ const editorial: Record<string, Record<string, Editorial>> = {
   en: enEditorial, zh: zhEditorial, mt: mtEditorial, it: itEditorial,
   es: esEditorial, pl: plEditorial, de: deEditorial, fr: frEditorial, nl: nlEditorial,
 };
+
+const nearbyGroups = [
+  ['chapel', 'buskett', 'verdala', 'cart-ruts', 'laferla-cross', 'girgenti', 'st-nicholas'],
+  ['st-pauls-catacombs', 'st-agathas-catacombs', 'domvs-romana', 'wignacourt-museum', 'rabat-basilica', 'mdina-gate', 'mdina-cathedral', 'natural-history-museum', 'palazzo-falson', 'carmelite-priory', 'greek-gate'],
+  ['chadwick-lakes', 'victoria-lines', 'fomm-ir-rih', 'skorba', 'ta-hagrat'],
+  ['gnejna-bay', 'ghajn-tuffieha-bay', 'golden-bay', 'ghajn-tuffieha-tower', 'lippija-tower', 'roman-baths'],
+  ['mosta-rotunda', 'san-anton-gardens', 'ta-qali-park', 'aviation-museum', 'ta-bistra'],
+  ['hagar-qim-mnajdra', 'blue-grotto', 'ghar-lapsi'],
+];
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
 
@@ -65,12 +80,23 @@ export default async function AttractionPage({ params }: Props) {
   setRequestLocale(locale);
   const address = [place.address, place.address === place.town ? null : place.town, 'Malta'].filter(Boolean).join(', ');
   const article = editorial[locale][place.slug];
-  const hours = t[`${place.access}Hours`];
-  const fee = t[`${place.access}Fee`];
-  const related = attractions.filter((item) => item.slug !== place.slug && item.town === place.town).slice(0, 3);
+  const visitSource = (visitSources as Record<string, string>)[place.slug];
+  const hoursSource = visitSource?.startsWith('https://heritagemalta.mt/')
+    ? 'https://heritagemalta.mt/opening-hours/'
+    : visitSource;
+  const localGroup = nearbyGroups.find((group) => group.includes(place.slug)) ?? [];
+  const related = attractions
+    .filter((item) => item.slug !== place.slug && (item.town === place.town || localGroup.includes(item.slug)))
+    .sort((a, b) => Number(b.town === place.town) - Number(a.town === place.town))
+    .slice(0, 4);
   const steps = [...new Intl.Segmenter(locale, { granularity: 'sentence' }).segment(guide.route)]
     .map(({ segment }) => segment.trim());
-  const faq = [[t.when, hours], [t.ticket, fee], [t.how, guide.transport], [t.where, guide.photoTip], [t.stayTitle, t.stay], [article.question, article.answer]];
+  const faq = [
+    [t.when, article.hours], [t.ticket, article.fee],
+    [t.how, article.accessNote], [t.where, guide.photoTip],
+    [t.stayTitle, t.stay], [t.durationQuestion, article.duration],
+    [t.mobilityQuestion, article.mobility], [article.question, article.answer],
+  ];
   const structuredData = {
     '@context': 'https://schema.org',
     '@type': 'TouristAttraction',
@@ -95,8 +121,14 @@ export default async function AttractionPage({ params }: Props) {
             </nav>
             <p className="[color:var(--text-muted)]">{guide.type} · {place.town}</p>
             <h1 className="font-display my-4 text-4xl font-semibold sm:text-5xl">{guide.name}</h1>
-            <p className="mb-3 max-w-2xl text-lg">{guide.introduction}</p>
-            <p className="mb-3 max-w-2xl">{hours}</p>
+            <p className="mb-3 max-w-2xl text-lg">{article.tagline}</p>
+            {guide.rating && (
+              <p className="mb-3 font-semibold">
+                <a className={nearbyLinkClass} href={guide.rating.url}>{t.googleMaps}</a>
+                {' · '}{guide.rating.scoreText}/5 · {guide.rating.countText} {t.reviewCount}
+              </p>
+            )}
+            <p className="mb-3 max-w-2xl">{article.hours}</p>
             <a className={nearbyLinkClass} href={guide.map}>{t.map} · {guide.name}</a>
             {place.photo && (
               <figure className="mt-7 max-w-4xl">
@@ -107,26 +139,40 @@ export default async function AttractionPage({ params }: Props) {
           </div>
         </section>
 
-        <GuideSection title={t.aboutAttraction}>
+        <GuideSection title={t.exploreVisit}>
+          <p className="max-w-3xl">{guide.introduction}</p>
+          <h3 className="mt-6 font-semibold">{t.planVisit}</h3>
+          <p className="mt-2"><strong>{t.visitDuration}</strong>{' · '}{article.duration}</p>
+          <p className="mt-2 max-w-3xl">{article.walkNote}</p>
+
+          <h3 className="mt-6 font-semibold">{t.highlights}</h3>
+          <p className="mt-2 max-w-3xl">{article.observation}</p>
+
+          <h3 className="mt-6 font-semibold">{t.aboutAttraction}</h3>
           {guide.operator && (
-            <dl className="mb-4">
+            <dl className="mt-2">
               <dt className="font-semibold">{t[place.operatorRole ?? 'operator']}</dt>
               <dd><a className={nearbyLinkClass} href={place.operatorSource ?? place.source}>{guide.operator}</a></dd>
             </dl>
           )}
-          <p className="max-w-3xl">{article.history}</p>
         </GuideSection>
 
         <GuideSection title={t.basic}>
           <dl className="grid gap-4 sm:grid-cols-2">
             <div><dt className="font-semibold">{t.place}</dt><dd>{address}</dd></div>
             <div><dt className="font-semibold">{t.type}</dt><dd>{guide.type}</dd></div>
+            <div><dt className="font-semibold">{t.visitDuration}</dt><dd>{article.duration}</dd></div>
+            <div><dt className="font-semibold">{t.mobility}</dt><dd>{article.mobility}</dd></div>
           </dl>
-          <div className="mt-6 space-y-4">
-            <div><h3 className="font-semibold">{t.hours}</h3><p>{hours}</p></div>
-            <div><h3 className="font-semibold">{t.admission}</h3><p>{fee}</p></div>
-            <a className={nearbyLinkClass} href={place.source}>{place.official ? t.source : guide.name}</a>
-          </div>
+          <a className={`mt-5 inline-block ${nearbyLinkClass}`} href={place.source}>{place.official ? t.source : guide.name}</a>
+        </GuideSection>
+        <GuideSection title={t.hours}>
+          <p>{article.hours}</p>
+          {hoursSource && <a className={nearbyLinkClass} href={hoursSource}>{t.visitInformation}</a>}
+        </GuideSection>
+        <GuideSection title={t.admission}>
+          <p>{article.fee}</p>
+          {visitSource && <a className={nearbyLinkClass} href={visitSource}>{t.visitInformation}</a>}
         </GuideSection>
 
         <GuideSection title={t.transport}>
@@ -135,15 +181,18 @@ export default async function AttractionPage({ params }: Props) {
           <a className={nearbyLinkClass} href="https://www.publictransport.com.mt/latest-service-updates/">{t.bus}</a>
         </GuideSection>
 
+        <GuideSection title={t.discoverVisit}>
+          <p>{article.history}</p>
+        </GuideSection>
         <GuideSection title={t.route}>
           <ol className="list-decimal space-y-2 pl-6">{steps.map((step) => <li key={step}>{step}</li>)}</ol>
-          <p className="mt-4">{article.walkNote}</p>
-          <h3 className="mt-5 font-semibold">{t.notices}</h3><p>{t.noticesText}</p>
+        </GuideSection>
+        <GuideSection title={t.notices}>
+          <p>{article.mobility}</p>
+          <p className="mt-3">{t.noticesText}</p>
         </GuideSection>
         <GuideSection title={t.photo}>
           <p>{guide.photoTip}</p>
-          <h3 className="mt-5 font-semibold">{t.observation}</h3>
-          <p>{article.observation}</p>
         </GuideSection>
         <GuideSection title={t.stayTitle}><p>{t.stay}</p></GuideSection>
         <GuideSection title={t.reviews}>

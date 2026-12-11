@@ -5,7 +5,12 @@
     "question": "Puis-je normalement entrer dans la chapelle ?",
     "answer": "Prévoir une visite extérieure. Si la paroisse annonce une messe, arrivez par la route et laissez un espace aux fidèles sur le parvis.",
     "accessNote": "Approchez-vous par la route du plateau depuis Dingli et planifiez le retour avant le coucher du soleil. La chapelle est proche de la station radar ; utilisez sa propre épingle pour choisir la bonne extrémité des falaises.",
-    "walkNote": "Commencer par le parvis, puis continuer vers le point de vue uniquement là où il y a un chemin public dégagé sur sol ferme. Revenir à la route par la même approche."
+    "walkNote": "Commencer par le parvis, puis continuer vers le point de vue uniquement là où il y a un chemin public dégagé sur sol ferme. Revenir à la route par la même approche.",
+    "tagline": "Une chapelle en pierre calcaire au dessus de la Méditerranée",
+    "hours": "Regardez autour du parvis à la lumière du jour. Les services religieux et les événements paroissiaux ont leur propre horaire.",
+    "fee": "L’extérieur en bordure de route est visible librement.",
+    "duration": "15 à 25 minutes",
+    "mobility": "Le parvis est l'arrêt le plus simple. Évitez les terrains non protégés à flanc de falaise avec de jeunes enfants."
   },
   "buskett": {
     "history": "Buskett s'est développé comme un domaine boisé associé aux chevaliers et au palais Verdala. Ses arbres marquent une pause rare dans le paysage agricole sec et ouvert de Malte.",
@@ -13,7 +18,12 @@
     "question": "Puis-je visiter le palais depuis l’intérieur de la forêt ?",
     "answer": "Les sentiers boisés donnent sur le palais Verdala. Suivez les chemins publics et faites demi-tour aux portes privées.",
     "accessNote": "Utilisez l’entrée forestière indiquée sur la carte et prévoyez plus de temps pour le retour en montée. Les portes du palais ne constituent pas un raccourci entre les sentiers de la vallée.",
-    "walkNote": "Descendez à l'ombre, suivez un chemin public de la vallée, puis faites demi-tour au premier carrefour où la route devient floue."
+    "walkNote": "Descendez à l'ombre, suivez un chemin public de la vallée, puis faites demi-tour au premier carrefour où la route devient floue.",
+    "tagline": "Sentiers ombragés sous un palais perché sur une colline",
+    "hours": "Utilisez les sentiers forestiers pendant la journée et prévoyez le temps de revenir avant le soir.",
+    "fee": "L’accès aux sentiers forestiers publics est gratuit.",
+    "duration": "45 à 75 minutes",
+    "mobility": "Choisissez un itinéraire court depuis l'entrée pour une promenade en famille. Les sentiers de la vallée comportent des sections inégales et en pente."
   },
   "verdala": {
     "history": "Le palais de la fin du XVIe siècle a été construit pour le Grand Maître Hugues Loubenx de Verdalle. Sa position sur Buskett convenait à une retraite à la campagne et à un domaine de chasse.",
@@ -21,7 +31,12 @@
     "question": "Le palais est-il ouvert comme un musée ordinaire ?",
     "answer": "Traitez-le comme un arrêt extérieur. Recherchez les événements publics annoncés séparément si vous souhaitez visiter l'intérieur.",
     "accessNote": "Utilisez Buskett comme point de départ à pied. Si vous arrivez en véhicule, confirmez où le stationnement public est autorisé avant de suivre la route devant le domaine.",
-    "walkNote": "Admirez d’abord la vue sur le palais au-dessus des arbres. Retournez par un chemin public dans la forêt plutôt que de continuer par une porte de palais."
+    "walkNote": "Admirez d’abord la vue sur le palais au-dessus des arbres. Retournez par un chemin public dans la forêt plutôt que de continuer par une porte de palais.",
+    "tagline": "Une retraite de chasse Renaissance surplombant Buskett",
+    "hours": "Découvrez l'extérieur depuis un chemin forestier public à la lumière du jour. Utilisez le programme de l'événement publié pour toute visite intérieure payante.",
+    "fee": "La vue extérieure depuis Buskett est gratuite. Les événements intérieurs ont leurs propres modalités de réservation.",
+    "duration": "20 à 30 minutes pour les points de vue extérieurs",
+    "mobility": "Restez en dehors des limites du domaine. Pour un point de vue plus doux, restez sur les sentiers forestiers publics supérieurs."
   },
   "cart-ruts": {
     "history": "Le plateau de Siġġiewi préserve l’un des ensembles de rainures appariées les plus denses de Malte. Leur date et leur fonction sont débattues, ce qui rend les relations physiques entre les coupes particulièrement utiles.",
@@ -29,7 +44,12 @@
     "question": "Quelles chaussures fonctionnent le mieux sur le plateau ?",
     "answer": "Portez des chaussures avec une bonne adhérence. Le calcaire est inégal et les rainures peu profondes peuvent être difficiles à voir sous l’éblouissement.",
     "accessNote": "Fixez la destination à Clapham Junction Cart Ruts sur le plateau de Siġġiewi. Emportez de l'eau et ne comptez pas sur l'ombre une fois que vous quittez la route.",
-    "walkNote": "Suivez quelques rainures à travers la roche ouverte, puis faites demi-tour lorsque le sol devient cassé ou que la route n'est plus dégagée."
+    "walkNote": "Suivez quelques rainures à travers la roche ouverte, puis faites demi-tour lorsque le sol devient cassé ou que la route n'est plus dégagée.",
+    "tagline": "Rainures parallèles creusées dans le plateau calcaire",
+    "hours": "Utiliser l'approche publique de jour lorsque les tranchées peu profondes sont visibles.",
+    "fee": "Le plateau ouvert n'a pas d'entrée payante à l'approche du public.",
+    "duration": "30 à 45 minutes",
+    "mobility": "La promenade traverse des rochers exposés et inégaux. Emportez de l'eau et évitez de tracer les rainures vers des chutes abruptes."
   },
   "laferla-cross": {
     "history": "La croix au sommet de la colline fait partie du paysage dévotionnel de Siġġiewi. Sa position près de la chapelle de l'Annonciation fait de la crête un point central lors des rassemblements religieux locaux.",
@@ -37,7 +57,12 @@
     "question": "Quelle est la meilleure façon de combiner la croix et la chapelle ?",
     "answer": "Traitez-les comme deux arrêts sur la même ascension. Observez la chapelle depuis l'approche publique et suivez les éventuelles barrières séparément.",
     "accessNote": "Prévoyez du temps pour la montée depuis Siġġiewi et descendez de jour. Vérifiez l'itinéraire autour de la chapelle pour les portes ou les événements publics avant de partir.",
-    "walkNote": "Monter vers la croix, faire une pause là où le parcours s'ouvre au-dessus des champs, puis revenir par la montée plutôt que d'emprunter les sentiers agricoles."
+    "walkNote": "Monter vers la croix, faire une pause là où le parcours s'ouvre au-dessus des champs, puis revenir par la montée plutôt que d'emprunter les sentiers agricoles.",
+    "tagline": "Un point de repère au sommet d’une colline au-dessus des champs de Siġġiewi",
+    "hours": "Marchez à la lumière du jour. Prévoyez du temps pour la descente avant de vous lancer dans la montée.",
+    "fee": "L'accès du public et la vue extérieure sont libres.",
+    "duration": "45 à 75 minutes, montée comprise",
+    "mobility": "L'approche comporte des sections raides. Utilisez un point de vue plus bas si un membre de votre groupe préfère une marche en montée plus courte."
   },
   "girgenti": {
     "history": "Le palais Girgenti a été construit comme résidence de campagne pour l'inquisiteur au XVIIe siècle. Elle est ensuite devenue la résidence officielle du Premier ministre de Malte.",
@@ -45,7 +70,12 @@
     "question": "Dois-je prévoir une visite de l’intérieur du palais ?",
     "answer": "Prévoyez une visite extérieure en bordure de route et continuez à travers la vallée. Consultez les annonces officielles pour toute journée portes ouvertes annoncée séparément.",
     "accessNote": "Utilisez la destination palais de Siġġiewi et prévoyez une approche rurale étroite. Gardez les entrées de la ferme, les portails privés et les lieux de passage dégagés.",
-    "walkNote": "Choisissez un point de vue autorisé du côté public des limites, puis empruntez la route par laquelle vous êtes arrivé pour poursuivre votre visite."
+    "walkNote": "Choisissez un point de vue autorisé du côté public des limites, puis empruntez la route par laquelle vous êtes arrivé pour poursuivre votre visite.",
+    "tagline": "Palais de campagne d’un inquisiteur dans une vallée en terrasses",
+    "hours": "Découvrez le domaine depuis la voie publique à la lumière du jour. L'accès intérieur suit des événements annoncés séparément.",
+    "fee": "La vue extérieure depuis la voie publique est gratuite.",
+    "duration": "15 à 25 minutes pour l'extérieur",
+    "mobility": "Restez à l’écart des allées privées. Utilisez un point d'arrêt autorisé plutôt que de vous arrêter sur la chaussée étroite."
   },
   "st-nicholas": {
     "history": "L'église paroissiale est le point d'ancrage du centre de Siġġiewi. Son imposante élévation en pierre calcaire témoigne de l'importance de l'église paroissiale sur la place du village maltais.",
@@ -53,7 +83,12 @@
     "question": "Quand la place est-elle la plus facile à photographier ?",
     "answer": "Essayez la lumière du jour en dehors des heures de service, lorsqu'il est plus facile d'inclure toute la façade de l'église sans bloquer la porte.",
     "accessNote": "Dirigez-vous vers la place paroissiale plutôt que vers une église du même nom dans une autre localité. Au centre du village, terminer l'approche à pied.",
-    "walkNote": "Commencez sur la place pour la façade complète, rapprochez-vous de la porte sculptée, puis suivez les rues publiques latérales pour revenir autour de la place."
+    "walkNote": "Commencez sur la place pour la façade complète, rapprochez-vous de la porte sculptée, puis suivez les rues publiques latérales pour revenir autour de la place.",
+    "tagline": "Une église paroissiale en pierre calcaire face à la vieille place de Siġġiewi",
+    "hours": "Visitez la place à la lumière du jour. Planifiez tout arrêt intérieur en fonction de l’horaire de culte de la paroisse.",
+    "fee": "La place est gratuite à visiter. Utilisez les arrangements de la paroisse pour des visites spéciales.",
+    "duration": "20 à 35 minutes",
+    "mobility": "La façade principale est visible de l'autre côté de la place, vous pouvez donc profiter de l'architecture sans monter les marches de l'entrée."
   },
   "st-pauls-catacombs": {
     "history": "Ces chambres funéraires taillées dans la roche ont été aménagées au-delà des limites de l'ancienne Mélite. Leurs différentes formes de tombes témoignent de l'évolution des pratiques funéraires sur plusieurs siècles.",
@@ -61,7 +96,12 @@
     "question": "Y a-t-il quelque chose à voir sans descendre tous les escaliers ?",
     "answer": "Commencez par le centre d'accueil et choisissez un itinéraire de chambre gérable. Les branches varient en hauteur et en profondeur des escaliers.",
     "accessNote": "Depuis la zone routière de Rabat, prévoir un temps de marche supplémentaire au-delà de la limite de Mdina. Choisissez l’entrée visiteurs rue Sainte-Agathe.",
-    "walkNote": "Lisez le plan du site avant de descendre et choisissez une branche gérable à la fois. Revenez à l'entrée lorsque les passages deviennent trop bas ou trop raides pour votre groupe."
+    "walkNote": "Lisez le plan du site avant de descendre et choisissez une branche gérable à la fois. Revenez à l'entrée lorsque les passages deviennent trop bas ou trop raides pour votre groupe.",
+    "tagline": "Chambres funéraires creusées dans la roche sous Rabat",
+    "hours": "Hiver, du 1er novembre 2026 au 3 janvier 2027 : tous les jours de 9h00 à 17h00. Du 4 janvier au 28 février 2027 : 9h00-17h00, fermé le mardi. Dernière entrée à 16h30. Consultez le calendrier officiel des fermetures pour les jours fériés.",
+    "fee": "Adultes 6 € ; 12-17 ans et tarifs réduits éligibles 4,50 € ; 6-11 ans 3,50 €.",
+    "duration": "1 à 2 heures",
+    "mobility": "Le centre d'accueil constitue un premier arrêt utile. Choisissez des branches souterraines gérables car les hauteurs des escaliers et des passages varient."
   },
   "st-agathas-catacombs": {
     "history": "L'attraction rassemble un cimetière paléochrétien et une crypte peinte associée à Sainte Agathe. Les deux espaces montrent des usages différents d’un même décor souterrain.",
@@ -69,7 +109,12 @@
     "question": "Est-ce la même entrée que les catacombes de Saint-Paul ?",
     "answer": "Non. Utilisez l'entrée du complexe Sainte-Agathe et vérifiez ses propres modalités de visite avant de descendre.",
     "accessNote": "Utiliser le pin du complexe Sainte Agathe côté Rabat. Si vous le combinez avec le site national des catacombes à proximité, vérifiez d'abord les deux adresses d'entrée.",
-    "walkNote": "Commencez par la crypte si elle est ouverte, puis comparez ses surfaces peintes avec les chambres funéraires. Suivez l’itinéraire du guide jusqu’à la lumière du jour."
+    "walkNote": "Commencez par la crypte si elle est ouverte, puis comparez ses surfaces peintes avec les chambres funéraires. Suivez l’itinéraire du guide jusqu’à la lumière du jour.",
+    "tagline": "Une crypte peinte et un cimetière paléochrétien",
+    "hours": "Réservez autour du planning des visites guidées de l’opérateur. Utilisez la page de contact pour organiser une visite.",
+    "fee": "Renseignez-vous auprès de l'opérateur sur le billet de visite guidée lors de l'organisation d'une visite.",
+    "duration": "35 à 60 minutes",
+    "mobility": "Les pièces souterraines comportent des marches. Demandez quelles parties de l'itinéraire vous pouvez visiter confortablement avant de partir."
   },
   "domvs-romana": {
     "history": "Les vestiges représentent une maison de ville romaine près de la vieille ville de Melite. Les mosaïques contribuent à montrer comment une maison aisée organisait les espaces utilisés pour recevoir des invités.",
@@ -77,7 +122,12 @@
     "question": "Puis-je voir les mosaïques sans entrer dans les ruines elles-mêmes ?",
     "answer": "Utilisez les points de vue désignés du musée. Ils offrent une vision claire des sols sans marcher dessus.",
     "accessNote": "Marchez depuis l'approche Rabat-Mdina et suivez les panneaux indiquant le musée. Utilisez l’épingle du musée plutôt que le vieux centre-ville comme destination.",
-    "walkNote": "Commencez par les panneaux explicatifs, continuez jusqu'à la mosaïque centrale et empruntez le chemin d'observation autour des pièces restantes."
+    "walkNote": "Commencez par les panneaux explicatifs, continuez jusqu'à la mosaïque centrale et empruntez le chemin d'observation autour des pièces restantes.",
+    "tagline": "Mosaïques romaines aux confins de l'antique Mélite",
+    "hours": "Hiver, du 1er novembre 2026 au 3 janvier 2027 : du mardi au dimanche de 9h00 à 17h00. Du 4 janvier au 28 février 2027 : 09h00-17h00, fermé les lundis et mercredis. Dernière entrée à 16h30. Consultez le calendrier officiel des fermetures pour les jours fériés.",
+    "fee": "Adultes 6 € ; 12-17 ans et tarifs réduits éligibles 4,50 € ; 6-11 ans 3 €.",
+    "duration": "35 à 60 minutes",
+    "mobility": "Le musée répertorie l'accès aux fauteuils roulants. Utilisez les points de vue désignés pour voir les sols en mosaïque d'en haut."
   },
   "wignacourt-museum": {
     "history": "L'ancien bâtiment ecclésiastique relie le patrimoine du chapitre Saint-Paul à un complexe souterrain qui comprend des abris de guerre.",
@@ -85,7 +135,12 @@
     "question": "Comment répartir mon temps entre le musée et le parcours souterrain ?",
     "answer": "Prévoyez du temps pour la collecte avant de descendre et demandez à la réception quelles sections souterraines sont ouvertes ce jour-là.",
     "accessNote": "Marchez depuis les rues centrales de Rabat et visez l’entrée du musée dans la rue College. Confirmez comment accéder aux sections souterraines à la réception.",
-    "walkNote": "Commencez par le bâtiment principal, descendez uniquement dans les zones souterraines ouvertes, puis terminez dans les salles de la galerie si vous avez encore le temps."
+    "walkNote": "Commencez par le bâtiment principal, descendez uniquement dans les zones souterraines ouvertes, puis terminez dans les salles de la galerie si vous avez encore le temps.",
+    "tagline": "Salles ecclésiastiques au-dessus des abris de guerre de Rabat",
+    "hours": "Tous les jours de 9h30 à 17h00. Dernière entrée à 16h00.",
+    "fee": "Adultes 6 € ; seniors de 61 ans et plus et étudiants éligibles 4,50 € ; 7-11 ans 3,50 € ; 6 ans et moins gratuit.",
+    "duration": "60 à 90 minutes",
+    "mobility": "Renseignez-vous sur les marches d'accès aux abris et à la grotte avant de descendre. La collection aérienne peut être visitée séparément des salles inférieures."
   },
   "rabat-basilica": {
     "history": "La basilique et la grotte voisine sont au cœur de la tradition de Saint Paul à Rabat. La place paroissiale devient un foyer de vie religieuse autour de cette association.",
@@ -93,7 +148,12 @@
     "question": "Puis-je combiner la basilique et le musée de Wignacourt ?",
     "answer": "Oui. Ils sont suffisamment proches pour être visités à pied, mais vérifiez séparément les services religieux et l'entrée au musée.",
     "accessNote": "Choisissez la basilique de Rabat dans votre application cartographique. La cathédrale située à l’intérieur des murs de Mdina a une dédicace similaire mais une entrée différente.",
-    "walkNote": "Faites un court circuit autour de la place et entrez par le côté public lors de l'accès visiteurs. Prévoyez le temps de marcher jusqu'au musée séparément."
+    "walkNote": "Faites un court circuit autour de la place et entrez par le côté public lors de l'accès visiteurs. Prévoyez le temps de marcher jusqu'au musée séparément.",
+    "tagline": "La place paroissiale et la tradition Saint Paul de Rabat",
+    "hours": "Visitez la place à la lumière du jour et utilisez les horaires paroissiaux pour accéder aux services.",
+    "fee": "La place publique est gratuite. Le musée attenant a sa propre entrée.",
+    "duration": "20 à 40 minutes pour la basilique et la place",
+    "mobility": "Une courte visite peut se concentrer sur la façade et la place. Ajoutez la grotte ou le musée seulement après avoir vérifié son entrée séparée."
   },
   "mdina-gate": {
     "history": "La porte baroque a été ouverte en 1724 lors de la reconstruction de Mdina par le Grand Maître Vilhena après le tremblement de terre de 1693. L'entrée précédemment bloquée est visible à côté.",
@@ -101,7 +161,12 @@
     "question": "Où puis-je photographier la porte pleine sans bloquer le pont ?",
     "answer": "Restez sur l'approche avant le pont et laissez passer le flux de visiteurs. La vue décalée montre également la fortification attenante.",
     "accessNote": "Utilisez les arrêts de bus du côté de Rabat et traversez jusqu'au pont à pied. Il est plus facile d'éviter les foules du week-end en laissant de l'espace à l'approche.",
-    "walkNote": "Regardez l'ancienne ouverture avant de traverser, passez sous l'arc d'apparat, puis écartez-vous sur la place pour la vue arrière."
+    "walkNote": "Regardez l'ancienne ouverture avant de traverser, passez sous l'arc d'apparat, puis écartez-vous sur la place pour la vue arrière.",
+    "tagline": "L’entrée baroque de la vieille ville fortifiée de Malte",
+    "hours": "Parcourez l'approche publique à la lumière du jour pour profiter de la meilleure vue sur la maçonnerie et les reliefs.",
+    "fee": "Le pont public et la passerelle sont libres de traverser.",
+    "duration": "15 à 25 minutes",
+    "mobility": "Utilisez l'approche avant le pont pour la photo la plus large. Laissez de la place aux personnes qui traversent et à la circulation empruntant le portail."
   },
   "mdina-cathedral": {
     "history": "La cathédrale baroque de Lorenzo Gafà a remplacé l'édifice médiéval endommagé lors du tremblement de terre de 1693. Les tours jumelées encadrent l'approche principale de la place.",
@@ -109,7 +174,12 @@
     "question": "Est-ce la même église Saint-Paul que la basilique de Rabat ?",
     "answer": "Non, il s’agit de la cathédrale située à l’intérieur des murs de Mdina. La basilique de Rabat est une église distincte en dehors de la ville.",
     "accessNote": "Entrez dans Mdina par la porte principale et prévoyez plus de temps dans les ruelles étroites lorsque des groupes passent. Utilisez la place de la cathédrale comme dernier waypoint.",
-    "walkNote": "Observez les tours de l'autre côté de la place, puis visitez l'intérieur accessible. Revenez sur la place avant de continuer vers le musée ou les bastions."
+    "walkNote": "Observez les tours de l'autre côté de la place, puis visitez l'intérieur accessible. Revenez sur la place avant de continuer vers le musée ou les bastions.",
+    "tagline": "La cathédrale baroque à deux tours de Lorenzo Gafà",
+    "hours": "Du lundi au samedi de 9h30 à 16h45. Dernière entrée à la cathédrale avec billet à 16h30 ; billets vendus jusqu'à 16h15. Les dimanches, jours fériés et offices suivent l'horaire de la cathédrale.",
+    "fee": "Billet combiné cathédrale et musée : adultes 15 € ; seniors de 60 ans et plus et étudiants éligibles 10 € ; 12 ans et moins gratuit.",
+    "duration": "60 à 90 minutes pour la cathédrale et le musée",
+    "mobility": "Prévoyez du temps pour le musée séparément. Les services religieux peuvent modifier l'accès à la cathédrale tandis que le musée suit ses propres horaires."
   },
   "natural-history-museum": {
     "history": "La collection occupe le palais de Vilhena, un bâtiment baroque proche de la porte principale de Mdina. Son cadre relie l’histoire naturelle de Malte à l’une des entrées cérémonielles de la ville.",
@@ -117,7 +187,12 @@
     "question": "Que dois-je privilégier lors d’une courte visite ?",
     "answer": "Commencez par une section qui vous intéresse, comme la géologie ou la faune, puis revenez dans la cour pour découvrir la façade du palais.",
     "accessNote": "Entrez dans Mdina à pied et trouvez le palais de Vilhena juste à l'intérieur de la porte principale. C'est un premier arrêt efficace si vous arrivez de Rabat.",
-    "walkNote": "Traversez la cour, parcourez les expositions qui vous intéressent, puis revenez dehors pour étudier l'entrée du palais à la lumière du jour."
+    "walkNote": "Traversez la cour, parcourez les expositions qui vous intéressent, puis revenez dehors pour étudier l'entrée du palais à la lumière du jour.",
+    "tagline": "Rochers, fossiles et faune de Malte à l'intérieur du palais de Vilhena",
+    "hours": "Hiver, du 1er novembre 2026 au 3 janvier 2027 : du mardi au dimanche de 9h00 à 17h00. Du 4 janvier au 28 février 2027 : 09h00-17h00, fermé les lundis et mercredis. Dernière entrée à 16h30. Consultez le calendrier officiel des fermetures pour les jours fériés.",
+    "fee": "Adultes 5 € ; 12-17 ans et tarifs réduits éligibles 3,50 € ; 6-11 ans 2,50 €.",
+    "duration": "40 à 70 minutes",
+    "mobility": "Commencez par la géologie ou la faune si le temps presse. Pour l'architecture du palais, faites une pause dans la cour avant d'entrer dans les salles d'exposition."
   },
   "palazzo-falson": {
     "history": "La maison conserve des couches d'architecture domestique et la collection rassemblée par Olof Gollcher. Les pièces sont suffisamment petites pour être considérées comme des espaces de vie plutôt que comme de grandes galeries.",
@@ -125,7 +200,12 @@
     "question": "Puis-je ajouter cela à une courte promenade à Mdina ?",
     "answer": "Oui. Entrez par la rue Villegaignon et prévoyez le musée comme un arrêt à part avant de poursuivre votre route vers les bastions.",
     "accessNote": "Suivez la rue Villegaignon depuis le portail principal et cherchez l’entrée visiteurs de la maison. Gardez du temps pour le retour à pied à Rabat si vous utilisez un bus.",
-    "walkNote": "Faites d'abord une pause dans la cour, puis suivez les pièces ouvertes et les escaliers dans l'ordre suggéré par le musée."
+    "walkNote": "Faites d'abord une pause dans la cour, puis suivez les pièces ouvertes et les escaliers dans l'ordre suggéré par le musée.",
+    "tagline": "Une maison médiévale et la collection Gollcher",
+    "hours": "Du mardi au dimanche à partir de 10h00 ; dernière entrée à 16h00. Fermé le Vendredi Saint, le dimanche de Pâques, le jour de Noël et le jour de l'An.",
+    "fee": "Adultes 12,50 € ; étudiants et seniors éligibles 6 €. Gratuit pour les enfants accompagnés de 6 à 12 ans ; les enfants de moins de 6 ans ne sont pas admis.",
+    "duration": "45 à 75 minutes",
+    "mobility": "La maison dispose de pièces et d'escaliers compacts. Utilisez l’audioguide et vérifiez la politique de visite du musée si vous voyagez avec des enfants."
   },
   "carmelite-priory": {
     "history": "Les Carmélites se sont établies à Mdina au XVIIe siècle. L'église et le prieuré montrent à la fois le côté public et le côté communal plus calme de cette histoire.",
@@ -133,7 +213,12 @@
     "question": "Le prieuré est-il toujours un site religieux ?",
     "answer": "Oui. Utilisez l’entrée des visiteurs et suivez le calendrier des événements et des services du prieuré.",
     "accessNote": "Promenez-vous dans la vieille ville et utilisez l'adresse de la rue Villegaignon. Vérifiez les horaires du prieuré avant de planifier une visite intérieure.",
-    "walkNote": "Observez la façade de l'église depuis la rue, visitez les espaces ouverts ce jour-là et laissez les zones calmes dégagées pendant les offices."
+    "walkNote": "Observez la façade de l'église depuis la rue, visitez les espaces ouverts ce jour-là et laissez les zones calmes dégagées pendant les offices.",
+    "tagline": "Un prieuré tranquille derrière les rues étroites de Mdina",
+    "hours": "Utilisez le calendrier des services et des événements du prieuré. Gardez les espaces de culte dégagés pendant les services.",
+    "fee": "Le prieuré publie les détails d'admission et de réservation pour ses visites et événements annoncés.",
+    "duration": "20 à 45 minutes",
+    "mobility": "La façade sur rue constitue un court arrêt intéressant. Chronométrez la visite intérieure séparément si un service a lieu."
   },
   "greek-gate": {
     "history": "La Porte grecque préserve une approche secondaire vers Mdina à travers les murs défensifs. Son œuvre baroque s'appuie sur des fortifications beaucoup plus anciennes.",
@@ -141,7 +226,12 @@
     "question": "Puis-je marcher entre les deux portes de Mdina ?",
     "answer": "Oui. Utilisez les voies intérieures et suivez les panneaux d'accès public autour des travaux des fortifications.",
     "accessNote": "Approchez-vous depuis les voies de Mdina ou la route inférieure accessible au public et vérifiez les avis d'accès. Prévoyez une montée quelle que soit la direction que vous choisissez.",
-    "walkNote": "Observez le virage de l'approche avant de passer sous l'arche, puis faites demi-tour pour voir le rapport entre le portail et le mur."
+    "walkNote": "Observez le virage de l'approche avant de passer sous l'arche, puis faites demi-tour pour voir le rapport entre le portail et le mur.",
+    "tagline": "Un passage plus ancien à travers les défenses en couches de Mdina",
+    "hours": "Utilisez l’approche publique à la lumière du jour. Suivez tous les panneaux d'accès là où les travaux ont lieu.",
+    "fee": "Libre de voir depuis les voies publiques et à l’approche du portail.",
+    "duration": "15 à 25 minutes",
+    "mobility": "Le pavage de l'approche inférieure est en pente. Approchez-vous par les ruelles intérieures pour une visite plus courte depuis la porte principale."
   },
   "chadwick-lakes": {
     "history": "La vallée possède une série de barrages artificiels associés à la gestion de l'eau du XIXe siècle. La quantité d’eau stagnante change avec les précipitations.",
@@ -149,7 +239,12 @@
     "question": "Les lacs valent-ils la peine d’être visités après une période de sécheresse ?",
     "answer": "La vallée et les barrages sont encore visibles. Attendez-vous à une marche plus sèche et prévoyez de faire demi-tour là où le sentier devient accidenté.",
     "accessNote": "Choisissez un point d'accès public à la vallée sur la carte et vérifiez les conditions après la pluie. Ne comptez pas sur un accès direct à chaque barrage.",
-    "walkNote": "Longez le cours d'eau jusqu'au prochain barrage accessible et revenez par le même chemin si une traversée est boueuse ou inondée."
+    "walkNote": "Longez le cours d'eau jusqu'au prochain barrage accessible et revenez par le même chemin si une traversée est boueuse ou inondée.",
+    "tagline": "Barrages en pierre dans une vallée maltaise saisonnière",
+    "hours": "Marchez de jour et quittez la vallée en cas de fortes pluies. Les cours d'eau réagissent rapidement au ruissellement.",
+    "fee": "Les approches piétonnes publiques ne nécessitent pas de ticket.",
+    "duration": "45 à 75 minutes",
+    "mobility": "Choisissez un itinéraire aller-retour si les traversées sont humides. Ne comptez pas sur des tremplins ou des déversoirs pour compléter une boucle."
   },
   "victoria-lines": {
     "history": "La ligne défensive britannique du XIXe siècle utilisait l’escarpement naturel de Malte pour créer une barrière traversant les îles. Binġemma est une section d’un système beaucoup plus long.",
@@ -157,7 +252,12 @@
     "question": "Le tronçon Binġemma est-il adapté à une promenade aller-retour ?",
     "answer": "Oui. Utilisez une approche publique connue et revenez-y, surtout si le chemin à suivre devient indistinct.",
     "accessNote": "Accédez à la section Binġemma Gap. Le nom Victoria Lines couvre une fonctionnalité beaucoup plus longue, donc une destination générique peut vous emmener dans un quartier différent.",
-    "walkNote": "Suivez un court segment balisé ou clairement public le long du mur, puis retracez-le à partir d'un point de repère clair."
+    "walkNote": "Suivez un court segment balisé ou clairement public le long du mur, puis retracez-le à partir d'un point de repère clair.",
+    "tagline": "Un mur défensif britannique construit le long d’un escarpement naturel",
+    "hours": "Explorez l'approche publique de Binġemma à la lumière du jour, puis revenez avant que le sentier ne devienne difficile à suivre.",
+    "fee": "La section de promenade publique n'a pas de billet d'entrée.",
+    "duration": "45 à 90 minutes",
+    "mobility": "Portez des chaussures adhérentes. Le mur et les terrassements se trouvent au-dessus d’un sol accidenté et doivent être vus depuis le chemin."
   },
   "fomm-ir-rih": {
     "history": "La baie se trouve dans un paysage côtier accidenté où les failles et l'érosion ont façonné les falaises et la crique. Son nom maltais fait référence à la bouche du vent.",
@@ -165,7 +265,12 @@
     "question": "Dois-je descendre sur le rivage juste pour prendre une photo ?",
     "answer": "Non. La vue supérieure vers la terre montre la forme de la baie et évite la partie raide et meuble de la descente.",
     "accessNote": "Approchez-vous via Baħrija et planifiez votre retour avant de vous engager sur des routes locales isolées. Choisissez un point de vue public vers la terre pour l'arrêt le plus simple.",
-    "walkNote": "Suivez l'approche intérieure jusqu'à un point de vue stable, puis revenez par le même itinéraire sans tenter la forte descente côtière."
+    "walkNote": "Suivez l'approche intérieure jusqu'à un point de vue stable, puis revenez par le même itinéraire sans tenter la forte descente côtière.",
+    "tagline": "Une crique spectaculaire façonnée par les failles et l'érosion",
+    "hours": "Choisissez un point de vue public à l'intérieur des terres à la lumière du jour et évitez la descente glissante après la pluie.",
+    "fee": "La visite publique à l’intérieur du pays est gratuite.",
+    "duration": "30 à 60 minutes depuis l'approche vers la terre",
+    "mobility": "Visitez pour la vue en hauteur plutôt que pour le rivage si vous voyagez avec des enfants ou si vous préférez éviter un chemin escarpé."
   },
   "skorba": {
     "history": "Les fouilles à Skorba ont révélé des preuves de peuplement avant la phase du temple. Les vestiges bas sont importants par la séquence qu'ils préservent, autant que par leur hauteur.",
@@ -173,7 +278,12 @@
     "question": "En quoi une visite à Skorba diffère-t-elle de Ta’ Ħaġrat ?",
     "answer": "À Skorba, concentrez-vous sur la séquence de colonisation et de construction du temple. À Ta’ Ħaġrat, l’entrée en pierre est le point visuel le plus clair.",
     "accessNote": "Utilisez l’épingle d’entrée près de Żebbiegħ plutôt que dans le centre de Mġarr. Vérifiez ensemble les transports en commun et la fenêtre d'ouverture avant de voyager.",
-    "walkNote": "Commencez au point d'interprétation, comparez les vestiges inférieurs avec le plan du temple et suivez le chemin balisé pour revenir."
+    "walkNote": "Commencez au point d'interprétation, comparez les vestiges inférieurs avec le plan du temple et suivez le chemin balisé pour revenir.",
+    "tagline": "Traces de peuplement avant la période de construction des temples à Malte",
+    "hours": "Hiver, du 1er novembre 2026 au 3 janvier 2027 : tous les jours de 9h00 à 17h00. Du 4 janvier au 28 février 2027 : 9h00-17h00, fermé le mardi. Dernière entrée à 16h30. Consultez le calendrier officiel des fermetures pour les jours fériés.",
+    "fee": "Adultes 3,50 € ; 12-17 ans et tarifs préférentiels éligibles 3 € ; 6-11 ans 2,50 €.",
+    "duration": "25 à 45 minutes",
+    "mobility": "Les vestiges bas sont plus faciles à comprendre avec le plan du site. La visite exposée bénéficie d'une ombre limitée."
   },
   "ta-hagrat": {
     "history": "Ta’ Ħaġrat préserve un complexe de temples mégalithiques dans le village de Mġarr et fait partie du bien en série du patrimoine mondial de Malte.",
@@ -181,7 +291,12 @@
     "question": "Puis-je visiter Ta’ Ħaġrat et Skorba lors de la même sortie ?",
     "answer": "Oui. Ce sont des sites séparés avec des entrées séparées. Confirmez les deux horaires d'ouverture avant de voyager.",
     "accessNote": "Dirigez-vous vers l'entrée du village à Mġarr et vérifiez le calendrier des visiteurs avant d'ajouter Skorba à la même sortie.",
-    "walkNote": "Parcourez l'approche publique en direction de l'entrée, lisez la façade du complexe du côté de la vue, puis revenez par la sortie indiquée."
+    "walkNote": "Parcourez l'approche publique en direction de l'entrée, lisez la façade du complexe du côté de la vue, puis revenez par la sortie indiquée.",
+    "tagline": "Une porte mégalithique au cœur de Mġarr",
+    "hours": "Hiver, du 1er novembre 2026 au 3 janvier 2027 : tous les jours de 9h00 à 17h00. Du 4 janvier au 28 février 2027 : 9h00-17h00, fermé le mardi. Dernière entrée à 16h30. Consultez le calendrier officiel des fermetures pour les jours fériés.",
+    "fee": "Adultes 3,50 € ; 12-17 ans et tarifs préférentiels éligibles 3 € ; 6-11 ans 2,50 €. Achetez vos billets avant votre arrivée ; ces sites ne vendent pas de billets à la porte.",
+    "duration": "25 à 45 minutes",
+    "mobility": "Respectez l'itinéraire balisé autour de la façade du temple. Skorba est un site distinct avec son propre portail et son propre horaire de visite."
   },
   "gnejna-bay": {
     "history": "La vallée s'ouvre sur une baie de sable formée par les collines et le promontoire situé sous la tour Lippija. La pêche et les loisirs se partagent le littoral.",
@@ -189,7 +304,12 @@
     "question": "Puis-je voir la tour Lippija sans y monter à pied ?",
     "answer": "Regardez vers la crête depuis la plage par temps clair. Considérez la visite de la tour comme un itinéraire distinct du côté de Mġarr.",
     "accessNote": "Conduisez ou marchez sur la route principale depuis Mġarr, en laissant de l'énergie pour la montée du retour. Restez sur la chaussée ou le chemin public au lieu de descendre les pentes argileuses.",
-    "walkNote": "Commencez au bout de la route et suivez le sable vers le promontoire seulement jusqu'à ce que la rive publique reste ferme et dégagée."
+    "walkNote": "Commencez au bout de la route et suivez le sable vers le promontoire seulement jusqu'à ce que la rive publique reste ferme et dégagée.",
+    "tagline": "Une crique de sable sous la crête de Lippija",
+    "hours": "Visitez le rivage public à la lumière du jour. Suivez les drapeaux de plage et les avis saisonniers avant d'entrer dans la mer.",
+    "fee": "Pas de frais d’entrée à la plage sur la rive publique. Les services de plage payants sont séparés.",
+    "duration": "45 à 90 minutes à terre",
+    "mobility": "Prenez la route principale jusqu'au sable. Evitez les pentes argileuses molles et prévoyez du temps pour le retour en montée."
   },
   "ghajn-tuffieha-bay": {
     "history": "Les pentes argileuses et les promontoires de cette baie font partie d’un paysage côtier protégé. La descente sépare la plage de la route et donne des vues changeantes sur le rivage.",
@@ -197,7 +317,12 @@
     "question": "La vue vaut-elle la peine de s’arrêter sans prendre les escaliers ?",
     "answer": "Oui. Le palier supérieur constitue le point de vue le plus dégagé pour les visiteurs qui préfèrent éviter la descente.",
     "accessNote": "Définissez la destination sur Riviera Beach ou sur son escalier supérieur. Emportez de l'eau et prévoyez du temps supplémentaire pour la montée de retour.",
-    "walkNote": "Admirez la baie depuis le palier supérieur, descendez par les marches principales si cela vous convient, puis utilisez le même escalier pour revenir."
+    "walkNote": "Admirez la baie depuis le palier supérieur, descendez par les marches principales si cela vous convient, puis utilisez le même escalier pour revenir.",
+    "tagline": "Sable rouge accessible par un long escalier côtier",
+    "hours": "Le point de vue du public est meilleur à la lumière du jour. Vérifiez les drapeaux sur la plage avant de nager.",
+    "fee": "Accès gratuit aux escaliers et à la plage publique. Les services de location ou de restauration sont séparés.",
+    "duration": "45 à 90 minutes, escaliers compris",
+    "mobility": "Le palier supérieur offre la vue la plus dégagée sans l'escalier. Choisissez-le si une montée raide serait difficile."
   },
   "golden-bay": {
     "history": "Golden Bay est l'une des trois baies voisines de la côte nord-ouest. Sa large façade sablonneuse et son accès au niveau de la route en font une visite différente de l'approche escarpée de Għajn Tuffieħa.",
@@ -205,7 +330,12 @@
     "question": "Comment puis-je éviter d’être redirigé vers Riviera Beach ?",
     "answer": "Choisissez l’entrée de la carte Golden Bay et utilisez sa propre route d’accès. Riviera Beach est la prochaine baie au sud.",
     "accessNote": "Suivez l'entrée de Golden Bay plutôt que l'escalier menant à Riviera Beach. En haute saison, prévoir du temps pour la circulation à proximité des accès plage.",
-    "walkNote": "Marchez depuis l'accès principal sur le sable et revenez le long de la plage ouverte plutôt que d'emprunter les traces latérales usées dans la pente."
+    "walkNote": "Marchez depuis l'accès principal sur le sable et revenez le long de la plage ouverte plutôt que d'emprunter les traces latérales usées dans la pente.",
+    "tagline": "Une baie sablonneuse ouverte avec une approche depuis la route",
+    "hours": "Visite à la lumière du jour. Suivez les drapeaux et les avis pour la baignade et les services saisonniers.",
+    "fee": "L'accès à la plage publique est gratuit. La location, la nourriture et les autres services sont séparés.",
+    "duration": "45 à 90 minutes à terre",
+    "mobility": "Utilisez la propre approche et la promenade de Golden Bay. Pour une visite plus courte, restez près de l’accès principal à la plage."
   },
   "ghajn-tuffieha-tower": {
     "history": "La tour est l'un des postes de surveillance côtiers construits sous le règne des Chevaliers. La position du promontoire lui donnait des lignes de vue sur les baies de chaque côté.",
@@ -213,7 +343,12 @@
     "question": "Puis-je visiter la tour sans descendre sur l’une ou l’autre des plages ?",
     "answer": "Oui. Emprunter le chemin de la pointe supérieure et revenir sur la route. Traitez-le comme une visite extérieure.",
     "accessNote": "Utilisez l'approche du promontoire supérieur depuis le parking public et la zone de bus. Vous pouvez rester en hauteur au lieu de descendre les escaliers de la plage.",
-    "walkNote": "Suivez le sentier face à la côte jusqu'à une vue sûre sur la tour, puis revenez vers la route."
+    "walkNote": "Suivez le sentier face à la côte jusqu'à une vue sûre sur la tour, puis revenez vers la route.",
+    "tagline": "Une tour de guet de l'époque des chevaliers entre deux baies",
+    "hours": "Visitez l'extérieur depuis le chemin supérieur à la lumière du jour. Ce guide utilise l’approche extérieure.",
+    "fee": "L’approche publique en tournière et la vue extérieure sont gratuites.",
+    "duration": "20 à 35 minutes",
+    "mobility": "Vous pouvez accéder à la vue sans emprunter l'escalier de la plage. Restez sur la piste et éloignez-vous du bord de la falaise."
   },
   "lippija-tower": {
     "history": "La tour Lippija appartenait au réseau d'alerte côtière du XVIIe siècle. Sa position de crête au-dessus de Ġnejna explique pourquoi la structure est facilement visible au large.",
@@ -221,7 +356,12 @@
     "question": "Y a-t-il un itinéraire direct vers la plage depuis la tour ?",
     "answer": "Prévoyez une approche routière séparée vers la baie de Ġnejna. Ne considérez pas les sentiers escarpés situés sous la tour comme un chemin menant à la plage.",
     "accessNote": "Choisissez l’épingle de la tour au-dessus de Ġnejna et approchez-vous du côté de Mġarr. Évitez les chemins de champs privés et n'essayez pas de vous connecter par le bord de la falaise.",
-    "walkNote": "Empruntez un chemin clairement public pour accéder à une vue extérieure, puis revenez sur votre itinéraire avant que la lumière ne disparaisse."
+    "walkNote": "Empruntez un chemin clairement public pour accéder à une vue extérieure, puis revenez sur votre itinéraire avant que la lumière ne disparaisse.",
+    "tagline": "Un poste d'alerte côtier au-dessus de la baie de Ġnejna",
+    "hours": "Approche par l'intérieur des terres en plein jour. Considérez la tour comme une halte extérieure.",
+    "fee": "La vue extérieure depuis une approche publique est gratuite.",
+    "duration": "40 à 70 minutes pour l'approche et le retour",
+    "mobility": "N'utilisez pas la pente vers la mer pour vous connecter directement à la plage. Revenez sur votre itinéraire vers Mġarr."
   },
   "mosta-rotunda": {
     "history": "L'église du XIXe siècle a emprunté sa forme circulaire monumentale à des modèles classiques. L’incident à la bombe de la Seconde Guerre mondiale est devenu un élément important de l’histoire publique.",
@@ -229,7 +369,12 @@
     "question": "Par où dois-je commencer si mon temps est limité ?",
     "answer": "Commencez par l'extérieur de la place de la Rotonde, puis vérifiez l'accès des visiteurs à la nef et aux éventuelles zones de musée ou d'abri.",
     "accessNote": "Arrivez au centre de Mosta et marchez jusqu'à la place. À votre arrivée, distinguez la porte de l’église des entrées des éventuelles zones réservées aux visiteurs.",
-    "walkNote": "Commencez par traverser la place, entrez par la porte réservée aux visiteurs, puis regardez le dôme depuis le centre de la zone de plancher ouverte."
+    "walkNote": "Commencez par traverser la place, entrez par la porte réservée aux visiteurs, puis regardez le dôme depuis le centre de la zone de plancher ouverte.",
+    "tagline": "Un dôme circulaire géant et un abri de guerre",
+    "hours": "Visites standard : du lundi au vendredi de 9h30 à 17h30, le samedi de 9h30 à 16h30, le dimanche de 12h00 à 17h00. La fondation répertorie les fermetures pendant les vacances.",
+    "fee": "La fondation répertorie les expériences de visite distinctes et les inclusions de billets pour chacune.",
+    "duration": "45 à 75 minutes",
+    "mobility": "Décidez à l'entrée si vous souhaitez ajouter la crypte, le musée, le balcon ou l'abri. Prévoyez du temps pour les escaliers si vous visitez les zones inférieures."
   },
   "san-anton-gardens": {
     "history": "Les jardins se sont développés autour du palais Saint-Antoine et sont ensuite devenus un jardin public. Des allées formelles, des fontaines et des arbres matures confèrent au terrain son caractère distinctif.",
@@ -237,7 +382,12 @@
     "question": "La visite des jardins inclut-elle le palais présidentiel ?",
     "answer": "Le jardin public et la résidence présidentielle sont séparés. Suivez les panneaux indiquant les portes du jardin et respectez les contrôles d'accès résidentiels.",
     "accessNote": "Utilisez la porte du jardin public comme destination au lieu du palais présidentiel. Prévoir du temps de trajet pour les dernières rues à pied.",
-    "walkNote": "Suivez un chemin formel ouvert devant les fontaines, puis faites une boucle à travers l'ombre et revenez par une porte publique signée."
+    "walkNote": "Suivez un chemin formel ouvert devant les fontaines, puis faites une boucle à travers l'ombre et revenez par une porte publique signée.",
+    "tagline": "Allées formelles et fontaines autour d'un palais présidentiel",
+    "hours": "Utilisez les portes publiques signées à la lumière du jour et respectez l'heure de fermeture affichée.",
+    "fee": "Accès gratuit au jardin public. La résidence présidentielle est séparée.",
+    "duration": "35 à 60 minutes",
+    "mobility": "Choisissez les allées principales du jardin pour un circuit ombragé plus court. Revenez par une porte publique marquée."
   },
   "ta-qali-park": {
     "history": "Les environs de l’ancien aérodrome de Ta’ Qali ont été adaptés aux loisirs. Le parc national offre désormais un contraste spacieux et ouvert avec les rues denses des villes voisines.",
@@ -245,7 +395,12 @@
     "question": "Le musée de l'aviation fait-il partie de la même entrée du parc ?",
     "answer": "Considérez le musée comme un arrêt à part. Vérifiez sa propre entrée et ses horaires même si vous visitez les deux en une seule sortie.",
     "accessNote": "Utilisez le propre accès du parc par la route ou les transports en commun. Vérifiez votre itinéraire de bus ou de marche avant de combiner le parc avec le musée de l'aviation.",
-    "walkNote": "Choisissez d'abord une boucle à travers les pelouses et les sentiers. Ajoutez l'arrêt du musée séparé uniquement si vous avez le temps de vous déplacer entre les entrées."
+    "walkNote": "Choisissez d'abord une boucle à travers les pelouses et les sentiers. Ajoutez l'arrêt du musée séparé uniquement si vous avez le temps de vous déplacer entre les entrées.",
+    "tagline": "De vastes pelouses et des chemins publics sur un ancien terrain d'aviation",
+    "hours": "Utilisez les chemins publics pendant la journée et suivez les panneaux aux portes pour accéder au soir ou à un événement.",
+    "fee": "Les allées des parcs publics sont gratuites. Les événements et les attractions à proximité peuvent avoir une entrée séparée.",
+    "duration": "40 à 75 minutes",
+    "mobility": "Le parc et le musée de l'aviation ont des entrées différentes. Planifiez le transfert avant de vous engager dans une boucle plus longue."
   },
   "aviation-museum": {
     "history": "Le musée occupe les hangars de l’ancien aérodrome de Ta’ Qali. Ses avions survivants et restaurés montrent comment le rôle de l’aérodrome a changé au fil de la guerre et de l’aviation civile.",
@@ -253,7 +408,12 @@
     "question": "Qu’est-ce qu’il y a de mieux à voir lors d’une courte visite ?",
     "answer": "Choisissez un hangar et lisez les étiquettes des avions au fur et à mesure. Vérifiez quelles zones de restauration sont accessibles avant de planifier un circuit plus long.",
     "accessNote": "Utilisez la propre entrée du musée de l’air à Ta’ Qali et vérifiez ses horaires avant de marcher depuis un parc ou un arrêt de bus à proximité.",
-    "walkNote": "Commencez dans le hangar accessible et contournez les plus grands écrans. Revenez par les chemins désignés et gardez les espaces de restauration dégagés."
+    "walkNote": "Commencez dans le hangar accessible et contournez les plus grands écrans. Revenez par les chemins désignés et gardez les espaces de restauration dégagés.",
+    "tagline": "Avions historiques dans les hangars de l’ancien aérodrome de Malte",
+    "hours": "Du lundi au samedi de 9h00 à 17h00 ; Dimanche de 9h00 à 12h00. Le musée publie des fermetures pendant les jours fériés.",
+    "fee": "Adultes 9 € ; seniors et étudiants 7 € ; 3-12 ans 3 €.",
+    "duration": "60 à 90 minutes",
+    "mobility": "Vérifiez quels hangars et expositions publiques de restauration sont ouverts. Contournez les avions uniquement sur les itinéraires de visiteurs balisés."
   },
   "hagar-qim-mnajdra": {
     "history": "Le parc contient deux complexes mégalithiques distincts faisant partie du bien en série du patrimoine mondial de Malte. Leurs différentes élévations font du paysage un élément de la visite.",
@@ -261,7 +421,12 @@
     "question": "Dois-je accéder aux deux complexes depuis le même centre d’accueil ?",
     "answer": "Oui. Entrez par le centre d'accueil du parc et suivez l'itinéraire balisé jusqu'à Mnajdra après Ħaġar Qim.",
     "accessNote": "Accédez au centre d'accueil du parc archéologique partagé. La descente vers Mnajdra commence après l’admission, n’utilisez donc pas une destination côtière distincte.",
-    "walkNote": "Visitez Ħaġar Qim avant de descendre, puis faites une pause sur le chemin du retour pour une vue plus large des deux temples."
+    "walkNote": "Visitez Ħaġar Qim avant de descendre, puis faites une pause sur le chemin du retour pour une vue plus large des deux temples.",
+    "tagline": "Deux temples mégalithiques reliés par un chemin à flanc de colline",
+    "hours": "Hiver, du 1er novembre 2026 au 3 janvier 2027 : tous les jours de 9h00 à 17h00. Du 4 janvier au 28 février 2027 : 9h00-17h00, fermé le mardi. Dernière entrée à 16h30. Consultez le calendrier officiel des fermetures pour les jours fériés.",
+    "fee": "Adultes 10 € ; 12-17 ans et tarifs réduits éligibles 7,50 € ; 6-11 ans 5,50 €.",
+    "duration": "75 à 120 minutes pour les deux complexes",
+    "mobility": "Commencez par le centre d'accueil partagé et prévoyez de l'énergie pour le retour en montée depuis Mnajdra. Les toitures des abris ne couvrent pas le chemin entre les deux sites."
   },
   "blue-grotto": {
     "history": "L'érosion des vagues le long de la côte calcaire a façonné un groupe de grottes marines. La large arche visible depuis la route n'est qu'une partie de la formation côtière.",
@@ -269,7 +434,12 @@
     "question": "Le point d'embarquement des bateaux et le point de vue en bord de route sont-ils au même endroit ?",
     "answer": "Non, le point de vue se trouve au-dessus de la route côtière. Pour les bateaux, suivez les panneaux jusqu'au débarcadère de Wied iż-Żurrieq.",
     "accessNote": "Utilisez le point de vue en bord de route pour l'arche ou le débarcadère de Wied iż-Żurrieq pour une excursion en bateau. Planifiez le transfert séparément si vous avez l'intention de visiter les deux.",
-    "walkNote": "Commencez par le belvédère et observez l’arche derrière la barrière de sécurité. Continuez jusqu'au débarcadère uniquement si vous prévoyez de prendre le bateau ou de vous promener dans le port."
+    "walkNote": "Commencez par le belvédère et observez l’arche derrière la barrière de sécurité. Continuez jusqu'au débarcadère uniquement si vous prévoyez de prendre le bateau ou de vous promener dans le port.",
+    "tagline": "Une arche calcaire au-dessus d'un groupe de grottes marines",
+    "hours": "Utilisez le belvédère en bordure de route à la lumière du jour. L'exploitant du bateau publie des informations sur la navigation ; Les conditions météorologiques et maritimes régissent les départs.",
+    "fee": "Le belvédère en bord de route est gratuit. Achetez les billets de bateau séparément à Wied iż-Żurrieq.",
+    "duration": "20 à 30 minutes au belvédère ; prévoir du temps supplémentaire pour le bateau",
+    "mobility": "Le belvédère et le débarcadère ont des approches séparées. Choisissez le premier pour un arrêt photo facile ou le second pour la visite au niveau de l'eau."
   },
   "ghar-lapsi": {
     "history": "La petite crique et la cale de halage permettent depuis longtemps d'accéder à la mer en contrebas de Siġġiewi. Le cadre rocheux diffère des plages de sable plus au nord.",
@@ -277,7 +447,12 @@
     "question": "Puis-je visiter Għar Lapsi sans monter sur les rochers inférieurs ?",
     "answer": "Oui. Considérez-le comme un point de vue depuis un espace public ouvert et respectez toutes les restrictions d'accès locales.",
     "accessNote": "Empruntez la route côtière qui descend de Siġġiewi, mais vérifiez les avis d'accès locaux avant de commencer la descente. Prévoyez du temps pour le retour en montée.",
-    "walkNote": "Choisissez le premier point de vue public ouvert sur la crique. Faites demi-tour à chaque fermeture au lieu de descendre les rochers."
+    "walkNote": "Choisissez le premier point de vue public ouvert sur la crique. Faites demi-tour à chaque fermeture au lieu de descendre les rochers.",
+    "tagline": "Une crique rocheuse sous Siġġiewi",
+    "hours": "Utilisez les points de vue publics ouverts à la lumière du jour et suivez les avis de régénération et d'accès sur le site.",
+    "fee": "Il n'y a pas de ticket pour une visite depuis un espace public ouvert.",
+    "duration": "20 à 40 minutes",
+    "mobility": "Regardez d’abord l’entrée d’en haut. Ne descendez pas sur des rochers bruts et ne contournez pas une barrière fermée."
   },
   "ta-bistra": {
     "history": "Les catacombes près de Mosta préservent des sépultures taillées dans la roche distinctes des plus grands réseaux de Rabat. Les chambres visibles contribuent à expliquer la propagation des sites funéraires en dehors des anciens centres de peuplement.",
@@ -285,7 +460,12 @@
     "question": "Est-ce un bon arrêt sans rendez-vous n'importe quel jour ?",
     "answer": "Vérifiez les modalités d’ouverture d’Heritage Malta avant de partir. Visite uniquement par l'entrée autorisée.",
     "accessNote": "Définissez la destination sur l’entrée de Ta’ Bistra, à l’extérieur du centre de Mosta. Confirmez si le site est ouvert avant de venir de l'arrêt de bus ou du parking.",
-    "walkNote": "Suivre le parcours de visite autorisé jusqu'aux chambres et revenir par le même accès balisé, notamment là où le terrain se rétrécit."
+    "walkNote": "Suivre le parcours de visite autorisé jusqu'aux chambres et revenir par le même accès balisé, notamment là où le terrain se rétrécit.",
+    "tagline": "Chambres funéraires taillées dans la roche à l'extérieur de l'ancienne Mélite",
+    "hours": "Hiver, du 1er novembre 2026 au 28 février 2027 : 10h00-16h00 le dernier dimanche du mois. Dernière entrée à 15h30. Consultez le calendrier du site pour les ouvertures spéciales.",
+    "fee": "Adultes 5 €; personnes de 60 ans et plus et autres bénéficiaires du tarif réduit 3,50 €; enfants de 6 à 11 ans 2,50 €.",
+    "duration": "30 à 50 minutes lors d'une visite programmée",
+    "mobility": "Vérifiez quelles sections de l'itinéraire sont incluses lors de la réservation. Suivez le chemin de visite à côté des tombeaux."
   },
   "roman-baths": {
     "history": "Les bains sont un site archéologique de la période romaine situé à l'intérieur des terres, par rapport à la plage. Les niveaux et la maçonnerie survivants montrent une utilisation différente de la vallée par rapport aux loisirs côtiers d’aujourd’hui.",
@@ -293,6 +473,11 @@
     "question": "Les thermes romains se trouvent-ils sur le même parcours que les escaliers de la plage ?",
     "answer": "Non, les bains se trouvent à l’intérieur des terres, loin du rivage. Suivez la carte individuelle du site archéologique.",
     "accessNote": "Utilisez le repère intérieur sur la route Għajn Tuffieħa. Si vous le combinez avec une visite à la plage, prévoyez un arrêt séparé avant de descendre vers le rivage.",
-    "walkNote": "Approchez-vous du périmètre autorisé pour avoir une vue sur les vestiges, puis revenez sur la voie publique par où vous êtes venu."
+    "walkNote": "Approchez-vous du périmètre autorisé pour avoir une vue sur les vestiges, puis revenez sur la voie publique par où vous êtes venu.",
+    "tagline": "Maçonnerie romaine et pièces fouillées à l'intérieur des terres de la côte",
+    "hours": "Visitez les environs publics à la lumière du jour. Consultez le programme de l’exploitant du patrimoine avant d’envisager de pénétrer dans l’enceinte.",
+    "fee": "L'observation publique des abords de la route est gratuite. Toute visite organisée a ses propres conditions d'admission.",
+    "duration": "15 à 25 minutes du périmètre public",
+    "mobility": "Observez depuis le terrain public et respectez les limites de l’enceinte. La visite est séparée de l'escalier de la plage."
   }
 }

@@ -5,7 +5,12 @@
     "question": "Kan ik normaal gesproken de kapel binnengaan?",
     "answer": "Plan een buitenbezoek. Als de parochie een dienst aankondigt, kom dan vanaf de weg en laat ruimte vrij voor gelovigen op het voorplein.",
     "accessNote": "Benader via de plateauweg vanuit Dingli en plan de terugreis vóór zonsondergang. De kapel ligt vlakbij het radarstation; gebruik zijn eigen pin om het juiste uiteinde van de kliffen te kiezen.",
-    "walkNote": "Begin op het voorplein en vervolg dan alleen richting het uitzicht waar er een duidelijk openbaar pad op stevige ondergrond is. Keer via dezelfde weg terug naar de weg."
+    "walkNote": "Begin op het voorplein en vervolg dan alleen richting het uitzicht waar er een duidelijk openbaar pad op stevige ondergrond is. Keer via dezelfde weg terug naar de weg.",
+    "tagline": "Een kalkstenen kapel boven de Middellandse Zee",
+    "hours": "Kijk bij daglicht rond op het voorplein. Kerkdiensten en parochie-evenementen hebben hun eigen tijdschema.",
+    "fee": "De buitenkant langs de weg is vrij te bezichtigen.",
+    "duration": "15–25 minuten",
+    "mobility": "Het voorplein is de gemakkelijkste halte. Sla het onbeschermde terrein aan de klif over met jonge kinderen."
   },
   "buskett": {
     "history": "Buskett ontwikkelde zich als een bosrijk landgoed geassocieerd met het Ridders- en Verdala-paleis. De bomen markeren een zeldzame breuk in het droge, open landbouwlandschap van Malta.",
@@ -13,7 +18,12 @@
     "question": "Kan ik het paleis vanuit het bos bezoeken?",
     "answer": "De bospaden bieden uitzicht op het Verdala-paleis. Volg de openbare paden en keer om bij privépoorten.",
     "accessNote": "Gebruik de bosingang die op de kaart wordt weergegeven en zorg voor extra tijd voor de terugkeer bergopwaarts. De paleispoorten zijn geen kortere weg tussen valleipaden.",
-    "walkNote": "Loop de schaduw in, volg een openbaar valleipad en keer dan terug bij de eerste kruising waar de verdere route onduidelijk wordt."
+    "walkNote": "Loop de schaduw in, volg een openbaar valleipad en keer dan terug bij de eerste kruising waar de verdere route onduidelijk wordt.",
+    "tagline": "Schaduwrijke paden onder een paleis op een heuveltop",
+    "hours": "Gebruik de bospaden overdag en neem de tijd om vóór de avond terug te lopen.",
+    "fee": "Openbare bospaden zijn gratis toegankelijk.",
+    "duration": "45–75 minuten",
+    "mobility": "Kies een korte route vanaf de ingang voor een gezinswandeling. Valleipaden hebben oneffen en hellende gedeelten."
   },
   "verdala": {
     "history": "Het laat-zestiende-eeuwse paleis werd gebouwd voor grootmeester Hugues Loubenx de Verdalle. De ligging boven Buskett was geschikt als buitenverblijf en jachtgebied.",
@@ -21,7 +31,12 @@
     "question": "Is het paleis geopend als regulier museum?",
     "answer": "Beschouw het als een buitenstop. Zoek naar afzonderlijk aangekondigde publieke evenementen als je het binnenland wilt bezoeken.",
     "accessNote": "Gebruik Buskett als startpunt te voet. Als u met de auto komt, controleer dan waar openbaar parkeren is toegestaan ​​voordat u de weg langs het landgoed volgt.",
-    "walkNote": "Geniet eerst van het uitzicht op het paleis boven de bomen. Keer terug via een openbaar pad in het bos in plaats van verder te gaan door een paleispoort."
+    "walkNote": "Geniet eerst van het uitzicht op het paleis boven de bomen. Keer terug via een openbaar pad in het bos in plaats van verder te gaan door een paleispoort.",
+    "tagline": "Een jachtverblijf uit de Renaissance met uitzicht op Buskett",
+    "hours": "Bekijk de buitenkant vanaf een openbaar bospad bij daglicht. Gebruik voor elk interieurbezoek met ticket het gepubliceerde evenementenprogramma.",
+    "fee": "Het buitenaanzicht vanaf Buskett is gratis. Interieurevenementen hebben hun eigen boekingsregelingen.",
+    "duration": "20-30 minuten voor uitkijkpunten naar buiten",
+    "mobility": "Blijf buiten de erfgrens. Voor een rustiger uitzicht kunt u de bovenste openbare bospaden volgen."
   },
   "cart-ruts": {
     "history": "Op het Siġġiewi-plateau bevindt zich een van de dichtste sets van gepaarde groeven van Malta. Over hun datum en functie wordt gedebatteerd, wat de fysieke relaties tussen de bezuinigingen bijzonder nuttig maakt.",
@@ -29,7 +44,12 @@
     "question": "Welk schoeisel werkt het beste op het plateau?",
     "answer": "Draag schoenen met goede grip. De kalksteen is ongelijkmatig en ondiepe groeven zijn bij fel licht moeilijk te zien.",
     "accessNote": "Stel de bestemming in op Clapham Junction Cart Ruts op het Siġġiewi-plateau. Neem water mee en reken niet op schaduw als je de weg verlaat.",
-    "walkNote": "Volg een paar groeven over de open rots en keer dan terug als de grond kapot gaat of de route niet langer duidelijk is."
+    "walkNote": "Volg een paar groeven over de open rots en keer dan terug als de grond kapot gaat of de route niet langer duidelijk is.",
+    "tagline": "Parallelle groeven uitgesneden in het kalksteenplateau",
+    "hours": "Gebruik de openbare benadering bij daglicht wanneer de ondiepe sneden zichtbaar zijn.",
+    "fee": "Het open plateau heeft geen toegang met kaartjes voor het publiek.",
+    "duration": "30–45 minuten",
+    "mobility": "De wandeling gaat over blootliggende, oneffen rotsen. Draag water en vermijd het volgen van de groeven in de richting van abrupte druppels."
   },
   "laferla-cross": {
     "history": "Het kruis op de heuveltop maakt deel uit van het devotionele landschap van Siġġiewi. De ligging nabij de Annunciatiekapel maakt de bergkam tot een centraal punt tijdens lokale religieuze bijeenkomsten.",
@@ -37,7 +57,12 @@
     "question": "Hoe kun je het kruis en de kapel het beste combineren?",
     "answer": "Beschouw ze als twee stops op dezelfde klim. Bekijk de kapel vanaf de publiekstoegang en volg eventuele slagbomen afzonderlijk.",
     "accessNote": "Neem de tijd voor de beklimming vanuit Siġġiewi en daal af bij daglicht. Controleer de route rond de kapel op poorten of openbare evenementen voordat u vertrekt.",
-    "walkNote": "Klim richting het kruis, pauzeer waar de route boven de velden uitkomt en keer dan terug langs de klim in plaats van boerderijpaden te testen."
+    "walkNote": "Klim richting het kruis, pauzeer waar de route boven de velden uitkomt en keer dan terug langs de klim in plaats van boerderijpaden te testen.",
+    "tagline": "Een monument op een heuveltop boven de velden van Siġġiewi",
+    "hours": "Loop bij daglicht. Neem de tijd voor de afdaling voordat u bergopwaarts gaat.",
+    "fee": "De publieke toegankelijkheid en het buitenaanzicht zijn gratis.",
+    "duration": "45–75 minuten inclusief de klim",
+    "mobility": "De nadering kent steile stukken. Gebruik een lager gezichtspunt als iemand in uw groep de voorkeur geeft aan een kortere wandeling bergopwaarts."
   },
   "girgenti": {
     "history": "Het Girgentipaleis werd in de zeventiende eeuw gebouwd als buitenverblijf voor de inquisiteur. Later werd het een officiële residentie van de premier van Malta.",
@@ -45,7 +70,12 @@
     "question": "Moet ik een rondleiding door het paleisinterieur plannen?",
     "answer": "Plan een buitenbezoek langs de weg en vervolg uw weg door de vallei. Controleer de officiële aankondigingen voor elke afzonderlijk aangekondigde open dag.",
     "accessNote": "Gebruik de paleisbestemming vanuit Siġġiewi en plan een smalle, landelijke aanpak. Houd boerderijingangen, privépoorten en passeerplaatsen vrij.",
-    "walkNote": "Kies een toegestaan uitkijkpunt aan de openbare kant van de grens en gebruik vervolgens de weg waarop u bent aangekomen om uw bezoek voort te zetten."
+    "walkNote": "Kies een toegestaan uitkijkpunt aan de openbare kant van de grens en gebruik vervolgens de weg waarop u bent aangekomen om uw bezoek voort te zetten.",
+    "tagline": "Een landhuis van een inquisiteur in een terrasvormige vallei",
+    "hours": "Bekijk het landgoed vanaf de openbare weg bij daglicht. Toegang tot het interieur volgt op afzonderlijk aangekondigde evenementen.",
+    "fee": "Het buitenaanzicht vanaf de openbare weg is gratis.",
+    "duration": "15–25 minuten voor de buitenkant",
+    "mobility": "Blijf uit de buurt van privé-opritten. Gebruik een toegestane stopplaats in plaats van te stoppen op de smalle rijbaan."
   },
   "st-nicholas": {
     "history": "De parochiekerk verankert het centrum van Siġġiewi. De imposante kalkstenen verhoging weerspiegelt het belang van de parochiekerk op het Maltese dorpsplein.",
@@ -53,7 +83,12 @@
     "question": "Wanneer is het plein het gemakkelijkst te fotograferen?",
     "answer": "Probeer daglicht buiten de diensttijden, wanneer het gemakkelijker is om de hele kerk te bedekken zonder de deur te blokkeren.",
     "accessNote": "Navigeer naar het parochieplein in plaats van naar een kerk met een soortgelijke naam in een andere plaats. In het dorpscentrum rondt u de route te voet af.",
-    "walkNote": "Begin op het plein voor de volledige voorkant, stap dichterbij voor de gebeeldhouwde deuropening en volg dan de openbare zijstraten terug rond het plein."
+    "walkNote": "Begin op het plein voor de volledige voorkant, stap dichterbij voor de gebeeldhouwde deuropening en volg dan de openbare zijstraten terug rond het plein.",
+    "tagline": "Een kalkstenen parochiekerk met uitzicht op het oude plein van Siġġiewi",
+    "hours": "Bezoek het plein bij daglicht. Plan elke binnenstop volgens het aanbiddingsschema van de parochie.",
+    "fee": "Het plein is gratis te bezoeken. Maak voor speciale bezoeken gebruik van de arrangementen van de parochie.",
+    "duration": "20–35 minuten",
+    "mobility": "De hoofdgevel is zichtbaar vanaf de overkant van het plein, zodat u van de architectuur kunt genieten zonder de toegangstrappen te beklimmen."
   },
   "st-pauls-catacombs": {
     "history": "Deze uit rotsen gehouwen grafkamers lagen buiten de grenzen van het oude Melite. Hun verschillende grafvormen registreren veranderingen in de begrafenispraktijk gedurende meerdere eeuwen.",
@@ -61,7 +96,12 @@
     "question": "Is er iets te zien zonder elke trap af te gaan?",
     "answer": "Begin bij het bezoekerscentrum en kies een overzichtelijke kamerroute. De takken variëren in hoogte en trapdiepte.",
     "accessNote": "Houd rekening met extra wandeltijd buiten de grens van Mdina, vanaf het busgebied van Rabat. Kies de bezoekersingang aan St Agatha Street.",
-    "walkNote": "Lees het terreinplan voordat u afdaalt en kies één overzichtelijke tak tegelijk. Keer terug naar de ingang als de doorgangen te laag of te steil worden voor uw groep."
+    "walkNote": "Lees het terreinplan voordat u afdaalt en kies één overzichtelijke tak tegelijk. Keer terug naar de ingang als de doorgangen te laag of te steil worden voor uw groep.",
+    "tagline": "Uit rotsen gehouwen grafkamers onder Rabat",
+    "hours": "Winter, 1 november 2026 – 3 januari 2027: dagelijks 09.00 – 17.00 uur. Van 4 januari t/m 28 februari 2027: 09.00 – 17.00 uur, dinsdag gesloten. Laatste toegang 16.30 uur. Zie de officiële kalender voor vakantiesluitingen.",
+    "fee": "Volwassenen € 6; leeftijden 12–17 en in aanmerking komende concessies € 4,50; 6 t/m 11 jaar € 3,50.",
+    "duration": "1–2 uur",
+    "mobility": "Het bezoekerscentrum is een nuttige eerste stop. Kies voor hanteerbare takken onder de grond, omdat de hoogte van trappen en doorgangen varieert."
   },
   "st-agathas-catacombs": {
     "history": "De attractie combineert een vroegchristelijke begraafplaats en een geschilderde crypte die verband houdt met Sint Agatha. De twee ruimtes tonen verschillende toepassingen van dezelfde ondergrondse setting.",
@@ -69,7 +109,12 @@
     "question": "Is dit dezelfde ingang als de Catacomben van St. Paul?",
     "answer": "Nee. Gebruik de ingang van het Sint-Agatha-complex en controleer de eigen bezoekregeling voordat u afdaalt.",
     "accessNote": "Gebruik de Sint-Agatha-complexpin aan de Rabat-kant. Als u het combineert met de nabijgelegen nationale catacombensite, controleer dan eerst beide toegangsadressen.",
-    "walkNote": "Begin met de crypte, als deze open is, en vergelijk vervolgens de geverfde oppervlakken met de grafkamers. Volg de route van de gids terug naar daglicht."
+    "walkNote": "Begin met de crypte, als deze open is, en vergelijk vervolgens de geverfde oppervlakken met de grafkamers. Volg de route van de gids terug naar daglicht.",
+    "tagline": "Een geschilderde crypte en een vroegchristelijke begraafplaats",
+    "hours": "Boek rond het rondleidingschema van de operator. Gebruik de contactpagina om een ​​bezoek te regelen.",
+    "fee": "Vraag de exploitant naar het rondleidingsticket bij het regelen van een rondleiding.",
+    "duration": "35–60 minuten",
+    "mobility": "De ondergrondse kamers omvatten trappen. Vraag voordat u vertrekt welke delen van de route u gemakkelijk kunt bezoeken."
   },
   "domvs-romana": {
     "history": "De overblijfselen vertegenwoordigen een Romeins herenhuis nabij de oude stad Melite. De mozaïeken laten zien hoe een welvarend huishouden de ruimtes organiseerde die werden gebruikt voor het ontvangen van gasten.",
@@ -77,7 +122,12 @@
     "question": "Kan ik de mozaïeken bekijken zonder de ruïnes zelf te betreden?",
     "answer": "Gebruik de aangewezen uitkijkpunten van het museum. Ze bieden een heldere blik op de vloeren zonder eroverheen te lopen.",
     "accessNote": "Loop vanaf de toegangsweg Rabat – Mdina en volg de borden naar het museum. Gebruik de museumpin als bestemming in plaats van het oude stadscentrum.",
-    "walkNote": "Begin met de verklarende displays, ga verder naar het centrale mozaïek en gebruik het kijkpad rond de overige kamers."
+    "walkNote": "Begin met de verklarende displays, ga verder naar het centrale mozaïek en gebruik het kijkpad rond de overige kamers.",
+    "tagline": "Romeinse mozaïeken aan de rand van het oude Melite",
+    "hours": "Winter, 1 november 2026–3 januari 2027: dinsdag t/m zondag 09.00–17.00 uur. Van 4 januari t/m 28 februari 2027: 09.00 – 17.00 uur, gesloten op maandag en woensdag. Laatste toegang 16.30 uur. Zie de officiële kalender voor vakantiesluitingen.",
+    "fee": "Volwassenen € 6; leeftijden 12–17 en in aanmerking komende concessies € 4,50; 6-11 jaar € 3.",
+    "duration": "35–60 minuten",
+    "mobility": "Het museum vermeldt rolstoeltoegang. Gebruik aangewezen gezichtspunten om de mozaïekvloeren van bovenaf te bekijken."
   },
   "wignacourt-museum": {
     "history": "Het voormalige kerkelijke gebouw verbindt het erfgoed van het Sint-Pauluskapittel met een ondergronds complex met oorlogsschuilplaatsen.",
@@ -85,7 +135,12 @@
     "question": "Hoe moet ik mijn tijd verdelen tussen het museum en de ondergrondse route?",
     "answer": "Reserveer tijd voor de collectie voordat u afdaalt en vraag bij de receptie welke ondergrondse secties die dag geopend zijn.",
     "accessNote": "Loop vanaf de centrale straten van Rabat en richt je op de ingang van het museum in College Street. Bevestig bij de receptie hoe u de ondergrondse secties kunt bereiken.",
-    "walkNote": "Begin met het hoofdgebouw, daal alleen af naar de open ondergrondse ruimtes en eindig vervolgens in de galerijkamers als je nog tijd hebt."
+    "walkNote": "Begin met het hoofdgebouw, daal alleen af naar de open ondergrondse ruimtes en eindig vervolgens in de galerijkamers als je nog tijd hebt.",
+    "tagline": "Kerkelijke kamers boven de oorlogsschuilplaatsen van Rabat",
+    "hours": "Dagelijks 09:30–17:00 uur. Laatste toegang om 16.00 uur.",
+    "fee": "Volwassenen € 6; senioren van 61 jaar en ouder en studenten die hiervoor in aanmerking komen € 4,50; 7-11 jaar € 3,50; 6 jaar en jonger gratis.",
+    "duration": "60–90 minuten",
+    "mobility": "Vraag naar de stappen in de schuilplaatsen en de grot voordat je afdaalt. De bovengrondse collectie is afzonderlijk van de benedenruimtes te bezoeken."
   },
   "rabat-basilica": {
     "history": "De basiliek en de nabijgelegen grot staan centraal in Rabats traditie van Sint-Paulus. Het parochieplein werd een brandpunt van het religieuze leven rond die vereniging.",
@@ -93,7 +148,12 @@
     "question": "Kan ik de basiliek en het Wignacourt Museum combineren?",
     "answer": "Ja. Ze zijn dichtbij genoeg om te voet te bezoeken, maar controleer de kerkdiensten en de museumtoegang afzonderlijk.",
     "accessNote": "Kies de basiliek in Rabat in je kaartenapp. De kathedraal binnen de muren van Mdina heeft een soortgelijke toewijding maar een andere ingang.",
-    "walkNote": "Maak een kortsluiting rond het plein en betreed tijdens de bezoekerstoegang vanaf de publieke zijde. Reserveer tijd om apart naar het museum te lopen."
+    "walkNote": "Maak een kortsluiting rond het plein en betreed tijdens de bezoekerstoegang vanaf de publieke zijde. Reserveer tijd om apart naar het museum te lopen.",
+    "tagline": "Het parochieplein en de Sint-Paulustraditie van Rabat",
+    "hours": "Bekijk het plein bij daglicht en gebruik de dienstregeling van de parochie voor toegang rond de diensten.",
+    "fee": "Het openbare plein is gratis. Het aangrenzende museum heeft een eigen toegang.",
+    "duration": "20–40 minuten voor de basiliek en het plein",
+    "mobility": "Een kort bezoek kan zich concentreren op de gevel en het plein. Voeg de grot of het museum pas toe nadat je de aparte ingang hebt gecontroleerd."
   },
   "mdina-gate": {
     "history": "De barokke poort werd in 1724 geopend tijdens de wederopbouw van Mdina door grootmeester Vilhena na de aardbeving van 1693. De eerder geblokkeerde vermelding is ernaast zichtbaar.",
@@ -101,7 +161,12 @@
     "question": "Waar kan ik de volledige poort fotograferen zonder de brug te blokkeren?",
     "answer": "Blijf op de aanloop vóór de brug en laat de bezoekersstroom passeren. De offsetweergave toont ook het aangrenzende fort.",
     "accessNote": "Gebruik de bushaltes aan de Rabat-kant en steek te voet over naar de brug. Weekenddrukte is het gemakkelijkst te vermijden door ruimte vrij te laten tijdens de nadering.",
-    "walkNote": "Kijk naar de oude opening voordat je oversteekt, ga door de ceremoniële boog en ga dan opzij op het plein voor het uitzicht achterom."
+    "walkNote": "Kijk naar de oude opening voordat je oversteekt, ga door de ceremoniële boog en ga dan opzij op het plein voor het uitzicht achterom.",
+    "tagline": "De barokke toegang tot de oude ommuurde stad van Malta",
+    "hours": "Bewandel de openbare toegangsweg bij daglicht voor het beste zicht op het metselwerk en de reliëfs.",
+    "fee": "De openbare brug en toegangspoort zijn gratis toegankelijk.",
+    "duration": "15–25 minuten",
+    "mobility": "Gebruik de nadering vóór de brug voor de breedste foto. Laat ruimte vrij voor overstekende mensen en verkeer dat gebruik maakt van de poort."
   },
   "mdina-cathedral": {
     "history": "De barokke kathedraal van Lorenzo Gafà verving het middeleeuwse gebouw dat tijdens de aardbeving van 1693 werd beschadigd. De gepaarde torens omlijsten de hoofdtoegang over het plein.",
@@ -109,7 +174,12 @@
     "question": "Is dit dezelfde Sint-Pauluskerk als de basiliek in Rabat?",
     "answer": "Nee. Dit is de kathedraal binnen de muren van Mdina. De basiliek van Rabat is een aparte kerk buiten de stad.",
     "accessNote": "Loop Mdina binnen via de hoofdingang en zorg voor extra tijd op de smalle straatjes als er groepen passeren. Gebruik het kathedraalplein als laatste tussenpunt.",
-    "walkNote": "Bekijk de torens vanaf de overkant van het plein en bezoek vervolgens het toegankelijke interieur. Ga terug naar het plein voordat je verder gaat naar het museum of de bastions."
+    "walkNote": "Bekijk de torens vanaf de overkant van het plein en bezoek vervolgens het toegankelijke interieur. Ga terug naar het plein voordat je verder gaat naar het museum of de bastions.",
+    "tagline": "De barokke kathedraal met twee torens van Lorenzo Gafà",
+    "hours": "Maandag t/m zaterdag 09.30–16.45 uur. Laatste tickettoegang tot de kathedraal: 16.30 uur; kaartverkoop tot 16.15 uur. Zondag, feestdagen en diensten volgen het schema van de kathedraal.",
+    "fee": "Combiticket kathedraal en museum: volwassenen € 15; senioren van 60+ en in aanmerking komende studenten € 10; t/m 12 jaar gratis.",
+    "duration": "60-90 minuten voor kathedraal en museum",
+    "mobility": "Reserveer apart tijd voor het museum. Religieuze diensten kunnen de toegang tot de kathedraal wijzigen, terwijl het museum zijn eigen openingstijden volgt."
   },
   "natural-history-museum": {
     "history": "De collectie is gevestigd in het Vilhena-paleis, een barok gebouw dicht bij de hoofdpoort van Mdina. De ligging verbindt de natuurlijke historie van Malta met een van de ceremoniële ingangen van de stad.",
@@ -117,7 +187,12 @@
     "question": "Waar moet ik prioriteit aan geven bij een kort bezoek?",
     "answer": "Begin met een gedeelte dat je interesseert, zoals geologie of dieren in het wild, en ga dan terug naar de binnenplaats voor de voorgevel van het paleis.",
     "accessNote": "Ga te voet Mdina binnen en vind Vilhena Palace net binnen de hoofdingang. Het is een efficiënte eerste stop als u vanuit Rabat arriveert.",
-    "walkNote": "Steek de binnenplaats over, bekijk de displays die u interesseren en ga dan terug naar buiten om de ingang van het paleis bij daglicht te bestuderen."
+    "walkNote": "Steek de binnenplaats over, bekijk de displays die u interesseren en ga dan terug naar buiten om de ingang van het paleis bij daglicht te bestuderen.",
+    "tagline": "Malta's rotsen, fossielen en dieren in het wild in Vilhena Palace",
+    "hours": "Winter, 1 november 2026–3 januari 2027: dinsdag t/m zondag 09.00–17.00 uur. Van 4 januari t/m 28 februari 2027: 09.00 – 17.00 uur, gesloten op maandag en woensdag. Laatste toegang 16.30 uur. Zie de officiële kalender voor vakantiesluitingen.",
+    "fee": "Volwassenen € 5; leeftijden 12–17 en in aanmerking komende concessies € 3,50; 6 t/m 11 jaar € 2,50.",
+    "duration": "40–70 minuten",
+    "mobility": "Begin met geologie of dieren in het wild als de tijd kort is. Voor paleisarchitectuur pauzeer je op de binnenplaats voordat je de tentoonstellingsruimtes betreedt."
   },
   "palazzo-falson": {
     "history": "Het huis bewaart lagen van de binnenlandse architectuur en de collectie samengesteld door Olof Gollcher. De kamers zijn klein genoeg om als woonruimtes te dienen in plaats van als grote galerijen.",
@@ -125,7 +200,12 @@
     "question": "Kan ik dit toevoegen aan een korte Mdina-wandeling?",
     "answer": "Ja. Kom binnen via Villegaignon Street en plan het museum als een aparte halte voordat je verder loopt richting de bastions.",
     "accessNote": "Volg de Villegaignonstraat vanaf de hoofdingang en zoek naar de bezoekersingang van het huis. Houd tijd over voor de wandeling terug naar Rabat als u een bus gebruikt.",
-    "walkNote": "Pauzeer eerst op de binnenplaats en volg dan de open kamers en trappen in de voorgestelde volgorde van het museum."
+    "walkNote": "Pauzeer eerst op de binnenplaats en volg dan de open kamers en trappen in de voorgestelde volgorde van het museum.",
+    "tagline": "Een middeleeuws herenhuis en de Gollcher-collectie",
+    "hours": "dinsdag t/m zondag vanaf 10.00 uur; laatste toegang om 16.00 uur. Gesloten Goede Vrijdag, Paaszondag, Eerste Kerstdag en Nieuwjaarsdag.",
+    "fee": "Volwassenen € 12,50; in aanmerking komende studenten en senioren € 6. Begeleide kinderen van 6 t/m 12 jaar gratis; kinderen onder de 6 jaar worden niet toegelaten.",
+    "duration": "45–75 minuten",
+    "mobility": "De woning beschikt over compacte kamers en trappen. Maak gebruik van de audiogids en bekijk het bezoekersbeleid van het museum als je met kinderen reist."
   },
   "carmelite-priory": {
     "history": "De Karmelieten vestigden zich in de zeventiende eeuw in Mdina. De kerk en priorij laten zowel de publieke als de rustigere gemeenschappelijke kant van die geschiedenis zien.",
@@ -133,7 +213,12 @@
     "question": "Is de priorij nog steeds een religieuze plek?",
     "answer": "Ja. Gebruik de bezoekersingang en volg het evenementen- en serviceschema van de priorij.",
     "accessNote": "Loop de oude stad in en gebruik het adres Villegaignon Street. Controleer de dienstregeling van de priorij voordat u een binnenbezoek plant.",
-    "walkNote": "Bekijk de kerkgevel vanaf de straat, bezoek de ruimtes die die dag open zijn en laat tijdens de diensten stille plekken vrij."
+    "walkNote": "Bekijk de kerkgevel vanaf de straat, bezoek de ruimtes die die dag open zijn en laat tijdens de diensten stille plekken vrij.",
+    "tagline": "Een rustige priorij achter de smalle straatjes van Mdina",
+    "hours": "Gebruik het service- en evenementenschema van de priorij. Houd erediensten vrij tijdens diensten.",
+    "fee": "De priorij publiceert toegangs- en boekingsgegevens voor de geadverteerde bezoeken en evenementen.",
+    "duration": "20–45 minuten",
+    "mobility": "De straatgevel is een waardevolle korte stop. Time het interieurbezoek apart als er een onderhoudsbeurt plaatsvindt."
   },
   "greek-gate": {
     "history": "De Griekse Poort behoudt een secundaire toegang tot Mdina via de verdedigingsmuren. Het barokke werk staat tegen veel oudere vestingwerken.",
@@ -141,7 +226,12 @@
     "question": "Kan ik tussen de twee Mdina-poorten lopen?",
     "answer": "Ja. Gebruik de interne rijstroken en volg de openbare toegangsborden rond eventuele werkzaamheden aan de vestingwerken.",
     "accessNote": "Benader vanaf de Mdina-rijstroken of de openbaar toegankelijke lagere route en controleer de toegangsmededelingen. Houd rekening met een stuk bergopwaarts, in welke richting u ook kiest.",
-    "walkNote": "Bekijk de bocht in de toegang voordat je onder de boog doorgaat en draai je dan om voor de relatie tussen de poort en de muur."
+    "walkNote": "Bekijk de bocht in de toegang voordat je onder de boog doorgaat en draai je dan om voor de relatie tussen de poort en de muur.",
+    "tagline": "Een oudere passage door de gelaagde verdedigingswerken van Mdina",
+    "hours": "Gebruik de publieke aanpak bij daglicht. Volg eventuele toegangsborden waar werkzaamheden plaatsvinden.",
+    "fee": "Vrij te zien vanaf de openbare rijstroken en de toegang tot de poort.",
+    "duration": "15–25 minuten",
+    "mobility": "De bestrating op de lagere toegang is hellend. Benader via de binnenste rijstroken voor een korter bezoek vanaf de hoofdingang."
   },
   "chadwick-lakes": {
     "history": "De vallei heeft een reeks kunstmatige dammen die verband houden met het negentiende-eeuwse waterbeheer. De hoeveelheid stilstaand water verandert met regenval.",
@@ -149,7 +239,12 @@
     "question": "Zijn de meren na een droge periode een bezoek waard?",
     "answer": "De vallei en de dammen zijn nog steeds zichtbaar. Verwacht een drogere wandeling en plan om terug te keren waar het pad ruig wordt.",
     "accessNote": "Kies een openbaar toegangspunt tot de vallei op de kaart en controleer de omstandigheden na regen. Vertrouw niet op een doorgang over elke stuw.",
-    "walkNote": "Loop langs de waterloop naar de volgende toegankelijke dam en keer op dezelfde manier terug als een oversteekplaats modderig of onder water staat."
+    "walkNote": "Loop langs de waterloop naar de volgende toegankelijke dam en keer op dezelfde manier terug als een oversteekplaats modderig of onder water staat.",
+    "tagline": "Stenen dammen in een seizoensgebonden Maltese vallei",
+    "hours": "Loop bij daglicht en verlaat de vallei bij hevige regen. De waterlopen reageren snel op afvloeiing.",
+    "fee": "Voor openbare wandelroutes is geen kaartje vereist.",
+    "duration": "45–75 minuten",
+    "mobility": "Kies een heen-en-terug-route als de oversteekplaatsen nat zijn. Vertrouw niet op stapstenen of stuwen om een ​​lus te voltooien."
   },
   "victoria-lines": {
     "history": "De negentiende-eeuwse Britse verdedigingslinie gebruikte de natuurlijke helling van Malta om een eilandbarrière te creëren. Binġemma is een onderdeel van een veel langer systeem.",
@@ -157,7 +252,12 @@
     "question": "Is het Binġemma-gedeelte geschikt voor een heen-en-weerwandeling?",
     "answer": "Ja. Gebruik een bekende publieke benadering en traceer deze, vooral als het verdere pad onduidelijk wordt.",
     "accessNote": "Navigeer naar de sectie Binġemma Gap. De naam Victoria Lines bestrijkt een veel langer gebied, dus een generieke bestemming kan u naar een andere wijk brengen.",
-    "walkNote": "Volg een kort gemarkeerd of duidelijk openbaar segment langs de muur en volg dit vanaf een duidelijk oriëntatiepunt."
+    "walkNote": "Volg een kort gemarkeerd of duidelijk openbaar segment langs de muur en volg dit vanaf een duidelijk oriëntatiepunt.",
+    "tagline": "Een Britse verdedigingsmuur gebouwd langs een natuurlijke helling",
+    "hours": "Verken de openbare Binġemma-aanpak bij daglicht en keer dan terug voordat het pad moeilijk te volgen wordt.",
+    "fee": "Het openbare wandelgedeelte heeft geen toegangsbewijs.",
+    "duration": "45–90 minuten",
+    "mobility": "Draag schoenen met grip. De muur en grondwerken bevinden zich boven oneffen terrein en moeten vanaf het pad worden bekeken."
   },
   "fomm-ir-rih": {
     "history": "De baai ligt in een ruig kustlandschap waar breuken en erosie de kliffen en de inham hebben gevormd. De Maltese naam verwijst naar de monding van de wind.",
@@ -165,7 +265,12 @@
     "question": "Moet ik alleen voor een foto naar de kust afdalen?",
     "answer": "Nee. Het bovenste landwaartse zicht toont de vorm van de baai en vermijdt het steile, losse deel van de afdaling.",
     "accessNote": "Benader via Baħrija en plan uw terugkeer voordat u afgelegen lokale wegen aflegt. Kies een openbaar uitkijkpunt landwaarts voor de meest eenvoudige stop.",
-    "walkNote": "Volg de landinwaartse route naar een stabiel uitkijkpunt en keer dan via dezelfde route terug zonder de steile kustafdaling te proberen."
+    "walkNote": "Volg de landinwaartse route naar een stabiel uitkijkpunt en keer dan via dezelfde route terug zonder de steile kustafdaling te proberen.",
+    "tagline": "Een dramatische inham gevormd door breuken en erosie",
+    "hours": "Kies bij daglicht een openbaar uitkijkpunt landinwaarts en vermijd de gladde afdaling na regen.",
+    "fee": "Het openbare zicht in het binnenland is gratis.",
+    "duration": "30-60 minuten vanaf de landwaartse nadering",
+    "mobility": "Bezoek het vanwege het hoge uitzicht in plaats van de kust als u met kinderen reist of liever een steil pad vermijdt."
   },
   "skorba": {
     "history": "Opgravingen in Skorba hebben bewijs opgeleverd van nederzetting vóór de tempelfase. De lage overblijfselen zijn belangrijk vanwege de volgorde die ze behouden, maar ook vanwege hun hoogte.",
@@ -173,7 +278,12 @@
     "question": "Hoe verschilt een bezoek aan Skorba van Ta’ Ħaġrat?",
     "answer": "Bij Skorba concentreer je je op de volgorde van nederzettingen en tempelbouw. Bij Ta’ Ħaġrat is de stenen ingang de duidelijkere visuele focus.",
     "accessNote": "Gebruik de toegangspin in de buurt van Żebbiegħ in plaats van in het centrum van Mġarr. Controleer het openbaar vervoer en het openingsraam samen voordat u op reis gaat.",
-    "walkNote": "Begin bij het interpretatiepunt, vergelijk de lagere overblijfselen met het tempelplan en volg het gemarkeerde pad terug naar buiten."
+    "walkNote": "Begin bij het interpretatiepunt, vergelijk de lagere overblijfselen met het tempelplan en volg het gemarkeerde pad terug naar buiten.",
+    "tagline": "Sporen van nederzettingen vóór de tempelbouwperiode op Malta",
+    "hours": "Winter, 1 november 2026 – 3 januari 2027: dagelijks 09.00 – 17.00 uur. Van 4 januari t/m 28 februari 2027: 09.00 – 17.00 uur, dinsdag gesloten. Laatste toegang 16.30 uur. Zie de officiële kalender voor vakantiesluitingen.",
+    "fee": "Volwassenen € 3,50; leeftijden 12–17 en in aanmerking komende concessies € 3; 6 t/m 11 jaar € 2,50.",
+    "duration": "25–45 minuten",
+    "mobility": "De lage overblijfselen zijn het gemakkelijkst te begrijpen met het locatieplan. Het blootgestelde bezoek heeft beperkte schaduw."
   },
   "ta-hagrat": {
     "history": "Ta’ Ħaġrat bewaart een megalithisch tempelcomplex in het dorp Mġarr en maakt deel uit van het werelderfgoed van Malta.",
@@ -181,7 +291,12 @@
     "question": "Kan ik Ta’ Ħaġrat en Skorba tijdens hetzelfde uitje bezoeken?",
     "answer": "Ja. Het zijn aparte terreinen met aparte ingangen. Bevestig beide openingsschema's voordat u op reis gaat.",
     "accessNote": "Ga naar de dorpsingang in Mġarr en bekijk het bezoekersschema voordat je Skorba aan hetzelfde uitje toevoegt.",
-    "walkNote": "Loop via de publiekstoegang richting de entree, lees de voorzijde van het complex vanaf de kijkzijde en keer vervolgens terug via de gemarkeerde uitgang."
+    "walkNote": "Loop via de publiekstoegang richting de entree, lees de voorzijde van het complex vanaf de kijkzijde en keer vervolgens terug via de gemarkeerde uitgang.",
+    "tagline": "Een megalithische deuropening in het hart van Mġarr",
+    "hours": "Winter, 1 november 2026 – 3 januari 2027: dagelijks 09.00 – 17.00 uur. Van 4 januari t/m 28 februari 2027: 09.00 – 17.00 uur, dinsdag gesloten. Laatste toegang 16.30 uur. Zie de officiële kalender voor vakantiesluitingen.",
+    "fee": "Volwassenen € 3,50; leeftijden 12–17 en in aanmerking komende concessies € 3; 6 t/m 11 jaar € 2,50. Koop kaartjes voor aankomst; deze sites verkopen geen kaartjes aan de poort.",
+    "duration": "25–45 minuten",
+    "mobility": "Houd de gemarkeerde route rond de tempelgevel aan. Skorba is een aparte camping met een eigen poort en bezoekschema."
   },
   "gnejna-bay": {
     "history": "De vallei komt uit op een zandbaai gevormd door de heuvels en de landtong onder de Lippija-toren. Visserij en recreatie delen de kustlijn.",
@@ -189,7 +304,12 @@
     "question": "Kan ik de Lippija-toren zien zonder ernaartoe te lopen?",
     "answer": "Kijk bij helder weer vanaf het strand naar de bergkam. Beschouw een torenbezoek als een aparte route vanaf de Mġarr-kant.",
     "accessNote": "Rijd of loop over de hoofdweg vanuit Mġarr en laat energie over voor de terugklim. Blijf op de rijbaan of het openbare pad in plaats van de kleihellingen af ​​te dalen.",
-    "walkNote": "Begin aan het einde van de weg en volg het zand richting de landtong, tot zover de openbare oever stevig en helder blijft."
+    "walkNote": "Begin aan het einde van de weg en volg het zand richting de landtong, tot zover de openbare oever stevig en helder blijft.",
+    "tagline": "Een zandbaai onder de Lippija-bergkam",
+    "hours": "Bezoek de openbare wal bij daglicht. Volg de strandvlaggen en seizoensberichten voordat u de zee ingaat.",
+    "fee": "Geen toegang tot het strand aan de openbare kust. Betaalde stranddiensten zijn gescheiden.",
+    "duration": "45-90 minuten aan wal",
+    "mobility": "Neem de hoofdweg naar het zand. Vermijd de zachte kleihellingen en laat tijd over voor de terugkeer bergopwaarts."
   },
   "ghajn-tuffieha-bay": {
     "history": "De kleihellingen en landtongen van deze baai maken deel uit van een beschermd kustlandschap. De afdaling scheidt het strand van de weg en geeft wisselende uitzichten op de kust.",
@@ -197,7 +317,12 @@
     "question": "Is het uitzicht de moeite waard om te stoppen zonder de trap te nemen?",
     "answer": "Ja. De bovenste overloop is het duidelijkste uitzichtpunt voor bezoekers die de afdaling liever vermijden.",
     "accessNote": "Stel de bestemming in op Riviera Beach of de toegang via de bovenste trap. Neem water mee en zorg voor extra tijd voor de terugklim.",
-    "walkNote": "Neem de baai in vanaf de bovenste overloop, daal indien mogelijk af via de hoofdtrap en gebruik dan dezelfde trap terug."
+    "walkNote": "Neem de baai in vanaf de bovenste overloop, daal indien mogelijk af via de hoofdtrap en gebruik dan dezelfde trap terug.",
+    "tagline": "Rood zand bereikbaar via een lange kusttrap",
+    "hours": "Het publieke standpunt is het beste bij daglicht. Controleer de vlaggen op het strand voordat u gaat zwemmen.",
+    "fee": "Gratis toegang tot de trappen en het openbare strand. Verhuur- of foodservices zijn gescheiden.",
+    "duration": "45–90 minuten inclusief de trap",
+    "mobility": "De bovenste overloop heeft zonder trap het duidelijkste zicht. Kies ervoor als een steile klim moeilijk zou zijn."
   },
   "golden-bay": {
     "history": "Golden Bay is een van de drie aangrenzende baaien aan de noordwestkust. De brede zandgevel en de toegang vanaf de weg maken het een ander bezoek dan de steile toegang tot Għajn Tuffieħa.",
@@ -205,7 +330,12 @@
     "question": "Hoe voorkom ik dat ik naar Riviera Beach wordt geleid?",
     "answer": "Kies de Golden Bay-kaartingang en gebruik de eigen toegangsweg. Riviera Beach is de volgende baai in het zuiden.",
     "accessNote": "Volg de ingang van Golden Bay in plaats van de trap naar Riviera Beach. Houd in het hoogseizoen rekening met het verkeer in de buurt van de strandtoegangen.",
-    "walkNote": "Loop vanaf de hoofdtoegang over het zand en keer terug langs het open strand in plaats van over versleten zijpaden op de helling te lopen."
+    "walkNote": "Loop vanaf de hoofdtoegang over het zand en keer terug langs het open strand in plaats van over versleten zijpaden op de helling te lopen.",
+    "tagline": "Een open zandbaai met toegang vanaf de weg",
+    "hours": "Bezoek bij daglicht. Volg vlaggen en mededelingen voor zwem- en seizoensdiensten.",
+    "fee": "De openbare toegang tot het strand is gratis. Huur, eten en andere diensten zijn gescheiden.",
+    "duration": "45-90 minuten aan wal",
+    "mobility": "Maak gebruik van de eigen aanpak en promenade van Golden Bay. Voor een korter bezoek kunt u in de buurt van de belangrijkste toegang tot het strand verblijven."
   },
   "ghajn-tuffieha-tower": {
     "history": "De toren is een van de wachtposten aan de kust die tijdens het bewind van de Ridders zijn gebouwd. Door de landtongpositie waren er zichtlijnen over de baaien aan weerszijden.",
@@ -213,7 +343,12 @@
     "question": "Kan ik de toren bezoeken zonder naar een van beide stranden af te dalen?",
     "answer": "Ja. Gebruik het bovenste kopakkerpad en keer terug naar de weg. Beschouw het als een buitenbezoek.",
     "accessNote": "Gebruik de bovenste kopakker vanaf het openbare parkeer- en busgebied. Je kunt op een hoger gelegen terrein blijven in plaats van de strandtrap af te dalen.",
-    "walkNote": "Volg het pad naar de kust slechts tot een veilig zicht op de toren en draai dan terug naar de weg."
+    "walkNote": "Volg het pad naar de kust slechts tot een veilig zicht op de toren en draai dan terug naar de weg.",
+    "tagline": "Een uitkijktoren uit het riddertijdperk tussen twee baaien",
+    "hours": "Bezoek bij daglicht de buitenkant vanaf het bovenste pad. Deze gids maakt gebruik van de externe benadering.",
+    "fee": "De openbare landtongtoegang en het buitenaanzicht zijn gratis.",
+    "duration": "20–35 minuten",
+    "mobility": "U kunt het uitzicht bereiken zonder de strandtrap te nemen. Blijf op het spoor en weg van de rand van de klif."
   },
   "lippija-tower": {
     "history": "De Lippija-toren maakte deel uit van het zeventiende-eeuwse kustwaarschuwingsnetwerk. De ligging van de nok boven Ġnejna verklaart waarom de constructie offshore goed zichtbaar is.",
@@ -221,7 +356,12 @@
     "question": "Is er een directe route vanaf de toren naar het strand?",
     "answer": "Plan een aparte wegtoegang tot de baai van Ġnejna. Beschouw steile paden onder de toren niet als een route naar het strand.",
     "accessNote": "Kies de torenpin boven Ġnejna en nader vanaf de Mġarr-kant. Vermijd privéveldpaden en probeer niet via de rand van de klif verbinding te maken.",
-    "walkNote": "Gebruik een duidelijk openbaar pad naar een buitenaanzicht en volg uw route voordat het licht vervaagt."
+    "walkNote": "Gebruik een duidelijk openbaar pad naar een buitenaanzicht en volg uw route voordat het licht vervaagt.",
+    "tagline": "Een kustwaarschuwingspost boven de baai van Ġnejna",
+    "hours": "Benader bij daglicht vanaf de binnenzijde. Beschouw de toren als een buitenstop.",
+    "fee": "Het buitenaanzicht vanuit een publieke invalshoek is vrij.",
+    "duration": "40-70 minuten voor de nadering en terugkeer",
+    "mobility": "Gebruik het zeewaartse talud niet om rechtstreeks op het strand aan te sluiten. Volg uw route richting Mġarr."
   },
   "mosta-rotunda": {
     "history": "De negentiende-eeuwse kerk ontleent haar monumentale ronde vorm aan klassieke modellen. Het bomincident uit de Tweede Wereldoorlog werd een belangrijk onderdeel van het publieke verhaal.",
@@ -229,7 +369,12 @@
     "question": "Waar moet ik beginnen als ik weinig tijd heb?",
     "answer": "Begin met de buitenkant op Rotunda Square en controleer vervolgens de bezoekerstoegang voor het schip en eventuele museum- of schuilplaatsen.",
     "accessNote": "Aankomst in het centrum van Mosta en loop naar het plein. Onderscheid bij binnenkomst de kerkdeur van de ingangen voor eventuele aparte bezoekersruimtes.",
-    "walkNote": "Begin aan de overkant van het plein, ga naar binnen via de daarvoor bestemde bezoekersdeur en kijk vervolgens vanuit het midden van het open vloeroppervlak omhoog naar de koepel."
+    "walkNote": "Begin aan de overkant van het plein, ga naar binnen via de daarvoor bestemde bezoekersdeur en kijk vervolgens vanuit het midden van het open vloeroppervlak omhoog naar de koepel.",
+    "tagline": "Een gigantische ronde koepel en een schuilplaats in oorlogstijd",
+    "hours": "Standaardrondleidingen: maandag t/m vrijdag 09.30–17.30 uur, zaterdag 09.30–16.30 uur, zondag 12.00–17.00 uur. De stichting vermeldt de vakantiesluitingen.",
+    "fee": "De stichting somt afzonderlijke bezoekerservaringen op en de ticketinsluitingen voor elk.",
+    "duration": "45–75 minuten",
+    "mobility": "Bepaal bij de ingang of je de crypte, het museum, het balkon of de schuilplaats wilt toevoegen. Neem de tijd voor de trap als u de lagere gebieden bezoekt."
   },
   "san-anton-gardens": {
     "history": "De tuinen ontwikkelden zich rond het San Anton-paleis en werden later een openbare tuin. Formele paden, fonteinen en volwassen bomen geven het terrein zijn onderscheidende karakter.",
@@ -237,7 +382,12 @@
     "question": "Omvat het tuinbezoek het presidentiële paleis?",
     "answer": "De openbare tuin en de presidentiële residentie zijn gescheiden. Volg de borden voor de tuinpoorten en respecteer de toegangscontroles voor woningen.",
     "accessNote": "Gebruik de openbare tuinpoort als bestemming in plaats van het presidentiële paleis. Houd rekening met reistijd voor de laatste straten te voet.",
-    "walkNote": "Volg een open formeel pad langs de fonteinen, loop dan door de schaduw en keer terug via een aangegeven openbare poort."
+    "walkNote": "Volg een open formeel pad langs de fonteinen, loop dan door de schaduw en keer terug via een aangegeven openbare poort.",
+    "tagline": "Formele paden en fonteinen rond een presidentieel paleis",
+    "hours": "Gebruik bij daglicht de aangegeven openbare poorten en volg de aangegeven sluitingstijd.",
+    "fee": "Gratis toegang tot de openbare tuin. De presidentiële residentie is gescheiden.",
+    "duration": "35–60 minuten",
+    "mobility": "Kies de belangrijkste tuinpaden voor een korter, schaduwrijk circuit. Keer terug via een gemarkeerde openbare poort."
   },
   "ta-qali-park": {
     "history": "De voormalige vliegveldomgeving van Ta 'Qali werd aangepast voor recreatie. Het nationale park biedt nu een ruim open contrast met de dichte straten van nabijgelegen steden.",
@@ -245,7 +395,12 @@
     "question": "Maakt het luchtvaartmuseum deel uit van dezelfde parkingang?",
     "answer": "Beschouw het museum als een aparte halte. Controleer de eigen ingang en openingstijden, zelfs als u beide in één uitje bezoekt.",
     "accessNote": "Maak gebruik van de eigen toegang tot het park via de weg of het openbaar vervoer. Controleer uw verdere bus- of wandelroute voordat u het park combineert met het luchtvaartmuseum.",
-    "walkNote": "Kies eerst een lus door de gazons en paden. Voeg de aparte museumstop alleen toe als je tijd hebt om tussen ingangen te bewegen."
+    "walkNote": "Kies eerst een lus door de gazons en paden. Voeg de aparte museumstop alleen toe als je tijd hebt om tussen ingangen te bewegen.",
+    "tagline": "Brede gazons en openbare paden op voormalig vliegveldterrein",
+    "hours": "Gebruik overdag de openbare paden en volg de mededelingen aan de poorten voor toegang 's avonds of tot evenementen.",
+    "fee": "Openbare parkpaden zijn gratis. Voor evenementen en nabijgelegen attracties kan aparte toegang gelden.",
+    "duration": "40–75 minuten",
+    "mobility": "Het park en het luchtvaartmuseum hebben verschillende ingangen. Plan de overdracht voordat u een langere lus maakt."
   },
   "aviation-museum": {
     "history": "Het museum is gevestigd in hangars op het voormalige vliegveld Ta 'Qali. De overgebleven en gerestaureerde vliegtuigen laten zien hoe de rol van het vliegveld veranderde door oorlog en burgerluchtvaart.",
@@ -253,7 +408,12 @@
     "question": "Wat kun je het beste zien tijdens een kort bezoek?",
     "answer": "Kies een hangar en lees onderweg de vliegtuiglabels. Controleer welke restauratiegebieden toegankelijk zijn voordat u een langer circuit plant.",
     "accessNote": "Gebruik de eigen ingang van het luchtmuseum in Ta' Qali en controleer de openingstijden voordat je vanaf een nabijgelegen park of bushalte loopt.",
-    "walkNote": "Begin in de toegankelijke hangar en werk rond de grotere displays. Keer terug via aangewezen paden en houd restauratieruimtes vrij."
+    "walkNote": "Begin in de toegankelijke hangar en werk rond de grotere displays. Keer terug via aangewezen paden en houd restauratieruimtes vrij.",
+    "tagline": "Historische vliegtuigen in de hangars van het voormalige vliegveld van Malta",
+    "hours": "maandag t/m zaterdag 09.00–17.00 uur; Zondag 09:00–12:00 uur. Het museum publiceert vakantiesluitingen.",
+    "fee": "Volwassenen € 9; senioren en studenten € 7; 3-12 jaar € 3.",
+    "duration": "60–90 minuten",
+    "mobility": "Controleer welke hangars en openbare restauratie-displays open zijn. Loop alleen rond vliegtuigen op gemarkeerde bezoekersroutes."
   },
   "hagar-qim-mnajdra": {
     "history": "Het park bevat twee verschillende megalithische complexen in Malta's werelderfgoed. Hun verschillende hoogtes maken het landschap onderdeel van het bezoek.",
@@ -261,7 +421,12 @@
     "question": "Bereik ik beide complexen vanuit hetzelfde bezoekerscentrum?",
     "answer": "Ja. Ga het park binnen via het bezoekerscentrum en volg de aangegeven route naar Mnajdra na Ħaġar Qim.",
     "accessNote": "Navigeer naar het gedeelde bezoekerscentrum van het archeologische park. De route bergafwaarts naar Mnajdra begint na toelating, gebruik dus geen aparte kustbestemming.",
-    "walkNote": "Bekijk Ħaġar Qim voordat je bergafwaarts gaat en pauzeer op de terugweg bergop voor een breder zicht op de twee tempels."
+    "walkNote": "Bekijk Ħaġar Qim voordat je bergafwaarts gaat en pauzeer op de terugweg bergop voor een breder zicht op de twee tempels.",
+    "tagline": "Twee megalithische tempels verbonden door een heuvelpad",
+    "hours": "Winter, 1 november 2026 – 3 januari 2027: dagelijks 09.00 – 17.00 uur. Van 4 januari t/m 28 februari 2027: 09.00 – 17.00 uur, dinsdag gesloten. Laatste toegang 16.30 uur. Zie de officiële kalender voor vakantiesluitingen.",
+    "fee": "Volwassenen € 10; leeftijden 12–17 en in aanmerking komende concessies € 7,50; 6 t/m 11 jaar € 5,50.",
+    "duration": "75–120 minuten voor beide complexen",
+    "mobility": "Begin vanuit het gedeelde bezoekerscentrum en laat energie toe voor de bergopwaartse terugkeer vanuit Mnajdra. De shelterdaken dekken het pad tussen de twee locaties niet af."
   },
   "blue-grotto": {
     "history": "Golferosie langs de kalkstenen kust vormde een groep zeegrotten. De brede boog die vanaf de weg zichtbaar is, is slechts een deel van de kustformatie.",
@@ -269,7 +434,12 @@
     "question": "Zijn de opstapplaats voor de boot en het uitkijkpunt langs de weg op dezelfde plek?",
     "answer": "Nee. Het uitkijkpunt ligt boven de kustweg. Voor boten volgt u de borden naar de aanlegsteiger bij Wied iż-Żurrieq.",
     "accessNote": "Gebruik de uitkijkpunt langs de weg voor de boog of de aanlegsteiger van Wied iż-Żurrieq voor een boottocht. Plan de transfer apart als u van plan bent beide te bezoeken.",
-    "walkNote": "Begin bij het uitkijkpunt en bekijk de boog vanachter de veiligheidsbarrière. Ga alleen door naar de aanlegsteiger als u van plan bent de boot te nemen of rond de haven te lopen."
+    "walkNote": "Begin bij het uitkijkpunt en bekijk de boog vanachter de veiligheidsbarrière. Ga alleen door naar de aanlegsteiger als u van plan bent de boot te nemen of rond de haven te lopen.",
+    "tagline": "Een kalkstenen boog boven een groep zeegrotten",
+    "hours": "Gebruik bij daglicht het uitkijkpunt langs de weg. De bootexploitant publiceert vaarinformatie; weers- en zeeomstandigheden zijn bepalend voor het vertrek.",
+    "fee": "Het uitkijkpunt langs de weg is gratis. Koop bootkaartjes apart bij Wied iż-Żurrieq.",
+    "duration": "20-30 minuten op de uitkijk; zorg voor extra tijd voor de boot",
+    "mobility": "Het uitkijkpunt en de aanlegsteiger hebben een aparte toegang. Kies de eerste voor een gemakkelijke fotostop of de tweede voor een bezoek aan het waterpeil."
   },
   "ghar-lapsi": {
     "history": "De kleine inham en scheepshelling bieden lange tijd toegang tot de zee onder Siġġiewi. De rotsachtige omgeving verschilt van de zandstranden verder naar het noorden.",
@@ -277,7 +447,12 @@
     "question": "Kan ik Għar Lapsi bezoeken zonder op de lagere rotsen te gaan?",
     "answer": "Ja. Beschouw het als een uitkijkpunt vanuit een open openbare ruimte en volg eventuele lokale toegangsbeperkingen.",
     "accessNote": "Gebruik de kustweg vanaf Siġġiewi, maar controleer de lokale toegangsborden voordat u aan de afdaling begint. Geef tijd voor de terugkeer bergopwaarts.",
-    "walkNote": "Kies het eerste open openbare uitkijkpunt boven de inham. Draai bij elke afsluiting om in plaats van de rotsen af ​​te dalen."
+    "walkNote": "Kies het eerste open openbare uitkijkpunt boven de inham. Draai bij elke afsluiting om in plaats van de rotsen af ​​te dalen.",
+    "tagline": "Een rotsachtige inham onder Siġġiewi",
+    "hours": "Maak gebruik van open publieke standpunten bij daglicht en volg regeneratie- en toegangsmededelingen op de locatie.",
+    "fee": "Er is geen kaartje voor bezichtiging vanuit een open openbare ruimte.",
+    "duration": "20–40 minuten",
+    "mobility": "Bekijk eerst de inlaat van bovenaf. Daal niet af over ruwe rotsen en ga niet om een ​​gesloten barrière heen."
   },
   "ta-bistra": {
     "history": "In de catacomben bij Mosta zijn uit de rotsen gehouwen graven bewaard die zich onderscheiden van de grotere netwerken in Rabat. De zichtbare kamers helpen de verspreiding van begraafplaatsen buiten oude nederzettingscentra te verklaren.",
@@ -285,7 +460,12 @@
     "question": "Is dit een goede inloopstop op elke dag?",
     "answer": "Controleer de openingsregelingen van Heritage Malta voordat u vertrekt. Bezoek alleen via de geautoriseerde ingang.",
     "accessNote": "Stel de bestemming in op de ingang van Ta 'Bistra buiten het centrum van Mosta. Controleer of de locatie open is voordat u van de bushalte of parkeerplaats komt.",
-    "walkNote": "Volg de geautoriseerde kijkroute naar de kamers en keer terug via dezelfde gemarkeerde toegang, vooral waar de grond smaller wordt."
+    "walkNote": "Volg de geautoriseerde kijkroute naar de kamers en keer terug via dezelfde gemarkeerde toegang, vooral waar de grond smaller wordt.",
+    "tagline": "Uit rotsen gehouwen grafkamers buiten het oude Melite",
+    "hours": "Winter, 1 november 2026 – 28 februari 2027: 10.00 – 16.00 uur op de laatste zondag van de maand. Laatste toegang 15.30 uur. Raadpleeg de sitekalender voor speciale openingen.",
+    "fee": "Volwassenen € 5; bezoekers vanaf 60 jaar en andere bezoekers met recht op korting € 3,50; kinderen van 6–11 jaar € 2,50.",
+    "duration": "30–50 minuten tijdens een gepland bezoek",
+    "mobility": "Controleer bij het boeken welke delen van de route inbegrepen zijn. Volg het bezoekerspad naast de graven."
   },
   "roman-baths": {
     "history": "De baden zijn een archeologische vindplaats uit de Romeinse tijd, landinwaarts vanaf het strand. De overgebleven niveaus en het metselwerk laten een ander gebruik van de vallei zien dan de huidige kustrecreatie.",
@@ -293,6 +473,11 @@
     "question": "Liggen de Romeinse baden op dezelfde route als de strandtrappen?",
     "answer": "Nee. De baden liggen landinwaarts, weg van de kustlijn. Volg de individuele kaartinvoer van de archeologische vindplaats.",
     "accessNote": "Gebruik de markeringspin in het binnenland op de Għajn Tuffieħa-weg. Als je het combineert met een strandbezoek, plan dan een aparte stop voordat je naar de kust gaat.",
-    "walkNote": "Benader de toegestane perimeter voor een zicht over de overblijfselen en keer dan terug naar de openbare weg zoals je gekomen bent."
+    "walkNote": "Benader de toegestane perimeter voor een zicht over de overblijfselen en keer dan terug naar de openbare weg zoals je gekomen bent.",
+    "tagline": "Romeins metselwerk en opgegraven kamers landinwaarts vanaf de kust",
+    "hours": "Bezoek de openbare omgeving bij daglicht. Controleer het programma van de erfgoedbeheerder voordat u van plan bent het verblijf te betreden.",
+    "fee": "Observatie langs de openbare weg is gratis. Elk georganiseerd bezoek heeft zijn eigen toelatingsvoorwaarden.",
+    "duration": "15-25 minuten van de publieke perimeter",
+    "mobility": "Observeer vanaf openbaar terrein en respecteer de grenzen van de leefruimte. Het bezoek staat los van de strandtrap."
   }
 }
