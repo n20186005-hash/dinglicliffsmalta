@@ -1,7 +1,8 @@
 'use client';
 
 import { useLocale } from 'next-intl';
-import { useRouter, usePathname, routing, type Locale } from '@/i18n/routing';
+import { useParams } from 'next/navigation';
+import { getPathname, usePathname, routing, type Locale } from '@/i18n/routing';
 import { useState, useRef, useEffect } from 'react';
 
 const labels: Record<string, string> = {
@@ -18,7 +19,7 @@ const labels: Record<string, string> = {
 
 export default function LanguageToggle() {
   const locale = useLocale();
-  const router = useRouter();
+  const { slug } = useParams<{ slug?: string }>();
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
@@ -36,10 +37,13 @@ export default function LanguageToggle() {
   function switchLocale(next: Locale) {
     setOpen(false);
     if (next === locale) return;
-    
-    // Build the new path
-    const newPath = pathname === '/' ? `/${next}` : `/${next}${pathname}`;
-    window.location.href = newPath;
+    if (pathname === '/nearby/[slug]') {
+      if (slug) {
+        window.location.href = getPathname({ locale: next, href: { pathname, params: { slug } } });
+      }
+      return;
+    }
+    window.location.href = getPathname({ locale: next, href: pathname });
   }
 
   return (
