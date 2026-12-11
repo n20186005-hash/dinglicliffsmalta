@@ -8,6 +8,30 @@ import { AttractionPhoto, GuideSection, nearbyLinkClass } from '@/components/Nea
 import { attractions, describeAttraction, isNearbyLocale, nearbyLabels } from '@/lib/nearby';
 import { BASE_URL, buildAlternates } from '@/lib/seo';
 
+import enEditorial from '@/data/nearby/en-editorial.json';
+import zhEditorial from '@/data/nearby/zh-editorial.json';
+import mtEditorial from '@/data/nearby/mt-editorial.json';
+import itEditorial from '@/data/nearby/it-editorial.json';
+import esEditorial from '@/data/nearby/es-editorial.json';
+import plEditorial from '@/data/nearby/pl-editorial.json';
+import deEditorial from '@/data/nearby/de-editorial.json';
+import frEditorial from '@/data/nearby/fr-editorial.json';
+import nlEditorial from '@/data/nearby/nl-editorial.json';
+
+type Editorial = {
+  history: string;
+  accessNote: string;
+  walkNote: string;
+  observation: string;
+  question: string;
+  answer: string;
+};
+
+const editorial: Record<string, Record<string, Editorial>> = {
+  en: enEditorial, zh: zhEditorial, mt: mtEditorial, it: itEditorial,
+  es: esEditorial, pl: plEditorial, de: deEditorial, fr: frEditorial, nl: nlEditorial,
+};
+
 type Props = { params: Promise<{ locale: string; slug: string }> };
 
 export function generateStaticParams() {
@@ -40,12 +64,13 @@ export default async function AttractionPage({ params }: Props) {
   const { locale, place, guide, t } = await getGuide(params);
   setRequestLocale(locale);
   const address = [place.address, place.address === place.town ? null : place.town, 'Malta'].filter(Boolean).join(', ');
+  const article = editorial[locale][place.slug];
   const hours = t[`${place.access}Hours`];
   const fee = t[`${place.access}Fee`];
   const related = attractions.filter((item) => item.slug !== place.slug && item.town === place.town).slice(0, 3);
   const steps = [...new Intl.Segmenter(locale, { granularity: 'sentence' }).segment(guide.route)]
     .map(({ segment }) => segment.trim());
-  const faq = [[t.when, hours], [t.ticket, fee], [t.how, guide.transport], [t.where, guide.photoTip], [t.stayTitle, t.stay]];
+  const faq = [[t.when, hours], [t.ticket, fee], [t.how, guide.transport], [t.where, guide.photoTip], [t.stayTitle, t.stay], [article.question, article.answer]];
   const structuredData = {
     '@context': 'https://schema.org',
     '@type': 'TouristAttraction',
@@ -72,7 +97,7 @@ export default async function AttractionPage({ params }: Props) {
             <h1 className="font-display my-4 text-4xl font-semibold sm:text-5xl">{guide.name}</h1>
             <p className="mb-3 max-w-2xl text-lg">{guide.introduction}</p>
             <p className="mb-3 max-w-2xl">{hours}</p>
-            <a className={nearbyLinkClass} href={guide.map}>{t.map}</a>
+            <a className={nearbyLinkClass} href={guide.map}>{t.map} · {guide.name}</a>
             {place.photo && (
               <figure className="mt-7 max-w-4xl">
                 <AttractionPhoto slug={place.slug} name={guide.name} eager />
@@ -82,16 +107,20 @@ export default async function AttractionPage({ params }: Props) {
           </div>
         </section>
 
+        <GuideSection title={t.aboutAttraction}>
+          {guide.operator && (
+            <dl className="mb-4">
+              <dt className="font-semibold">{t[place.operatorRole ?? 'operator']}</dt>
+              <dd><a className={nearbyLinkClass} href={place.operatorSource ?? place.source}>{guide.operator}</a></dd>
+            </dl>
+          )}
+          <p className="max-w-3xl">{article.history}</p>
+        </GuideSection>
+
         <GuideSection title={t.basic}>
           <dl className="grid gap-4 sm:grid-cols-2">
             <div><dt className="font-semibold">{t.place}</dt><dd>{address}</dd></div>
             <div><dt className="font-semibold">{t.type}</dt><dd>{guide.type}</dd></div>
-            {guide.operator && (
-              <div>
-                <dt className="font-semibold">{t[place.operatorRole ?? 'operator']}</dt>
-                <dd><a className={nearbyLinkClass} href={place.operatorSource ?? place.source}>{guide.operator}</a></dd>
-              </div>
-            )}
           </dl>
           <div className="mt-6 space-y-4">
             <div><h3 className="font-semibold">{t.hours}</h3><p>{hours}</p></div>
@@ -102,14 +131,20 @@ export default async function AttractionPage({ params }: Props) {
 
         <GuideSection title={t.transport}>
           <p>{guide.transport}</p>
+          <p className="my-3">{article.accessNote}</p>
           <a className={nearbyLinkClass} href="https://www.publictransport.com.mt/latest-service-updates/">{t.bus}</a>
         </GuideSection>
 
         <GuideSection title={t.route}>
           <ol className="list-decimal space-y-2 pl-6">{steps.map((step) => <li key={step}>{step}</li>)}</ol>
+          <p className="mt-4">{article.walkNote}</p>
           <h3 className="mt-5 font-semibold">{t.notices}</h3><p>{t.noticesText}</p>
         </GuideSection>
-        <GuideSection title={t.photo}><p>{guide.photoTip}</p></GuideSection>
+        <GuideSection title={t.photo}>
+          <p>{guide.photoTip}</p>
+          <h3 className="mt-5 font-semibold">{t.observation}</h3>
+          <p>{article.observation}</p>
+        </GuideSection>
         <GuideSection title={t.stayTitle}><p>{t.stay}</p></GuideSection>
         <GuideSection title={t.reviews}>
           <p>{t.reviewsTip}</p>
@@ -136,7 +171,7 @@ export default async function AttractionPage({ params }: Props) {
         </GuideSection>
         <GuideSection title={t.directions}>
           <p className="mb-2">{address}</p>
-          <a className={nearbyLinkClass} href={guide.map}>{t.map}</a>
+          <a className={nearbyLinkClass} href={guide.map}>{t.map} · {guide.name}</a>
         </GuideSection>
         <GuideSection title={t.more}>
           <ul className="space-y-2">

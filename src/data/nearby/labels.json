@@ -52,7 +52,10 @@
     "boat": "Boat service operator",
     "googleMaps": "Google Maps",
     "reviewCount": "Reviews",
-    "ratingDate": "Checked on"
+    "ratingDate": "Checked on",
+    "aboutAttraction": "About this attraction",
+    "observation": "What to look for",
+    "nearbyTrips": "Nearby trips"
   },
   "zh": {
     "nearby": "附近景点",
@@ -107,7 +110,10 @@
     "boat": "游船运营方",
     "googleMaps": "Google 地图",
     "reviewCount": "条评价",
-    "ratingDate": "查询日期"
+    "ratingDate": "查询日期",
+    "aboutAttraction": "关于这处景点",
+    "observation": "现场观察重点",
+    "nearbyTrips": "周边游览"
   },
   "mt": {
     "nearby": "Attrazzjonijiet fil-qrib",
@@ -162,7 +168,10 @@
     "boat": "Operatur tas-servizz tad-dgħajjes",
     "googleMaps": "Google Maps",
     "reviewCount": "Reviżjonijiet",
-    "ratingDate": "Data tal-verifika"
+    "ratingDate": "Data tal-verifika",
+    "aboutAttraction": "Dwar din l-attrazzjoni",
+    "observation": "X’għandek tosserva",
+    "nearbyTrips": "Żjarat fil-qrib"
   },
   "it": {
     "nearby": "Attrazioni vicine",
@@ -217,7 +226,10 @@
     "boat": "Gestore del servizio in barca",
     "googleMaps": "Google Maps",
     "reviewCount": "Recensioni",
-    "ratingDate": "Data di verifica"
+    "ratingDate": "Data di verifica",
+    "aboutAttraction": "Informazioni sul luogo",
+    "observation": "Cosa osservare",
+    "nearbyTrips": "Luoghi da visitare nei dintorni"
   },
   "es": {
     "nearby": "Atracciones cercanas",
@@ -272,7 +284,10 @@
     "boat": "Operador del servicio de barcas",
     "googleMaps": "Google Maps",
     "reviewCount": "Reseñas",
-    "ratingDate": "Fecha de consulta"
+    "ratingDate": "Fecha de consulta",
+    "aboutAttraction": "Sobre este lugar",
+    "observation": "En qué fijarse",
+    "nearbyTrips": "Visitas en los alrededores"
   },
   "pl": {
     "nearby": "Pobliskie atrakcje",
@@ -327,7 +342,10 @@
     "boat": "Operator rejsów",
     "googleMaps": "Mapy Google",
     "reviewCount": "Opinie",
-    "ratingDate": "Data sprawdzenia"
+    "ratingDate": "Data sprawdzenia",
+    "aboutAttraction": "O tym miejscu",
+    "observation": "Na co zwrócić uwagę",
+    "nearbyTrips": "Wycieczki w okolicy"
   },
   "de": {
     "nearby": "Sehenswürdigkeiten in der Nähe",
@@ -382,7 +400,10 @@
     "boat": "Betreiber der Bootstouren",
     "googleMaps": "Google Maps",
     "reviewCount": "Rezensionen",
-    "ratingDate": "Abgerufen am"
+    "ratingDate": "Abgerufen am",
+    "aboutAttraction": "Über diesen Ort",
+    "observation": "Worauf sich ein Blick lohnt",
+    "nearbyTrips": "Ausflüge in der Nähe"
   },
   "fr": {
     "nearby": "Attractions à proximité",
@@ -437,7 +458,10 @@
     "boat": "Exploitant des excursions en bateau",
     "googleMaps": "Google Maps",
     "reviewCount": "Avis",
-    "ratingDate": "Date de consultation"
+    "ratingDate": "Date de consultation",
+    "aboutAttraction": "À propos du lieu",
+    "observation": "Que regarder",
+    "nearbyTrips": "Visites à proximité"
   },
   "nl": {
     "nearby": "Attracties in de buurt",
@@ -492,6 +516,9 @@
     "boat": "Aanbieder van boottochten",
     "googleMaps": "Google Maps",
     "reviewCount": "Reviews",
-    "ratingDate": "Geraadpleegd op"
+    "ratingDate": "Geraadpleegd op",
+    "aboutAttraction": "Over deze plek",
+    "observation": "Waar je op kunt letten",
+    "nearbyTrips": "Uitstapjes in de buurt"
   }
 }

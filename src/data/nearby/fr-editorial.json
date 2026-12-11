@@ -1,0 +1,298 @@
+{
+  "chapel": {
+    "history": "La chapelle se dresse sur les hauteurs de Dingli, près de la station radar. La fête locale amène le culte paroissial sur ce tronçon de route par ailleurs calme.",
+    "observation": "Depuis le parvis en bord de route, observez la façade en pierre calcaire et sa petite cloche. Utilisez le côté pavé pour une photo montrant l'église contre le plateau ouvert.",
+    "question": "Puis-je normalement entrer dans la chapelle ?",
+    "answer": "Prévoir une visite extérieure. Si la paroisse annonce une messe, arrivez par la route et laissez un espace aux fidèles sur le parvis.",
+    "accessNote": "Approchez-vous par la route du plateau depuis Dingli et planifiez le retour avant le coucher du soleil. La chapelle est proche de la station radar ; utilisez sa propre épingle pour choisir la bonne extrémité des falaises.",
+    "walkNote": "Commencer par le parvis, puis continuer vers le point de vue uniquement là où il y a un chemin public dégagé sur sol ferme. Revenir à la route par la même approche."
+  },
+  "buskett": {
+    "history": "Buskett s'est développé comme un domaine boisé associé aux chevaliers et au palais Verdala. Ses arbres marquent une pause rare dans le paysage agricole sec et ouvert de Malte.",
+    "observation": "Comparez le fond de vallée ombragé avec les bords plus secs. Une photographie prise à l’embouchure d’un chemin peut montrer à quelle vitesse la canopée se referme.",
+    "question": "Puis-je visiter le palais depuis l’intérieur de la forêt ?",
+    "answer": "Les sentiers boisés donnent sur le palais Verdala. Suivez les chemins publics et faites demi-tour aux portes privées.",
+    "accessNote": "Utilisez l’entrée forestière indiquée sur la carte et prévoyez plus de temps pour le retour en montée. Les portes du palais ne constituent pas un raccourci entre les sentiers de la vallée.",
+    "walkNote": "Descendez à l'ombre, suivez un chemin public de la vallée, puis faites demi-tour au premier carrefour où la route devient floue."
+  },
+  "verdala": {
+    "history": "Le palais de la fin du XVIe siècle a été construit pour le Grand Maître Hugues Loubenx de Verdalle. Sa position sur Buskett convenait à une retraite à la campagne et à un domaine de chasse.",
+    "observation": "Depuis un chemin public, recherchez le bloc carré, les tours d'angle et le contraste entre le calcaire pâle et les arbres en contrebas.",
+    "question": "Le palais est-il ouvert comme un musée ordinaire ?",
+    "answer": "Traitez-le comme un arrêt extérieur. Recherchez les événements publics annoncés séparément si vous souhaitez visiter l'intérieur.",
+    "accessNote": "Utilisez Buskett comme point de départ à pied. Si vous arrivez en véhicule, confirmez où le stationnement public est autorisé avant de suivre la route devant le domaine.",
+    "walkNote": "Admirez d’abord la vue sur le palais au-dessus des arbres. Retournez par un chemin public dans la forêt plutôt que de continuer par une porte de palais."
+  },
+  "cart-ruts": {
+    "history": "Le plateau de Siġġiewi préserve l’un des ensembles de rainures appariées les plus denses de Malte. Leur date et leur fonction sont débattues, ce qui rend les relations physiques entre les coupes particulièrement utiles.",
+    "observation": "Marchez à côté des rainures. Remarquez où les paires se croisent ou divergent et utilisez une lumière latérale faible pour montrer leur profondeur sans vous tenir à l'intérieur.",
+    "question": "Quelles chaussures fonctionnent le mieux sur le plateau ?",
+    "answer": "Portez des chaussures avec une bonne adhérence. Le calcaire est inégal et les rainures peu profondes peuvent être difficiles à voir sous l’éblouissement.",
+    "accessNote": "Fixez la destination à Clapham Junction Cart Ruts sur le plateau de Siġġiewi. Emportez de l'eau et ne comptez pas sur l'ombre une fois que vous quittez la route.",
+    "walkNote": "Suivez quelques rainures à travers la roche ouverte, puis faites demi-tour lorsque le sol devient cassé ou que la route n'est plus dégagée."
+  },
+  "laferla-cross": {
+    "history": "La croix au sommet de la colline fait partie du paysage dévotionnel de Siġġiewi. Sa position près de la chapelle de l'Annonciation fait de la crête un point central lors des rassemblements religieux locaux.",
+    "observation": "À un point sûr du chemin, observez les marches, les champs et les murs de pierre. Encadrez la croix avec la crête plutôt que de marcher sur la pente.",
+    "question": "Quelle est la meilleure façon de combiner la croix et la chapelle ?",
+    "answer": "Traitez-les comme deux arrêts sur la même ascension. Observez la chapelle depuis l'approche publique et suivez les éventuelles barrières séparément.",
+    "accessNote": "Prévoyez du temps pour la montée depuis Siġġiewi et descendez de jour. Vérifiez l'itinéraire autour de la chapelle pour les portes ou les événements publics avant de partir.",
+    "walkNote": "Monter vers la croix, faire une pause là où le parcours s'ouvre au-dessus des champs, puis revenir par la montée plutôt que d'emprunter les sentiers agricoles."
+  },
+  "girgenti": {
+    "history": "Le palais Girgenti a été construit comme résidence de campagne pour l'inquisiteur au XVIIe siècle. Elle est ensuite devenue la résidence officielle du Premier ministre de Malte.",
+    "observation": "Depuis la voie publique, le bâtiment se présente comme un domaine de campagne situé derrière ses murs d'enceinte et ses jardins. Un objectif plus long est plus utile que de s'approcher des portes.",
+    "question": "Dois-je prévoir une visite de l’intérieur du palais ?",
+    "answer": "Prévoyez une visite extérieure en bordure de route et continuez à travers la vallée. Consultez les annonces officielles pour toute journée portes ouvertes annoncée séparément.",
+    "accessNote": "Utilisez la destination palais de Siġġiewi et prévoyez une approche rurale étroite. Gardez les entrées de la ferme, les portails privés et les lieux de passage dégagés.",
+    "walkNote": "Choisissez un point de vue autorisé du côté public des limites, puis empruntez la route par laquelle vous êtes arrivé pour poursuivre votre visite."
+  },
+  "st-nicholas": {
+    "history": "L'église paroissiale est le point d'ancrage du centre de Siġġiewi. Son imposante élévation en pierre calcaire témoigne de l'importance de l'église paroissiale sur la place du village maltais.",
+    "observation": "Traversez la place pour voir l'entrée centrale et les tours ensemble. A l'approche, recherchez les changements d'échelle entre l'église et les maisons voisines.",
+    "question": "Quand la place est-elle la plus facile à photographier ?",
+    "answer": "Essayez la lumière du jour en dehors des heures de service, lorsqu'il est plus facile d'inclure toute la façade de l'église sans bloquer la porte.",
+    "accessNote": "Dirigez-vous vers la place paroissiale plutôt que vers une église du même nom dans une autre localité. Au centre du village, terminer l'approche à pied.",
+    "walkNote": "Commencez sur la place pour la façade complète, rapprochez-vous de la porte sculptée, puis suivez les rues publiques latérales pour revenir autour de la place."
+  },
+  "st-pauls-catacombs": {
+    "history": "Ces chambres funéraires taillées dans la roche ont été aménagées au-delà des limites de l'ancienne Mélite. Leurs différentes formes de tombes témoignent de l'évolution des pratiques funéraires sur plusieurs siècles.",
+    "observation": "Recherchez des tables circulaires taillées dans la roche et comparez la disposition des chambres funéraires voisines. Donnez de la place aux autres visiteurs dans les escaliers étroits.",
+    "question": "Y a-t-il quelque chose à voir sans descendre tous les escaliers ?",
+    "answer": "Commencez par le centre d'accueil et choisissez un itinéraire de chambre gérable. Les branches varient en hauteur et en profondeur des escaliers.",
+    "accessNote": "Depuis la zone routière de Rabat, prévoir un temps de marche supplémentaire au-delà de la limite de Mdina. Choisissez l’entrée visiteurs rue Sainte-Agathe.",
+    "walkNote": "Lisez le plan du site avant de descendre et choisissez une branche gérable à la fois. Revenez à l'entrée lorsque les passages deviennent trop bas ou trop raides pour votre groupe."
+  },
+  "st-agathas-catacombs": {
+    "history": "L'attraction rassemble un cimetière paléochrétien et une crypte peinte associée à Sainte Agathe. Les deux espaces montrent des usages différents d’un même décor souterrain.",
+    "observation": "Dans la crypte, observez le rapport entre les peintures murales et l'autel et la surface rocheuse. Au cimetière, comparez les ouvertures des niches funéraires.",
+    "question": "Est-ce la même entrée que les catacombes de Saint-Paul ?",
+    "answer": "Non. Utilisez l'entrée du complexe Sainte-Agathe et vérifiez ses propres modalités de visite avant de descendre.",
+    "accessNote": "Utiliser le pin du complexe Sainte Agathe côté Rabat. Si vous le combinez avec le site national des catacombes à proximité, vérifiez d'abord les deux adresses d'entrée.",
+    "walkNote": "Commencez par la crypte si elle est ouverte, puis comparez ses surfaces peintes avec les chambres funéraires. Suivez l’itinéraire du guide jusqu’à la lumière du jour."
+  },
+  "domvs-romana": {
+    "history": "Les vestiges représentent une maison de ville romaine près de la vieille ville de Melite. Les mosaïques contribuent à montrer comment une maison aisée organisait les espaces utilisés pour recevoir des invités.",
+    "observation": "Étudiez les bordures des mosaïques avant de regarder la composition centrale. Comparez les salles fouillées avec la disposition présentée dans les expositions du musée.",
+    "question": "Puis-je voir les mosaïques sans entrer dans les ruines elles-mêmes ?",
+    "answer": "Utilisez les points de vue désignés du musée. Ils offrent une vision claire des sols sans marcher dessus.",
+    "accessNote": "Marchez depuis l'approche Rabat-Mdina et suivez les panneaux indiquant le musée. Utilisez l’épingle du musée plutôt que le vieux centre-ville comme destination.",
+    "walkNote": "Commencez par les panneaux explicatifs, continuez jusqu'à la mosaïque centrale et empruntez le chemin d'observation autour des pièces restantes."
+  },
+  "wignacourt-museum": {
+    "history": "L'ancien bâtiment ecclésiastique relie le patrimoine du chapitre Saint-Paul à un complexe souterrain qui comprend des abris de guerre.",
+    "observation": "Commencez au-dessus du sol avec les pièces et l'escalier, puis comparez les intérieurs finis avec les espaces creusés dans la roche en dessous.",
+    "question": "Comment répartir mon temps entre le musée et le parcours souterrain ?",
+    "answer": "Prévoyez du temps pour la collecte avant de descendre et demandez à la réception quelles sections souterraines sont ouvertes ce jour-là.",
+    "accessNote": "Marchez depuis les rues centrales de Rabat et visez l’entrée du musée dans la rue College. Confirmez comment accéder aux sections souterraines à la réception.",
+    "walkNote": "Commencez par le bâtiment principal, descendez uniquement dans les zones souterraines ouvertes, puis terminez dans les salles de la galerie si vous avez encore le temps."
+  },
+  "rabat-basilica": {
+    "history": "La basilique et la grotte voisine sont au cœur de la tradition de Saint Paul à Rabat. La place paroissiale devient un foyer de vie religieuse autour de cette association.",
+    "observation": "Regardez comment la large façade de l'église termine l'approche à travers les rues du village. À l’intérieur, gardez la circulation dégagée pendant les offices.",
+    "question": "Puis-je combiner la basilique et le musée de Wignacourt ?",
+    "answer": "Oui. Ils sont suffisamment proches pour être visités à pied, mais vérifiez séparément les services religieux et l'entrée au musée.",
+    "accessNote": "Choisissez la basilique de Rabat dans votre application cartographique. La cathédrale située à l’intérieur des murs de Mdina a une dédicace similaire mais une entrée différente.",
+    "walkNote": "Faites un court circuit autour de la place et entrez par le côté public lors de l'accès visiteurs. Prévoyez le temps de marcher jusqu'au musée séparément."
+  },
+  "mdina-gate": {
+    "history": "La porte baroque a été ouverte en 1724 lors de la reconstruction de Mdina par le Grand Maître Vilhena après le tremblement de terre de 1693. L'entrée précédemment bloquée est visible à côté.",
+    "observation": "Regardez les armoiries, les trophées militaires et les lions de pierre avant de traverser. Retournez-vous à l’intérieur de l’arche pour comparer la vue face à la ville.",
+    "question": "Où puis-je photographier la porte pleine sans bloquer le pont ?",
+    "answer": "Restez sur l'approche avant le pont et laissez passer le flux de visiteurs. La vue décalée montre également la fortification attenante.",
+    "accessNote": "Utilisez les arrêts de bus du côté de Rabat et traversez jusqu'au pont à pied. Il est plus facile d'éviter les foules du week-end en laissant de l'espace à l'approche.",
+    "walkNote": "Regardez l'ancienne ouverture avant de traverser, passez sous l'arc d'apparat, puis écartez-vous sur la place pour la vue arrière."
+  },
+  "mdina-cathedral": {
+    "history": "La cathédrale baroque de Lorenzo Gafà a remplacé l'édifice médiéval endommagé lors du tremblement de terre de 1693. Les tours jumelées encadrent l'approche principale de la place.",
+    "observation": "Lisez la façade du côté opposé de la place, puis observez le sol en marbre et le dôme lorsque la cathédrale est ouverte.",
+    "question": "Est-ce la même église Saint-Paul que la basilique de Rabat ?",
+    "answer": "Non, il s’agit de la cathédrale située à l’intérieur des murs de Mdina. La basilique de Rabat est une église distincte en dehors de la ville.",
+    "accessNote": "Entrez dans Mdina par la porte principale et prévoyez plus de temps dans les ruelles étroites lorsque des groupes passent. Utilisez la place de la cathédrale comme dernier waypoint.",
+    "walkNote": "Observez les tours de l'autre côté de la place, puis visitez l'intérieur accessible. Revenez sur la place avant de continuer vers le musée ou les bastions."
+  },
+  "natural-history-museum": {
+    "history": "La collection occupe le palais de Vilhena, un bâtiment baroque proche de la porte principale de Mdina. Son cadre relie l’histoire naturelle de Malte à l’une des entrées cérémonielles de la ville.",
+    "observation": "Observez la transition entre l'entrée et la cour, puis comparez le calcaire à l'extérieur avec les expositions géologiques et fossiles à l'intérieur.",
+    "question": "Que dois-je privilégier lors d’une courte visite ?",
+    "answer": "Commencez par une section qui vous intéresse, comme la géologie ou la faune, puis revenez dans la cour pour découvrir la façade du palais.",
+    "accessNote": "Entrez dans Mdina à pied et trouvez le palais de Vilhena juste à l'intérieur de la porte principale. C'est un premier arrêt efficace si vous arrivez de Rabat.",
+    "walkNote": "Traversez la cour, parcourez les expositions qui vous intéressent, puis revenez dehors pour étudier l'entrée du palais à la lumière du jour."
+  },
+  "palazzo-falson": {
+    "history": "La maison conserve des couches d'architecture domestique et la collection rassemblée par Olof Gollcher. Les pièces sont suffisamment petites pour être considérées comme des espaces de vie plutôt que comme de grandes galeries.",
+    "observation": "Remarquez comment la cour apporte de la lumière dans le bâtiment. Recherchez le contraste entre la structure en pierre et le mobilier de chaque pièce.",
+    "question": "Puis-je ajouter cela à une courte promenade à Mdina ?",
+    "answer": "Oui. Entrez par la rue Villegaignon et prévoyez le musée comme un arrêt à part avant de poursuivre votre route vers les bastions.",
+    "accessNote": "Suivez la rue Villegaignon depuis le portail principal et cherchez l’entrée visiteurs de la maison. Gardez du temps pour le retour à pied à Rabat si vous utilisez un bus.",
+    "walkNote": "Faites d'abord une pause dans la cour, puis suivez les pièces ouvertes et les escaliers dans l'ordre suggéré par le musée."
+  },
+  "carmelite-priory": {
+    "history": "Les Carmélites se sont établies à Mdina au XVIIe siècle. L'église et le prieuré montrent à la fois le côté public et le côté communal plus calme de cette histoire.",
+    "observation": "Comparez la façade sobre de la rue avec l'intérieur plus riche. Lors d'une visite, faites attention au plafond, à l'autel et au changement d'acoustique.",
+    "question": "Le prieuré est-il toujours un site religieux ?",
+    "answer": "Oui. Utilisez l’entrée des visiteurs et suivez le calendrier des événements et des services du prieuré.",
+    "accessNote": "Promenez-vous dans la vieille ville et utilisez l'adresse de la rue Villegaignon. Vérifiez les horaires du prieuré avant de planifier une visite intérieure.",
+    "walkNote": "Observez la façade de l'église depuis la rue, visitez les espaces ouverts ce jour-là et laissez les zones calmes dégagées pendant les offices."
+  },
+  "greek-gate": {
+    "history": "La Porte grecque préserve une approche secondaire vers Mdina à travers les murs défensifs. Son œuvre baroque s'appuie sur des fortifications beaucoup plus anciennes.",
+    "observation": "Faites une pause là où l'itinéraire se courbe pour voir comment l'arche et les murs contrôlent la direction d'approche. Vérifiez la pente du revêtement avant de descendre.",
+    "question": "Puis-je marcher entre les deux portes de Mdina ?",
+    "answer": "Oui. Utilisez les voies intérieures et suivez les panneaux d'accès public autour des travaux des fortifications.",
+    "accessNote": "Approchez-vous depuis les voies de Mdina ou la route inférieure accessible au public et vérifiez les avis d'accès. Prévoyez une montée quelle que soit la direction que vous choisissez.",
+    "walkNote": "Observez le virage de l'approche avant de passer sous l'arche, puis faites demi-tour pour voir le rapport entre le portail et le mur."
+  },
+  "chadwick-lakes": {
+    "history": "La vallée possède une série de barrages artificiels associés à la gestion de l'eau du XIXe siècle. La quantité d’eau stagnante change avec les précipitations.",
+    "observation": "Cherchez la différence entre les berges naturelles et les murets bâtis. Une visite hivernale ou printanière peut montrer des réflexions et des modèles de ruissellement.",
+    "question": "Les lacs valent-ils la peine d’être visités après une période de sécheresse ?",
+    "answer": "La vallée et les barrages sont encore visibles. Attendez-vous à une marche plus sèche et prévoyez de faire demi-tour là où le sentier devient accidenté.",
+    "accessNote": "Choisissez un point d'accès public à la vallée sur la carte et vérifiez les conditions après la pluie. Ne comptez pas sur un accès direct à chaque barrage.",
+    "walkNote": "Longez le cours d'eau jusqu'au prochain barrage accessible et revenez par le même chemin si une traversée est boueuse ou inondée."
+  },
+  "victoria-lines": {
+    "history": "La ligne défensive britannique du XIXe siècle utilisait l’escarpement naturel de Malte pour créer une barrière traversant les îles. Binġemma est une section d’un système beaucoup plus long.",
+    "observation": "Regardez comment les murs suivent le rocher plutôt que de traverser directement la vallée. Observez le mur depuis un sentier établi et évitez de grimper sur la vieille maçonnerie.",
+    "question": "Le tronçon Binġemma est-il adapté à une promenade aller-retour ?",
+    "answer": "Oui. Utilisez une approche publique connue et revenez-y, surtout si le chemin à suivre devient indistinct.",
+    "accessNote": "Accédez à la section Binġemma Gap. Le nom Victoria Lines couvre une fonctionnalité beaucoup plus longue, donc une destination générique peut vous emmener dans un quartier différent.",
+    "walkNote": "Suivez un court segment balisé ou clairement public le long du mur, puis retracez-le à partir d'un point de repère clair."
+  },
+  "fomm-ir-rih": {
+    "history": "La baie se trouve dans un paysage côtier accidenté où les failles et l'érosion ont façonné les falaises et la crique. Son nom maltais fait référence à la bouche du vent.",
+    "observation": "Recherchez les changements de hauteur et de couleur des roches dans la baie. Profitez d'une vue plus large depuis le sol ferme de l'intérieur des terres et restez à l'écart du rebord de la falaise.",
+    "question": "Dois-je descendre sur le rivage juste pour prendre une photo ?",
+    "answer": "Non. La vue supérieure vers la terre montre la forme de la baie et évite la partie raide et meuble de la descente.",
+    "accessNote": "Approchez-vous via Baħrija et planifiez votre retour avant de vous engager sur des routes locales isolées. Choisissez un point de vue public vers la terre pour l'arrêt le plus simple.",
+    "walkNote": "Suivez l'approche intérieure jusqu'à un point de vue stable, puis revenez par le même itinéraire sans tenter la forte descente côtière."
+  },
+  "skorba": {
+    "history": "Les fouilles à Skorba ont révélé des preuves de peuplement avant la phase du temple. Les vestiges bas sont importants par la séquence qu'ils préservent, autant que par leur hauteur.",
+    "observation": "Utilisez le plan ou les panneaux d’interprétation pour distinguer l’occupation antérieure de la disposition du temple. Suivez le chemin balisé au lieu de marcher entre les pierres.",
+    "question": "En quoi une visite à Skorba diffère-t-elle de Ta’ Ħaġrat ?",
+    "answer": "À Skorba, concentrez-vous sur la séquence de colonisation et de construction du temple. À Ta’ Ħaġrat, l’entrée en pierre est le point visuel le plus clair.",
+    "accessNote": "Utilisez l’épingle d’entrée près de Żebbiegħ plutôt que dans le centre de Mġarr. Vérifiez ensemble les transports en commun et la fenêtre d'ouverture avant de voyager.",
+    "walkNote": "Commencez au point d'interprétation, comparez les vestiges inférieurs avec le plan du temple et suivez le chemin balisé pour revenir."
+  },
+  "ta-hagrat": {
+    "history": "Ta’ Ħaġrat préserve un complexe de temples mégalithiques dans le village de Mġarr et fait partie du bien en série du patrimoine mondial de Malte.",
+    "observation": "Approchez-vous lentement de la façade pour voir la porte dans la courbe du mur extérieur. Regardez les montants massifs depuis la zone d'observation désignée.",
+    "question": "Puis-je visiter Ta’ Ħaġrat et Skorba lors de la même sortie ?",
+    "answer": "Oui. Ce sont des sites séparés avec des entrées séparées. Confirmez les deux horaires d'ouverture avant de voyager.",
+    "accessNote": "Dirigez-vous vers l'entrée du village à Mġarr et vérifiez le calendrier des visiteurs avant d'ajouter Skorba à la même sortie.",
+    "walkNote": "Parcourez l'approche publique en direction de l'entrée, lisez la façade du complexe du côté de la vue, puis revenez par la sortie indiquée."
+  },
+  "gnejna-bay": {
+    "history": "La vallée s'ouvre sur une baie de sable formée par les collines et le promontoire situé sous la tour Lippija. La pêche et les loisirs se partagent le littoral.",
+    "observation": "Depuis l'approche de la plage, regardez en arrière pour voir comment la vallée rencontre la mer. Restez sur les pistes établies plutôt que d'utiliser les pentes argileuses comme raccourcis.",
+    "question": "Puis-je voir la tour Lippija sans y monter à pied ?",
+    "answer": "Regardez vers la crête depuis la plage par temps clair. Considérez la visite de la tour comme un itinéraire distinct du côté de Mġarr.",
+    "accessNote": "Conduisez ou marchez sur la route principale depuis Mġarr, en laissant de l'énergie pour la montée du retour. Restez sur la chaussée ou le chemin public au lieu de descendre les pentes argileuses.",
+    "walkNote": "Commencez au bout de la route et suivez le sable vers le promontoire seulement jusqu'à ce que la rive publique reste ferme et dégagée."
+  },
+  "ghajn-tuffieha-bay": {
+    "history": "Les pentes argileuses et les promontoires de cette baie font partie d’un paysage côtier protégé. La descente sépare la plage de la route et donne des vues changeantes sur le rivage.",
+    "observation": "Faites une pause en haut de l'escalier principal avant de descendre. La plate-forme supérieure montre la courbe du sable et la forme du promontoire.",
+    "question": "La vue vaut-elle la peine de s’arrêter sans prendre les escaliers ?",
+    "answer": "Oui. Le palier supérieur constitue le point de vue le plus dégagé pour les visiteurs qui préfèrent éviter la descente.",
+    "accessNote": "Définissez la destination sur Riviera Beach ou sur son escalier supérieur. Emportez de l'eau et prévoyez du temps supplémentaire pour la montée de retour.",
+    "walkNote": "Admirez la baie depuis le palier supérieur, descendez par les marches principales si cela vous convient, puis utilisez le même escalier pour revenir."
+  },
+  "golden-bay": {
+    "history": "Golden Bay est l'une des trois baies voisines de la côte nord-ouest. Sa large façade sablonneuse et son accès au niveau de la route en font une visite différente de l'approche escarpée de Għajn Tuffieħa.",
+    "observation": "Marchez jusqu'au bout du sable pour une vue sur la baie. Sur les pentes molles ou érodées, restez en dessous des chemins publics balisés et à l'écart des bords instables.",
+    "question": "Comment puis-je éviter d’être redirigé vers Riviera Beach ?",
+    "answer": "Choisissez l’entrée de la carte Golden Bay et utilisez sa propre route d’accès. Riviera Beach est la prochaine baie au sud.",
+    "accessNote": "Suivez l'entrée de Golden Bay plutôt que l'escalier menant à Riviera Beach. En haute saison, prévoir du temps pour la circulation à proximité des accès plage.",
+    "walkNote": "Marchez depuis l'accès principal sur le sable et revenez le long de la plage ouverte plutôt que d'emprunter les traces latérales usées dans la pente."
+  },
+  "ghajn-tuffieha-tower": {
+    "history": "La tour est l'un des postes de surveillance côtiers construits sous le règne des Chevaliers. La position du promontoire lui donnait des lignes de vue sur les baies de chaque côté.",
+    "observation": "Étudiez le bloc compact de la tour avant de regarder vers l’extérieur, le long de la côte. Encadrez le bâtiment par rapport à l'approche établie, bien loin du bord.",
+    "question": "Puis-je visiter la tour sans descendre sur l’une ou l’autre des plages ?",
+    "answer": "Oui. Emprunter le chemin de la pointe supérieure et revenir sur la route. Traitez-le comme une visite extérieure.",
+    "accessNote": "Utilisez l'approche du promontoire supérieur depuis le parking public et la zone de bus. Vous pouvez rester en hauteur au lieu de descendre les escaliers de la plage.",
+    "walkNote": "Suivez le sentier face à la côte jusqu'à une vue sûre sur la tour, puis revenez vers la route."
+  },
+  "lippija-tower": {
+    "history": "La tour Lippija appartenait au réseau d'alerte côtière du XVIIe siècle. Sa position de crête au-dessus de Ġnejna explique pourquoi la structure est facilement visible au large.",
+    "observation": "Regardez d'abord la tour de loin pour comprendre sa position au-dessus de la vallée. Utilisez la voie publique pour revenir plutôt que de couper le flanc de la falaise.",
+    "question": "Y a-t-il un itinéraire direct vers la plage depuis la tour ?",
+    "answer": "Prévoyez une approche routière séparée vers la baie de Ġnejna. Ne considérez pas les sentiers escarpés situés sous la tour comme un chemin menant à la plage.",
+    "accessNote": "Choisissez l’épingle de la tour au-dessus de Ġnejna et approchez-vous du côté de Mġarr. Évitez les chemins de champs privés et n'essayez pas de vous connecter par le bord de la falaise.",
+    "walkNote": "Empruntez un chemin clairement public pour accéder à une vue extérieure, puis revenez sur votre itinéraire avant que la lumière ne disparaisse."
+  },
+  "mosta-rotunda": {
+    "history": "L'église du XIXe siècle a emprunté sa forme circulaire monumentale à des modèles classiques. L’incident à la bombe de la Seconde Guerre mondiale est devenu un élément important de l’histoire publique.",
+    "observation": "Placez-vous sous le centre du dôme pour comprendre l'ampleur de l'intérieur. À l’extérieur, traversez la place pour découvrir le portique complet.",
+    "question": "Par où dois-je commencer si mon temps est limité ?",
+    "answer": "Commencez par l'extérieur de la place de la Rotonde, puis vérifiez l'accès des visiteurs à la nef et aux éventuelles zones de musée ou d'abri.",
+    "accessNote": "Arrivez au centre de Mosta et marchez jusqu'à la place. À votre arrivée, distinguez la porte de l’église des entrées des éventuelles zones réservées aux visiteurs.",
+    "walkNote": "Commencez par traverser la place, entrez par la porte réservée aux visiteurs, puis regardez le dôme depuis le centre de la zone de plancher ouverte."
+  },
+  "san-anton-gardens": {
+    "history": "Les jardins se sont développés autour du palais Saint-Antoine et sont ensuite devenus un jardin public. Des allées formelles, des fontaines et des arbres matures confèrent au terrain son caractère distinctif.",
+    "observation": "Suivez les sentiers centraux avant d'explorer les promenades ombragées. Regardez en arrière depuis une fontaine pour capturer plusieurs couches du jardin dans une seule image.",
+    "question": "La visite des jardins inclut-elle le palais présidentiel ?",
+    "answer": "Le jardin public et la résidence présidentielle sont séparés. Suivez les panneaux indiquant les portes du jardin et respectez les contrôles d'accès résidentiels.",
+    "accessNote": "Utilisez la porte du jardin public comme destination au lieu du palais présidentiel. Prévoir du temps de trajet pour les dernières rues à pied.",
+    "walkNote": "Suivez un chemin formel ouvert devant les fontaines, puis faites une boucle à travers l'ombre et revenez par une porte publique signée."
+  },
+  "ta-qali-park": {
+    "history": "Les environs de l’ancien aérodrome de Ta’ Qali ont été adaptés aux loisirs. Le parc national offre désormais un contraste spacieux et ouvert avec les rues denses des villes voisines.",
+    "observation": "Trouvez un tronçon dégagé pour voir la disposition des sentiers et des pelouses, puis utilisez les zones plantées comme toile de fond pour des vues plus rapprochées.",
+    "question": "Le musée de l'aviation fait-il partie de la même entrée du parc ?",
+    "answer": "Considérez le musée comme un arrêt à part. Vérifiez sa propre entrée et ses horaires même si vous visitez les deux en une seule sortie.",
+    "accessNote": "Utilisez le propre accès du parc par la route ou les transports en commun. Vérifiez votre itinéraire de bus ou de marche avant de combiner le parc avec le musée de l'aviation.",
+    "walkNote": "Choisissez d'abord une boucle à travers les pelouses et les sentiers. Ajoutez l'arrêt du musée séparé uniquement si vous avez le temps de vous déplacer entre les entrées."
+  },
+  "aviation-museum": {
+    "history": "Le musée occupe les hangars de l’ancien aérodrome de Ta’ Qali. Ses avions survivants et restaurés montrent comment le rôle de l’aérodrome a changé au fil de la guerre et de l’aviation civile.",
+    "observation": "Regardez au-delà des silhouettes et découvrez des détails tels que les moteurs, les cockpits et la construction. Reculez dans la zone d’observation publique avant de photographier un avion entier.",
+    "question": "Qu’est-ce qu’il y a de mieux à voir lors d’une courte visite ?",
+    "answer": "Choisissez un hangar et lisez les étiquettes des avions au fur et à mesure. Vérifiez quelles zones de restauration sont accessibles avant de planifier un circuit plus long.",
+    "accessNote": "Utilisez la propre entrée du musée de l’air à Ta’ Qali et vérifiez ses horaires avant de marcher depuis un parc ou un arrêt de bus à proximité.",
+    "walkNote": "Commencez dans le hangar accessible et contournez les plus grands écrans. Revenez par les chemins désignés et gardez les espaces de restauration dégagés."
+  },
+  "hagar-qim-mnajdra": {
+    "history": "Le parc contient deux complexes mégalithiques distincts faisant partie du bien en série du patrimoine mondial de Malte. Leurs différentes élévations font du paysage un élément de la visite.",
+    "observation": "Regardez les ouvertures de la façade de Ħaġar Qim, puis comparez la disposition des chambres à Mnajdra. Prévoyez de l’énergie pour le retour en montée.",
+    "question": "Dois-je accéder aux deux complexes depuis le même centre d’accueil ?",
+    "answer": "Oui. Entrez par le centre d'accueil du parc et suivez l'itinéraire balisé jusqu'à Mnajdra après Ħaġar Qim.",
+    "accessNote": "Accédez au centre d'accueil du parc archéologique partagé. La descente vers Mnajdra commence après l’admission, n’utilisez donc pas une destination côtière distincte.",
+    "walkNote": "Visitez Ħaġar Qim avant de descendre, puis faites une pause sur le chemin du retour pour une vue plus large des deux temples."
+  },
+  "blue-grotto": {
+    "history": "L'érosion des vagues le long de la côte calcaire a façonné un groupe de grottes marines. La large arche visible depuis la route n'est qu'une partie de la formation côtière.",
+    "observation": "Depuis le belvédère signé, encadrez l'arche et l'eau en dessous. Lors d'une excursion en bateau, observez l'évolution de la lumière à l'intérieur des ouvertures.",
+    "question": "Le point d'embarquement des bateaux et le point de vue en bord de route sont-ils au même endroit ?",
+    "answer": "Non, le point de vue se trouve au-dessus de la route côtière. Pour les bateaux, suivez les panneaux jusqu'au débarcadère de Wied iż-Żurrieq.",
+    "accessNote": "Utilisez le point de vue en bord de route pour l'arche ou le débarcadère de Wied iż-Żurrieq pour une excursion en bateau. Planifiez le transfert séparément si vous avez l'intention de visiter les deux.",
+    "walkNote": "Commencez par le belvédère et observez l’arche derrière la barrière de sécurité. Continuez jusqu'au débarcadère uniquement si vous prévoyez de prendre le bateau ou de vous promener dans le port."
+  },
+  "ghar-lapsi": {
+    "history": "La petite crique et la cale de halage permettent depuis longtemps d'accéder à la mer en contrebas de Siġġiewi. Le cadre rocheux diffère des plages de sable plus au nord.",
+    "observation": "Commencez au-dessus de la crique pour lire la forme de l’entrée avant de vous approcher de l’eau. Laissez de l'espace autour de la cale de halage et respectez les éventuelles barrières de travaux.",
+    "question": "Puis-je visiter Għar Lapsi sans monter sur les rochers inférieurs ?",
+    "answer": "Oui. Considérez-le comme un point de vue depuis un espace public ouvert et respectez toutes les restrictions d'accès locales.",
+    "accessNote": "Empruntez la route côtière qui descend de Siġġiewi, mais vérifiez les avis d'accès locaux avant de commencer la descente. Prévoyez du temps pour le retour en montée.",
+    "walkNote": "Choisissez le premier point de vue public ouvert sur la crique. Faites demi-tour à chaque fermeture au lieu de descendre les rochers."
+  },
+  "ta-bistra": {
+    "history": "Les catacombes près de Mosta préservent des sépultures taillées dans la roche distinctes des plus grands réseaux de Rabat. Les chambres visibles contribuent à expliquer la propagation des sites funéraires en dehors des anciens centres de peuplement.",
+    "observation": "Recherchez différentes ouvertures et renfoncements dans les chambres que vous pouvez visiter. Évitez de planifier autour d’une photographie intérieure si l’accès est restreint.",
+    "question": "Est-ce un bon arrêt sans rendez-vous n'importe quel jour ?",
+    "answer": "Vérifiez les modalités d’ouverture d’Heritage Malta avant de partir. Visite uniquement par l'entrée autorisée.",
+    "accessNote": "Définissez la destination sur l’entrée de Ta’ Bistra, à l’extérieur du centre de Mosta. Confirmez si le site est ouvert avant de venir de l'arrêt de bus ou du parking.",
+    "walkNote": "Suivre le parcours de visite autorisé jusqu'aux chambres et revenir par le même accès balisé, notamment là où le terrain se rétrécit."
+  },
+  "roman-baths": {
+    "history": "Les bains sont un site archéologique de la période romaine situé à l'intérieur des terres, par rapport à la plage. Les niveaux et la maçonnerie survivants montrent une utilisation différente de la vallée par rapport aux loisirs côtiers d’aujourd’hui.",
+    "observation": "Regardez à partir du périmètre approuvé pour distinguer les pièces et les changements de hauteur du sol. Ne pénétrez pas dans les zones fouillées sauf si une visite autorisée est en cours.",
+    "question": "Les thermes romains se trouvent-ils sur le même parcours que les escaliers de la plage ?",
+    "answer": "Non, les bains se trouvent à l’intérieur des terres, loin du rivage. Suivez la carte individuelle du site archéologique.",
+    "accessNote": "Utilisez le repère intérieur sur la route Għajn Tuffieħa. Si vous le combinez avec une visite à la plage, prévoyez un arrêt séparé avant de descendre vers le rivage.",
+    "walkNote": "Approchez-vous du périmètre autorisé pour avoir une vue sur les vestiges, puis revenez sur la voie publique par où vous êtes venu."
+  }
+}

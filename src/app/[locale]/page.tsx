@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { isNearbyLocale, nearbyLabels } from '@/lib/nearby';
-import { nearbyLinkClass } from '@/components/NearbyGuide';
+import { attractions, describeAttraction, isNearbyLocale, nearbyLabels } from '@/lib/nearby';
+import { GuideSection, nearbyLinkClass } from '@/components/NearbyGuide';
 import { setRequestLocale } from 'next-intl/server';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
@@ -27,6 +27,10 @@ export default async function HomePage({
   const { locale } = await params;
   if (!isNearbyLocale(locale)) notFound();
   setRequestLocale(locale);
+  const t = nearbyLabels(locale);
+  const featured = attractions.filter(({ slug }) =>
+    ['buskett', 'mdina-gate', 'hagar-qim-mnajdra'].includes(slug)
+  );
 
   return (
     <>
@@ -44,11 +48,20 @@ export default async function HomePage({
         <Gallery />
         <Reviews />
         <MapEmbed />
-        <div className="section-padding [background:var(--bg-secondary)]">
-          <div className="mx-auto max-w-5xl">
-            <Link className={nearbyLinkClass} href={`/${locale}/nearby`}>{nearbyLabels(locale).nearby}</Link>
-          </div>
-        </div>
+        <GuideSection title={t.nearbyTrips}>
+          <ul className="mb-6 grid gap-4 sm:grid-cols-3">
+            {featured.map((place) => {
+              const { name, type } = describeAttraction(place, locale);
+              return (
+                <li key={place.slug} className="rounded-xl border p-4 [border-color:var(--border-color)]">
+                  <Link className={nearbyLinkClass} href={`/${locale}/nearby/${place.slug}`}>{name}</Link>
+                  <p className="mt-2 text-sm [color:var(--text-muted)]">{place.town} · {type}</p>
+                </li>
+              );
+            })}
+          </ul>
+          <Link className={nearbyLinkClass} href={`/${locale}/nearby`}>{t.nearby}</Link>
+        </GuideSection>
       </main>
       <Footer />
       <AttractionJsonLd locale={locale} />

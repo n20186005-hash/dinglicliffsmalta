@@ -1,0 +1,298 @@
+{
+  "chapel": {
+    "history": "De kapel staat op de hoge grond van Dingli, vlakbij het radarstation. Het plaatselijke feest brengt parochieaanbidding naar dit verder rustige stuk klifweg.",
+    "observation": "Bestudeer vanaf het voorplein aan de kant van de weg het eenvoudige kalkstenen front en de kleine belopening. Gebruik de verharde kant voor een foto waarop de kerk tegen het open plateau staat.",
+    "question": "Kan ik normaal gesproken de kapel binnengaan?",
+    "answer": "Plan een buitenbezoek. Als de parochie een dienst aankondigt, kom dan vanaf de weg en laat ruimte vrij voor gelovigen op het voorplein.",
+    "accessNote": "Benader via de plateauweg vanuit Dingli en plan de terugreis vóór zonsondergang. De kapel ligt vlakbij het radarstation; gebruik zijn eigen pin om het juiste uiteinde van de kliffen te kiezen.",
+    "walkNote": "Begin op het voorplein en vervolg dan alleen richting het uitzicht waar er een duidelijk openbaar pad op stevige ondergrond is. Keer via dezelfde weg terug naar de weg."
+  },
+  "buskett": {
+    "history": "Buskett ontwikkelde zich als een bosrijk landgoed geassocieerd met het Ridders- en Verdala-paleis. De bomen markeren een zeldzame breuk in het droge, open landbouwlandschap van Malta.",
+    "observation": "Vergelijk de schaduwrijke valleibodem met de drogere randen. Een foto vanaf de monding van een pad kan laten zien hoe snel het bladerdak dichterbij komt.",
+    "question": "Kan ik het paleis vanuit het bos bezoeken?",
+    "answer": "De bospaden bieden uitzicht op het Verdala-paleis. Volg de openbare paden en keer om bij privépoorten.",
+    "accessNote": "Gebruik de bosingang die op de kaart wordt weergegeven en zorg voor extra tijd voor de terugkeer bergopwaarts. De paleispoorten zijn geen kortere weg tussen valleipaden.",
+    "walkNote": "Loop de schaduw in, volg een openbaar valleipad en keer dan terug bij de eerste kruising waar de verdere route onduidelijk wordt."
+  },
+  "verdala": {
+    "history": "Het laat-zestiende-eeuwse paleis werd gebouwd voor grootmeester Hugues Loubenx de Verdalle. De ligging boven Buskett was geschikt als buitenverblijf en jachtgebied.",
+    "observation": "Zoek vanaf een openbaar pad naar het vierkante blok, de hoektorens en het contrast tussen de bleke kalksteen en de bomen eronder.",
+    "question": "Is het paleis geopend als regulier museum?",
+    "answer": "Beschouw het als een buitenstop. Zoek naar afzonderlijk aangekondigde publieke evenementen als je het binnenland wilt bezoeken.",
+    "accessNote": "Gebruik Buskett als startpunt te voet. Als u met de auto komt, controleer dan waar openbaar parkeren is toegestaan ​​voordat u de weg langs het landgoed volgt.",
+    "walkNote": "Geniet eerst van het uitzicht op het paleis boven de bomen. Keer terug via een openbaar pad in het bos in plaats van verder te gaan door een paleispoort."
+  },
+  "cart-ruts": {
+    "history": "Op het Siġġiewi-plateau bevindt zich een van de dichtste sets van gepaarde groeven van Malta. Over hun datum en functie wordt gedebatteerd, wat de fysieke relaties tussen de bezuinigingen bijzonder nuttig maakt.",
+    "observation": "Loop langs de groeven. Let op waar paren elkaar kruisen of uiteenlopen, en gebruik laag zijlicht om hun diepte te laten zien zonder erin te gaan staan.",
+    "question": "Welk schoeisel werkt het beste op het plateau?",
+    "answer": "Draag schoenen met goede grip. De kalksteen is ongelijkmatig en ondiepe groeven zijn bij fel licht moeilijk te zien.",
+    "accessNote": "Stel de bestemming in op Clapham Junction Cart Ruts op het Siġġiewi-plateau. Neem water mee en reken niet op schaduw als je de weg verlaat.",
+    "walkNote": "Volg een paar groeven over de open rots en keer dan terug als de grond kapot gaat of de route niet langer duidelijk is."
+  },
+  "laferla-cross": {
+    "history": "Het kruis op de heuveltop maakt deel uit van het devotionele landschap van Siġġiewi. De ligging nabij de Annunciatiekapel maakt de bergkam tot een centraal punt tijdens lokale religieuze bijeenkomsten.",
+    "observation": "Kijk op een veilig punt op de baan achterom over de trappen, velden en stenen muren. Omlijst het kruis met de rand in plaats van de helling op te lopen.",
+    "question": "Hoe kun je het kruis en de kapel het beste combineren?",
+    "answer": "Beschouw ze als twee stops op dezelfde klim. Bekijk de kapel vanaf de publiekstoegang en volg eventuele slagbomen afzonderlijk.",
+    "accessNote": "Neem de tijd voor de beklimming vanuit Siġġiewi en daal af bij daglicht. Controleer de route rond de kapel op poorten of openbare evenementen voordat u vertrekt.",
+    "walkNote": "Klim richting het kruis, pauzeer waar de route boven de velden uitkomt en keer dan terug langs de klim in plaats van boerderijpaden te testen."
+  },
+  "girgenti": {
+    "history": "Het Girgentipaleis werd in de zeventiende eeuw gebouwd als buitenverblijf voor de inquisiteur. Later werd het een officiële residentie van de premier van Malta.",
+    "observation": "Vanaf de openbare weg oogt het gebouw als een landgoed achter de stadsmuren en tuinen. Een langere lens is nuttiger dan het naderen van de poorten.",
+    "question": "Moet ik een rondleiding door het paleisinterieur plannen?",
+    "answer": "Plan een buitenbezoek langs de weg en vervolg uw weg door de vallei. Controleer de officiële aankondigingen voor elke afzonderlijk aangekondigde open dag.",
+    "accessNote": "Gebruik de paleisbestemming vanuit Siġġiewi en plan een smalle, landelijke aanpak. Houd boerderijingangen, privépoorten en passeerplaatsen vrij.",
+    "walkNote": "Kies een toegestaan uitkijkpunt aan de openbare kant van de grens en gebruik vervolgens de weg waarop u bent aangekomen om uw bezoek voort te zetten."
+  },
+  "st-nicholas": {
+    "history": "De parochiekerk verankert het centrum van Siġġiewi. De imposante kalkstenen verhoging weerspiegelt het belang van de parochiekerk op het Maltese dorpsplein.",
+    "observation": "Steek het plein over om de centrale ingang en de torens samen te zien. Let bij de nadering op de schaalveranderingen tussen de kerk en aangrenzende huizen.",
+    "question": "Wanneer is het plein het gemakkelijkst te fotograferen?",
+    "answer": "Probeer daglicht buiten de diensttijden, wanneer het gemakkelijker is om de hele kerk te bedekken zonder de deur te blokkeren.",
+    "accessNote": "Navigeer naar het parochieplein in plaats van naar een kerk met een soortgelijke naam in een andere plaats. In het dorpscentrum rondt u de route te voet af.",
+    "walkNote": "Begin op het plein voor de volledige voorkant, stap dichterbij voor de gebeeldhouwde deuropening en volg dan de openbare zijstraten terug rond het plein."
+  },
+  "st-pauls-catacombs": {
+    "history": "Deze uit rotsen gehouwen grafkamers lagen buiten de grenzen van het oude Melite. Hun verschillende grafvormen registreren veranderingen in de begrafenispraktijk gedurende meerdere eeuwen.",
+    "observation": "Zoek naar ronde tafels die uit de rots zijn gesneden en vergelijk de indeling van aangrenzende grafkamers. Geef andere bezoekers de ruimte op smalle trappen.",
+    "question": "Is er iets te zien zonder elke trap af te gaan?",
+    "answer": "Begin bij het bezoekerscentrum en kies een overzichtelijke kamerroute. De takken variëren in hoogte en trapdiepte.",
+    "accessNote": "Houd rekening met extra wandeltijd buiten de grens van Mdina, vanaf het busgebied van Rabat. Kies de bezoekersingang aan St Agatha Street.",
+    "walkNote": "Lees het terreinplan voordat u afdaalt en kies één overzichtelijke tak tegelijk. Keer terug naar de ingang als de doorgangen te laag of te steil worden voor uw groep."
+  },
+  "st-agathas-catacombs": {
+    "history": "De attractie combineert een vroegchristelijke begraafplaats en een geschilderde crypte die verband houdt met Sint Agatha. De twee ruimtes tonen verschillende toepassingen van dezelfde ondergrondse setting.",
+    "observation": "Kijk in de crypte hoe de muurschilderingen zich verhouden tot het altaar en het rotsoppervlak. Vergelijk op de begraafplaats de openingen van de grafnissen.",
+    "question": "Is dit dezelfde ingang als de Catacomben van St. Paul?",
+    "answer": "Nee. Gebruik de ingang van het Sint-Agatha-complex en controleer de eigen bezoekregeling voordat u afdaalt.",
+    "accessNote": "Gebruik de Sint-Agatha-complexpin aan de Rabat-kant. Als u het combineert met de nabijgelegen nationale catacombensite, controleer dan eerst beide toegangsadressen.",
+    "walkNote": "Begin met de crypte, als deze open is, en vergelijk vervolgens de geverfde oppervlakken met de grafkamers. Volg de route van de gids terug naar daglicht."
+  },
+  "domvs-romana": {
+    "history": "De overblijfselen vertegenwoordigen een Romeins herenhuis nabij de oude stad Melite. De mozaïeken laten zien hoe een welvarend huishouden de ruimtes organiseerde die werden gebruikt voor het ontvangen van gasten.",
+    "observation": "Bestudeer de randen van de mozaïeken voordat je naar de centrale compositie kijkt. Vergelijk de opgegraven kamers met de indeling op de museumdisplays.",
+    "question": "Kan ik de mozaïeken bekijken zonder de ruïnes zelf te betreden?",
+    "answer": "Gebruik de aangewezen uitkijkpunten van het museum. Ze bieden een heldere blik op de vloeren zonder eroverheen te lopen.",
+    "accessNote": "Loop vanaf de toegangsweg Rabat – Mdina en volg de borden naar het museum. Gebruik de museumpin als bestemming in plaats van het oude stadscentrum.",
+    "walkNote": "Begin met de verklarende displays, ga verder naar het centrale mozaïek en gebruik het kijkpad rond de overige kamers."
+  },
+  "wignacourt-museum": {
+    "history": "Het voormalige kerkelijke gebouw verbindt het erfgoed van het Sint-Pauluskapittel met een ondergronds complex met oorlogsschuilplaatsen.",
+    "observation": "Begin bovengronds met de kamers en de trap en vergelijk vervolgens het afgewerkte interieur met de uit rotsen gehouwen ruimtes eronder.",
+    "question": "Hoe moet ik mijn tijd verdelen tussen het museum en de ondergrondse route?",
+    "answer": "Reserveer tijd voor de collectie voordat u afdaalt en vraag bij de receptie welke ondergrondse secties die dag geopend zijn.",
+    "accessNote": "Loop vanaf de centrale straten van Rabat en richt je op de ingang van het museum in College Street. Bevestig bij de receptie hoe u de ondergrondse secties kunt bereiken.",
+    "walkNote": "Begin met het hoofdgebouw, daal alleen af naar de open ondergrondse ruimtes en eindig vervolgens in de galerijkamers als je nog tijd hebt."
+  },
+  "rabat-basilica": {
+    "history": "De basiliek en de nabijgelegen grot staan centraal in Rabats traditie van Sint-Paulus. Het parochieplein werd een brandpunt van het religieuze leven rond die vereniging.",
+    "observation": "Kijk hoe het brede kerkfront de toegang door de dorpsstraten beëindigt. Houd binnen de circulatie vrij tijdens diensten.",
+    "question": "Kan ik de basiliek en het Wignacourt Museum combineren?",
+    "answer": "Ja. Ze zijn dichtbij genoeg om te voet te bezoeken, maar controleer de kerkdiensten en de museumtoegang afzonderlijk.",
+    "accessNote": "Kies de basiliek in Rabat in je kaartenapp. De kathedraal binnen de muren van Mdina heeft een soortgelijke toewijding maar een andere ingang.",
+    "walkNote": "Maak een kortsluiting rond het plein en betreed tijdens de bezoekerstoegang vanaf de publieke zijde. Reserveer tijd om apart naar het museum te lopen."
+  },
+  "mdina-gate": {
+    "history": "De barokke poort werd in 1724 geopend tijdens de wederopbouw van Mdina door grootmeester Vilhena na de aardbeving van 1693. De eerder geblokkeerde vermelding is ernaast zichtbaar.",
+    "observation": "Bekijk het wapen, de militaire trofeeën en de stenen leeuwen voordat je oversteekt. Draai je om binnen de boog om het uitzicht op de stad te vergelijken.",
+    "question": "Waar kan ik de volledige poort fotograferen zonder de brug te blokkeren?",
+    "answer": "Blijf op de aanloop vóór de brug en laat de bezoekersstroom passeren. De offsetweergave toont ook het aangrenzende fort.",
+    "accessNote": "Gebruik de bushaltes aan de Rabat-kant en steek te voet over naar de brug. Weekenddrukte is het gemakkelijkst te vermijden door ruimte vrij te laten tijdens de nadering.",
+    "walkNote": "Kijk naar de oude opening voordat je oversteekt, ga door de ceremoniële boog en ga dan opzij op het plein voor het uitzicht achterom."
+  },
+  "mdina-cathedral": {
+    "history": "De barokke kathedraal van Lorenzo Gafà verving het middeleeuwse gebouw dat tijdens de aardbeving van 1693 werd beschadigd. De gepaarde torens omlijsten de hoofdtoegang over het plein.",
+    "observation": "Bekijk de façade vanaf de andere kant van het plein en kijk vervolgens naar de marmeren vloer en de koepel als de kathedraal open is.",
+    "question": "Is dit dezelfde Sint-Pauluskerk als de basiliek in Rabat?",
+    "answer": "Nee. Dit is de kathedraal binnen de muren van Mdina. De basiliek van Rabat is een aparte kerk buiten de stad.",
+    "accessNote": "Loop Mdina binnen via de hoofdingang en zorg voor extra tijd op de smalle straatjes als er groepen passeren. Gebruik het kathedraalplein als laatste tussenpunt.",
+    "walkNote": "Bekijk de torens vanaf de overkant van het plein en bezoek vervolgens het toegankelijke interieur. Ga terug naar het plein voordat je verder gaat naar het museum of de bastions."
+  },
+  "natural-history-museum": {
+    "history": "De collectie is gevestigd in het Vilhena-paleis, een barok gebouw dicht bij de hoofdpoort van Mdina. De ligging verbindt de natuurlijke historie van Malta met een van de ceremoniële ingangen van de stad.",
+    "observation": "Kijk naar de overgang van de poort naar de binnenplaats en vergelijk vervolgens de kalksteen buiten met de geologie en fossielen binnenin.",
+    "question": "Waar moet ik prioriteit aan geven bij een kort bezoek?",
+    "answer": "Begin met een gedeelte dat je interesseert, zoals geologie of dieren in het wild, en ga dan terug naar de binnenplaats voor de voorgevel van het paleis.",
+    "accessNote": "Ga te voet Mdina binnen en vind Vilhena Palace net binnen de hoofdingang. Het is een efficiënte eerste stop als u vanuit Rabat arriveert.",
+    "walkNote": "Steek de binnenplaats over, bekijk de displays die u interesseren en ga dan terug naar buiten om de ingang van het paleis bij daglicht te bestuderen."
+  },
+  "palazzo-falson": {
+    "history": "Het huis bewaart lagen van de binnenlandse architectuur en de collectie samengesteld door Olof Gollcher. De kamers zijn klein genoeg om als woonruimtes te dienen in plaats van als grote galerijen.",
+    "observation": "Merk op hoe de binnenplaats licht in het gebouw brengt. Zoek naar het contrast tussen de stenen structuur en het meubilair in elke kamer.",
+    "question": "Kan ik dit toevoegen aan een korte Mdina-wandeling?",
+    "answer": "Ja. Kom binnen via Villegaignon Street en plan het museum als een aparte halte voordat je verder loopt richting de bastions.",
+    "accessNote": "Volg de Villegaignonstraat vanaf de hoofdingang en zoek naar de bezoekersingang van het huis. Houd tijd over voor de wandeling terug naar Rabat als u een bus gebruikt.",
+    "walkNote": "Pauzeer eerst op de binnenplaats en volg dan de open kamers en trappen in de voorgestelde volgorde van het museum."
+  },
+  "carmelite-priory": {
+    "history": "De Karmelieten vestigden zich in de zeventiende eeuw in Mdina. De kerk en priorij laten zowel de publieke als de rustigere gemeenschappelijke kant van die geschiedenis zien.",
+    "observation": "Vergelijk de ingetogen straatgevel met het rijkere interieur. Let tijdens een bezoek op het plafond, het altaar en de verschuiving in de akoestiek.",
+    "question": "Is de priorij nog steeds een religieuze plek?",
+    "answer": "Ja. Gebruik de bezoekersingang en volg het evenementen- en serviceschema van de priorij.",
+    "accessNote": "Loop de oude stad in en gebruik het adres Villegaignon Street. Controleer de dienstregeling van de priorij voordat u een binnenbezoek plant.",
+    "walkNote": "Bekijk de kerkgevel vanaf de straat, bezoek de ruimtes die die dag open zijn en laat tijdens de diensten stille plekken vrij."
+  },
+  "greek-gate": {
+    "history": "De Griekse Poort behoudt een secundaire toegang tot Mdina via de verdedigingsmuren. Het barokke werk staat tegen veel oudere vestingwerken.",
+    "observation": "Pauzeer waar de route buigt om te zien hoe de boog en muren de naderingsrichting bepalen. Controleer de steilheid van de bestrating voordat u afdaalt.",
+    "question": "Kan ik tussen de twee Mdina-poorten lopen?",
+    "answer": "Ja. Gebruik de interne rijstroken en volg de openbare toegangsborden rond eventuele werkzaamheden aan de vestingwerken.",
+    "accessNote": "Benader vanaf de Mdina-rijstroken of de openbaar toegankelijke lagere route en controleer de toegangsmededelingen. Houd rekening met een stuk bergopwaarts, in welke richting u ook kiest.",
+    "walkNote": "Bekijk de bocht in de toegang voordat je onder de boog doorgaat en draai je dan om voor de relatie tussen de poort en de muur."
+  },
+  "chadwick-lakes": {
+    "history": "De vallei heeft een reeks kunstmatige dammen die verband houden met het negentiende-eeuwse waterbeheer. De hoeveelheid stilstaand water verandert met regenval.",
+    "observation": "Zoek het verschil tussen de natuurlijke oevers en de laaggebouwde muren. Een winter- of voorjaarsbezoek kan reflecties en afvoerpatronen laten zien.",
+    "question": "Zijn de meren na een droge periode een bezoek waard?",
+    "answer": "De vallei en de dammen zijn nog steeds zichtbaar. Verwacht een drogere wandeling en plan om terug te keren waar het pad ruig wordt.",
+    "accessNote": "Kies een openbaar toegangspunt tot de vallei op de kaart en controleer de omstandigheden na regen. Vertrouw niet op een doorgang over elke stuw.",
+    "walkNote": "Loop langs de waterloop naar de volgende toegankelijke dam en keer op dezelfde manier terug als een oversteekplaats modderig of onder water staat."
+  },
+  "victoria-lines": {
+    "history": "De negentiende-eeuwse Britse verdedigingslinie gebruikte de natuurlijke helling van Malta om een eilandbarrière te creëren. Binġemma is een onderdeel van een veel langer systeem.",
+    "observation": "Kijk hoe de muren de rots volgen in plaats van dwars door de vallei te lopen. Bekijk de muur vanaf een vast pad en vermijd het beklimmen van oud metselwerk.",
+    "question": "Is het Binġemma-gedeelte geschikt voor een heen-en-weerwandeling?",
+    "answer": "Ja. Gebruik een bekende publieke benadering en traceer deze, vooral als het verdere pad onduidelijk wordt.",
+    "accessNote": "Navigeer naar de sectie Binġemma Gap. De naam Victoria Lines bestrijkt een veel langer gebied, dus een generieke bestemming kan u naar een andere wijk brengen.",
+    "walkNote": "Volg een kort gemarkeerd of duidelijk openbaar segment langs de muur en volg dit vanaf een duidelijk oriëntatiepunt."
+  },
+  "fomm-ir-rih": {
+    "history": "De baai ligt in een ruig kustlandschap waar breuken en erosie de kliffen en de inham hebben gevormd. De Maltese naam verwijst naar de monding van de wind.",
+    "observation": "Zoek naar veranderingen in de hoogte en kleur van de rotsen aan de overkant van de baai. Geniet van het wijdere uitzicht vanaf vaste grond in het binnenland en blijf uit de buurt van de rand van de klif.",
+    "question": "Moet ik alleen voor een foto naar de kust afdalen?",
+    "answer": "Nee. Het bovenste landwaartse zicht toont de vorm van de baai en vermijdt het steile, losse deel van de afdaling.",
+    "accessNote": "Benader via Baħrija en plan uw terugkeer voordat u afgelegen lokale wegen aflegt. Kies een openbaar uitkijkpunt landwaarts voor de meest eenvoudige stop.",
+    "walkNote": "Volg de landinwaartse route naar een stabiel uitkijkpunt en keer dan via dezelfde route terug zonder de steile kustafdaling te proberen."
+  },
+  "skorba": {
+    "history": "Opgravingen in Skorba hebben bewijs opgeleverd van nederzetting vóór de tempelfase. De lage overblijfselen zijn belangrijk vanwege de volgorde die ze behouden, maar ook vanwege hun hoogte.",
+    "observation": "Gebruik de plattegrond- of interpretatiepanelen om eerdere bewoning te onderscheiden van de tempelindeling. Volg het gemarkeerde pad in plaats van tussen stenen te stappen.",
+    "question": "Hoe verschilt een bezoek aan Skorba van Ta’ Ħaġrat?",
+    "answer": "Bij Skorba concentreer je je op de volgorde van nederzettingen en tempelbouw. Bij Ta’ Ħaġrat is de stenen ingang de duidelijkere visuele focus.",
+    "accessNote": "Gebruik de toegangspin in de buurt van Żebbiegħ in plaats van in het centrum van Mġarr. Controleer het openbaar vervoer en het openingsraam samen voordat u op reis gaat.",
+    "walkNote": "Begin bij het interpretatiepunt, vergelijk de lagere overblijfselen met het tempelplan en volg het gemarkeerde pad terug naar buiten."
+  },
+  "ta-hagrat": {
+    "history": "Ta’ Ħaġrat bewaart een megalithisch tempelcomplex in het dorp Mġarr en maakt deel uit van het werelderfgoed van Malta.",
+    "observation": "Benader de gevel langzaam en zie de deuropening binnen de ronding van de buitenmuur. Kijk naar de enorme staanders vanuit het aangewezen kijkgebied.",
+    "question": "Kan ik Ta’ Ħaġrat en Skorba tijdens hetzelfde uitje bezoeken?",
+    "answer": "Ja. Het zijn aparte terreinen met aparte ingangen. Bevestig beide openingsschema's voordat u op reis gaat.",
+    "accessNote": "Ga naar de dorpsingang in Mġarr en bekijk het bezoekersschema voordat je Skorba aan hetzelfde uitje toevoegt.",
+    "walkNote": "Loop via de publiekstoegang richting de entree, lees de voorzijde van het complex vanaf de kijkzijde en keer vervolgens terug via de gemarkeerde uitgang."
+  },
+  "gnejna-bay": {
+    "history": "De vallei komt uit op een zandbaai gevormd door de heuvels en de landtong onder de Lippija-toren. Visserij en recreatie delen de kustlijn.",
+    "observation": "Vanaf het strand kijk je bergopwaarts om te zien hoe de vallei de zee ontmoet. Blijf op de gevestigde paden in plaats van de kleihellingen als sluiproutes te gebruiken.",
+    "question": "Kan ik de Lippija-toren zien zonder ernaartoe te lopen?",
+    "answer": "Kijk bij helder weer vanaf het strand naar de bergkam. Beschouw een torenbezoek als een aparte route vanaf de Mġarr-kant.",
+    "accessNote": "Rijd of loop over de hoofdweg vanuit Mġarr en laat energie over voor de terugklim. Blijf op de rijbaan of het openbare pad in plaats van de kleihellingen af ​​te dalen.",
+    "walkNote": "Begin aan het einde van de weg en volg het zand richting de landtong, tot zover de openbare oever stevig en helder blijft."
+  },
+  "ghajn-tuffieha-bay": {
+    "history": "De kleihellingen en landtongen van deze baai maken deel uit van een beschermd kustlandschap. De afdaling scheidt het strand van de weg en geeft wisselende uitzichten op de kust.",
+    "observation": "Pauzeer bovenaan de hoofdtrap voordat je afdaalt. Het bovenste platform toont de ronding van het zand en de vorm van de landtong.",
+    "question": "Is het uitzicht de moeite waard om te stoppen zonder de trap te nemen?",
+    "answer": "Ja. De bovenste overloop is het duidelijkste uitzichtpunt voor bezoekers die de afdaling liever vermijden.",
+    "accessNote": "Stel de bestemming in op Riviera Beach of de toegang via de bovenste trap. Neem water mee en zorg voor extra tijd voor de terugklim.",
+    "walkNote": "Neem de baai in vanaf de bovenste overloop, daal indien mogelijk af via de hoofdtrap en gebruik dan dezelfde trap terug."
+  },
+  "golden-bay": {
+    "history": "Golden Bay is een van de drie aangrenzende baaien aan de noordwestkust. De brede zandgevel en de toegang vanaf de weg maken het een ander bezoek dan de steile toegang tot Għajn Tuffieħa.",
+    "observation": "Loop naar het einde van het zand voor een uitzicht over de baai. Blijf op zachte of geërodeerde hellingen onder de gemarkeerde openbare paden en uit de buurt van onstabiele randen.",
+    "question": "Hoe voorkom ik dat ik naar Riviera Beach wordt geleid?",
+    "answer": "Kies de Golden Bay-kaartingang en gebruik de eigen toegangsweg. Riviera Beach is de volgende baai in het zuiden.",
+    "accessNote": "Volg de ingang van Golden Bay in plaats van de trap naar Riviera Beach. Houd in het hoogseizoen rekening met het verkeer in de buurt van de strandtoegangen.",
+    "walkNote": "Loop vanaf de hoofdtoegang over het zand en keer terug langs het open strand in plaats van over versleten zijpaden op de helling te lopen."
+  },
+  "ghajn-tuffieha-tower": {
+    "history": "De toren is een van de wachtposten aan de kust die tijdens het bewind van de Ridders zijn gebouwd. Door de landtongpositie waren er zichtlijnen over de baaien aan weerszijden.",
+    "observation": "Bestudeer het compacte blok van de toren voordat je naar buiten kijkt langs de kust. Kadreer het gebouw vanuit de gevestigde aanpak, ver weg van de rand.",
+    "question": "Kan ik de toren bezoeken zonder naar een van beide stranden af te dalen?",
+    "answer": "Ja. Gebruik het bovenste kopakkerpad en keer terug naar de weg. Beschouw het als een buitenbezoek.",
+    "accessNote": "Gebruik de bovenste kopakker vanaf het openbare parkeer- en busgebied. Je kunt op een hoger gelegen terrein blijven in plaats van de strandtrap af te dalen.",
+    "walkNote": "Volg het pad naar de kust slechts tot een veilig zicht op de toren en draai dan terug naar de weg."
+  },
+  "lippija-tower": {
+    "history": "De Lippija-toren maakte deel uit van het zeventiende-eeuwse kustwaarschuwingsnetwerk. De ligging van de nok boven Ġnejna verklaart waarom de constructie offshore goed zichtbaar is.",
+    "observation": "Bekijk de toren eerst van een afstand om de positie ervan boven de vallei te begrijpen. Gebruik de openbare route terug in plaats van de klifkant af te snijden.",
+    "question": "Is er een directe route vanaf de toren naar het strand?",
+    "answer": "Plan een aparte wegtoegang tot de baai van Ġnejna. Beschouw steile paden onder de toren niet als een route naar het strand.",
+    "accessNote": "Kies de torenpin boven Ġnejna en nader vanaf de Mġarr-kant. Vermijd privéveldpaden en probeer niet via de rand van de klif verbinding te maken.",
+    "walkNote": "Gebruik een duidelijk openbaar pad naar een buitenaanzicht en volg uw route voordat het licht vervaagt."
+  },
+  "mosta-rotunda": {
+    "history": "De negentiende-eeuwse kerk ontleent haar monumentale ronde vorm aan klassieke modellen. Het bomincident uit de Tweede Wereldoorlog werd een belangrijk onderdeel van het publieke verhaal.",
+    "observation": "Ga onder het midden van de koepel staan om de schaal van het interieur te begrijpen. Buiten stapt u terug over het plein voor de volledige portiek.",
+    "question": "Waar moet ik beginnen als ik weinig tijd heb?",
+    "answer": "Begin met de buitenkant op Rotunda Square en controleer vervolgens de bezoekerstoegang voor het schip en eventuele museum- of schuilplaatsen.",
+    "accessNote": "Aankomst in het centrum van Mosta en loop naar het plein. Onderscheid bij binnenkomst de kerkdeur van de ingangen voor eventuele aparte bezoekersruimtes.",
+    "walkNote": "Begin aan de overkant van het plein, ga naar binnen via de daarvoor bestemde bezoekersdeur en kijk vervolgens vanuit het midden van het open vloeroppervlak omhoog naar de koepel."
+  },
+  "san-anton-gardens": {
+    "history": "De tuinen ontwikkelden zich rond het San Anton-paleis en werden later een openbare tuin. Formele paden, fonteinen en volwassen bomen geven het terrein zijn onderscheidende karakter.",
+    "observation": "Volg de centrale paden voordat u de schaduwrijke zijwandelingen gaat verkennen. Kijk achterom vanaf een fontein om meerdere lagen van de tuin in één frame vast te leggen.",
+    "question": "Omvat het tuinbezoek het presidentiële paleis?",
+    "answer": "De openbare tuin en de presidentiële residentie zijn gescheiden. Volg de borden voor de tuinpoorten en respecteer de toegangscontroles voor woningen.",
+    "accessNote": "Gebruik de openbare tuinpoort als bestemming in plaats van het presidentiële paleis. Houd rekening met reistijd voor de laatste straten te voet.",
+    "walkNote": "Volg een open formeel pad langs de fonteinen, loop dan door de schaduw en keer terug via een aangegeven openbare poort."
+  },
+  "ta-qali-park": {
+    "history": "De voormalige vliegveldomgeving van Ta 'Qali werd aangepast voor recreatie. Het nationale park biedt nu een ruim open contrast met de dichte straten van nabijgelegen steden.",
+    "observation": "Zoek een open stuk om de indeling van de paden en gazons te zien en gebruik vervolgens beplante gebieden als achtergrond voor een beter zicht.",
+    "question": "Maakt het luchtvaartmuseum deel uit van dezelfde parkingang?",
+    "answer": "Beschouw het museum als een aparte halte. Controleer de eigen ingang en openingstijden, zelfs als u beide in één uitje bezoekt.",
+    "accessNote": "Maak gebruik van de eigen toegang tot het park via de weg of het openbaar vervoer. Controleer uw verdere bus- of wandelroute voordat u het park combineert met het luchtvaartmuseum.",
+    "walkNote": "Kies eerst een lus door de gazons en paden. Voeg de aparte museumstop alleen toe als je tijd hebt om tussen ingangen te bewegen."
+  },
+  "aviation-museum": {
+    "history": "Het museum is gevestigd in hangars op het voormalige vliegveld Ta 'Qali. De overgebleven en gerestaureerde vliegtuigen laten zien hoe de rol van het vliegveld veranderde door oorlog en burgerluchtvaart.",
+    "observation": "Kijk voorbij de silhouetten naar details zoals motoren, cockpits en constructie. Ga even terug naar het openbare kijkgedeelte voordat u een heel vliegtuig fotografeert.",
+    "question": "Wat kun je het beste zien tijdens een kort bezoek?",
+    "answer": "Kies een hangar en lees onderweg de vliegtuiglabels. Controleer welke restauratiegebieden toegankelijk zijn voordat u een langer circuit plant.",
+    "accessNote": "Gebruik de eigen ingang van het luchtmuseum in Ta' Qali en controleer de openingstijden voordat je vanaf een nabijgelegen park of bushalte loopt.",
+    "walkNote": "Begin in de toegankelijke hangar en werk rond de grotere displays. Keer terug via aangewezen paden en houd restauratieruimtes vrij."
+  },
+  "hagar-qim-mnajdra": {
+    "history": "Het park bevat twee verschillende megalithische complexen in Malta's werelderfgoed. Hun verschillende hoogtes maken het landschap onderdeel van het bezoek.",
+    "observation": "Kijk naar de gevelopeningen bij Ħaġar Qim en vergelijk vervolgens de indeling van de kamers in Mnajdra. Geef energie voor de bergopwaartse terugkeer.",
+    "question": "Bereik ik beide complexen vanuit hetzelfde bezoekerscentrum?",
+    "answer": "Ja. Ga het park binnen via het bezoekerscentrum en volg de aangegeven route naar Mnajdra na Ħaġar Qim.",
+    "accessNote": "Navigeer naar het gedeelde bezoekerscentrum van het archeologische park. De route bergafwaarts naar Mnajdra begint na toelating, gebruik dus geen aparte kustbestemming.",
+    "walkNote": "Bekijk Ħaġar Qim voordat je bergafwaarts gaat en pauzeer op de terugweg bergop voor een breder zicht op de twee tempels."
+  },
+  "blue-grotto": {
+    "history": "Golferosie langs de kalkstenen kust vormde een groep zeegrotten. De brede boog die vanaf de weg zichtbaar is, is slechts een deel van de kustformatie.",
+    "observation": "Kadreer vanaf het aangegeven uitkijkpunt de boog en het water eronder. Kijk tijdens een boottocht hoe het licht binnen de openingen verandert.",
+    "question": "Zijn de opstapplaats voor de boot en het uitkijkpunt langs de weg op dezelfde plek?",
+    "answer": "Nee. Het uitkijkpunt ligt boven de kustweg. Voor boten volgt u de borden naar de aanlegsteiger bij Wied iż-Żurrieq.",
+    "accessNote": "Gebruik de uitkijkpunt langs de weg voor de boog of de aanlegsteiger van Wied iż-Żurrieq voor een boottocht. Plan de transfer apart als u van plan bent beide te bezoeken.",
+    "walkNote": "Begin bij het uitkijkpunt en bekijk de boog vanachter de veiligheidsbarrière. Ga alleen door naar de aanlegsteiger als u van plan bent de boot te nemen of rond de haven te lopen."
+  },
+  "ghar-lapsi": {
+    "history": "De kleine inham en scheepshelling bieden lange tijd toegang tot de zee onder Siġġiewi. De rotsachtige omgeving verschilt van de zandstranden verder naar het noorden.",
+    "observation": "Begin boven de baai en lees de vorm van de inham voordat je het water nadert. Laat ruimte rond de scheepshelling en respecteer eventuele werkbarrières.",
+    "question": "Kan ik Għar Lapsi bezoeken zonder op de lagere rotsen te gaan?",
+    "answer": "Ja. Beschouw het als een uitkijkpunt vanuit een open openbare ruimte en volg eventuele lokale toegangsbeperkingen.",
+    "accessNote": "Gebruik de kustweg vanaf Siġġiewi, maar controleer de lokale toegangsborden voordat u aan de afdaling begint. Geef tijd voor de terugkeer bergopwaarts.",
+    "walkNote": "Kies het eerste open openbare uitkijkpunt boven de inham. Draai bij elke afsluiting om in plaats van de rotsen af ​​te dalen."
+  },
+  "ta-bistra": {
+    "history": "In de catacomben bij Mosta zijn uit de rotsen gehouwen graven bewaard die zich onderscheiden van de grotere netwerken in Rabat. De zichtbare kamers helpen de verspreiding van begraafplaatsen buiten oude nederzettingscentra te verklaren.",
+    "observation": "Zoek naar verschillende openingen en uitsparingen in de kamers die u kunt bezoeken. Vermijd het plannen van een interieurfoto als de toegang beperkt is.",
+    "question": "Is dit een goede inloopstop op elke dag?",
+    "answer": "Controleer de openingsregelingen van Heritage Malta voordat u vertrekt. Bezoek alleen via de geautoriseerde ingang.",
+    "accessNote": "Stel de bestemming in op de ingang van Ta 'Bistra buiten het centrum van Mosta. Controleer of de locatie open is voordat u van de bushalte of parkeerplaats komt.",
+    "walkNote": "Volg de geautoriseerde kijkroute naar de kamers en keer terug via dezelfde gemarkeerde toegang, vooral waar de grond smaller wordt."
+  },
+  "roman-baths": {
+    "history": "De baden zijn een archeologische vindplaats uit de Romeinse tijd, landinwaarts vanaf het strand. De overgebleven niveaus en het metselwerk laten een ander gebruik van de vallei zien dan de huidige kustrecreatie.",
+    "observation": "Kijk vanaf de goedgekeurde perimeter om kamers en veranderingen in vloerhoogte te onderscheiden. Ga de uitgegraven gebieden niet binnen, tenzij er een geautoriseerd bezoek plaatsvindt.",
+    "question": "Liggen de Romeinse baden op dezelfde route als de strandtrappen?",
+    "answer": "Nee. De baden liggen landinwaarts, weg van de kustlijn. Volg de individuele kaartinvoer van de archeologische vindplaats.",
+    "accessNote": "Gebruik de markeringspin in het binnenland op de Għajn Tuffieħa-weg. Als je het combineert met een strandbezoek, plan dan een aparte stop voordat je naar de kust gaat.",
+    "walkNote": "Benader de toegestane perimeter voor een zicht over de overblijfselen en keer dan terug naar de openbare weg zoals je gekomen bent."
+  }
+}
