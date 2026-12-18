@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Dingli Cliffs, Malta — Sehenswürdigkeit, Höchster Punkt & Sonnenuntergang",
-    "description": "Besuchen Sie Dingli Cliffs (Ħad-Dingli), den höchsten Punkt Maltas in 253 m Höhe und eine der top Sehenswürdigkeiten. Panoramablick auf das Mittelmeer, Sonnenuntergangsplätze, kostenloser Eintritt, Buslinien und lokales Essen. Planen Sie Ihren Ausflug."
+    "title": "Dingli Cliffs auf Malta | Kapelle, Bus 201 und Sonnenuntergang",
+    "description": "So findest du die Kapelle an der Triq Panoramika, wählst die richtige Richtung für den Bus 201 und kommst vor Einbruch der Dunkelheit zurück."
   },
   "header": {
     "languageSwitch": "Sprache wechseln",
@@ -23,12 +23,12 @@
   },
   "intro": {
     "title": "Entdecken Sie die Dingli Cliffs",
-    "description": "Die Dingli Cliffs sind der höchste natürliche Punkt Maltas und liegen etwa 253 Meter über dem Meeresspiegel. Sie befinden sich im Westen der Insel nahe dem Dorf Dingli und bieten spektakuläre Ausblicke auf das Meer und die Küste. Dieser Ort ist bekannt für seine Panoramen, Sonnenuntergänge und geschützten Naturgebiete.",
+    "description": "Die Dingli Cliffs ziehen sich an Maltas Westküste entlang. Für einen kurzen Blick aufs Meer und die Insel Filfla ist die Magdalenenkapelle an der Triq Panoramika ein guter Ausgangspunkt. Der Ortskern von Dingli liegt weiter im Landesinneren.",
     "visitGuide": {
       "title": "Tipps für den Besuch",
       "items": [
-        "Die beste Reisezeit ist Frühling oder Herbst, wenn das Wetter angenehm ist.",
-        "Unter der Woche zum Sonnenuntergang wählen Sie die Zeit vor dem Sonnenuntergang für die besten Ausblicke.",
+        "Geh zur Haltestelle zurück, solange du den Weg noch gut erkennen kannst.",
+        "Halte Abstand zur Abbruchkante und geh beim Fotografieren nie rückwärts.",
         "Tragen Sie bequeme Schuhe für das Gehen auf natürlichen Pfaden.",
         "Nehmen Sie Wasser und Sonnenschutz mit, besonders im Sommer."
       ]
@@ -41,7 +41,9 @@
         "Geschütztes Natura-2000-Gebiet",
         "Ideal für Sternebeobachtung"
       ]
-    }
+    },
+    "busLink": "Fahrplan und Umleitungen der Linie 201",
+    "chapelLink": "Karte und Weg zur Kapelle"
   },
   "knowledge": {
     "title": "Über die Dingli Cliffs",
@@ -96,7 +98,7 @@
     "bestTimeSummer": "Sommer: Kühler morgens und zum Sonnenuntergang, meiden Sie die Mittagshitze",
     "bestTimeAutumn": "Herbst: Mildes Wetter, ideal zum Wandern",
     "bestTimeWinter": "Winter: Weniger Touristen, unberührte Naturblicke",
-    "tip": "Der Eintritt ist kostenlos. Wir empfehlen einen Besuch unter der Woche für Sternebeobachtung oder Sonnenuntergänge."
+    "tip": "Bei Tageslicht erkennst du Unebenheiten und den Rückweg besser."
   },
   "tickets": {
     "title": "Eintrittsinformationen",
@@ -108,29 +110,29 @@
     "guidedPrice": "Über lokale Reiseveranstalter erhältlich"
   },
   "transport": {
-    "title": "Anreise",
-    "fromCenter": "Vom Zentrum (Mdina/Rabat)",
-    "fromCenterDesc": "Entfernung etwa 3 km von Mdina. Erreichbar mit dem Bus 201 oder 202 oder mit dem Privatwagen.",
-    "fromStation": "Vom Busbahnhof",
-    "fromStationDesc": "Linie 201 ab Valletta/Blaquière oder 202 ab Sliema/Rabat.",
-    "fromAirport": "Vom Flughafen",
-    "fromAirportDesc": "Entfernung etwa 12 km. Wir empfehlen ein Taxi oder Mietwagen nach Dingli.",
-    "publicTransport": "Öffentlicher Verkehr",
-    "publicTransportDesc": "Die Linien 201 und 202 halten in der Nähe des Dorfes Dingli.",
-    "walking": "Zu Fuß",
-    "walkingDesc": "Vom Dorf Dingli aus erreichen Sie die Klippen in wenigen Minuten zu Fuß.",
-    "driving": "Mit dem Auto",
-    "drivingDesc": "Parkplätze in der Nähe der Klippen vorhanden."
+    "title": "Häufige Fragen zum Besuch der Dingli Cliffs",
+    "fromCenter": "Wo starte ich bei wenig Zeit?",
+    "fromCenterDesc": "Orientiere dich an der Magdalenenkapelle bei der Radarstation. Sie ist von der Straße aus zu sehen. Den Meerblick kannst du auch bei geschlossener Kapelle genießen.",
+    "fromStation": "Fährt die Linie 201 ab Valletta?",
+    "fromStationDesc": "Die 201 verkehrt zwischen Rabat und Ajruport. Suche ab Valletta eine Verbindung mit Umstieg in Rabat und plane Zeit für den Weg zur Haltestelle ein. Vom Dorf Dingli aus musst du noch zur Küste laufen.",
+    "fromAirport": "Welcher Bus fährt ab dem Flughafen?",
+    "fromAirportDesc": "Nimm die Linie 201 Richtung Rabat. Ab Rabat fährst du Richtung Ajruport. Vergleiche in der Tallinja-App die Lage der Haltestelle Maddalena mit der Kapelle und prüfe mögliche Umleitungen.",
+    "publicTransport": "Wie komme ich nach Sonnenuntergang zurück?",
+    "publicTransportDesc": "Suche vor dem Spaziergang die Haltestelle für die Rückfahrt und prüfe, mit welchem Bus du deinen Anschluss noch erreichst. Fährt er zu früh, kehre früher um oder vereinbare eine Abholung an der Kapelle.",
+    "walking": "Ist der Weg mit Rollstuhl oder Kinderwagen geeignet?",
+    "walkingDesc": "Achte zwischen Haltestelle und Aussichtspunkt auf Bordsteine, Gefälle und Platz zum Wenden. Im felsigen Gelände ist ein stufenloser Weg nicht garantiert. Bleib auf festem, ebenem Boden abseits des Verkehrs.",
+    "driving": "Wo kann ich mich abholen lassen?",
+    "drivingDesc": "Teile den Standort der Kapelle an der Triq Panoramika. Wähle eine erlaubte Haltemöglichkeit abseits von Kurven und Bushaltestellen. Warte landeinwärts außerhalb der Fahrbahn."
   },
   "route": {
-    "title": "Empfohlene Route",
-    "overview": "Gehen Sie entlang der Klippen und genießen Sie die Naturlandschaft.",
+    "title": "Kurzer Spaziergang ab der Kapelle",
+    "overview": "Nimm denselben Weg zurück. Wie weit du gehst, hängt vom Tageslicht und der Abfahrtszeit des Busses ab.",
     "steps": [
-      "Starten Sie vom Parkplatz nahe dem Zentrum des Dorfes Dingli",
-      "Gehen Sie auf dem Hauptpfad entlang der Klippen",
-      "Erreichen Sie den Punkt mit dem besten Blick auf das Mittelmeer",
-      "Erkunden Sie die Gegend von Maqluba (eingestürztes Sinkloch)",
-      "Beenden Sie mit einem unvergesslichen Sonnenuntergang"
+      "Speichere die Haltestelle oder den Treffpunkt, bevor du die Straße verlässt.",
+      "Suche einen festen Standplatz mit freiem Meerblick und viel Abstand zur Kante.",
+      "Lass Kinder direkt neben dir auf der Landseite gehen und bleib hinter Mauern und Absperrungen.",
+      "Nutze für Filfla den Zoom. Bei nassem Fels oder Böen, die dich aus dem Gleichgewicht bringen, geh ins Landesinnere zurück.",
+      "Geh zurück, solange du den Boden gut siehst. Kürze nicht über Felder ab."
     ]
   },
   "photoSpots": {

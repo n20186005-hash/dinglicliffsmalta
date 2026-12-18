@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Dingli Cliffs, Malta — Il Punto Piu Alto e Il Miglior Tramonto",
-    "description": "Visita Dingli Cliffs (Ħad-Dingli), il punto più alto di Malta a 253m. Viste panoramiche sul Mediterraneo, tramonti, accesso gratuito, linee di autobus e ristoranti locali."
+    "title": "Dingli Cliffs, Malta | Cappella, autobus 201 e tramonto",
+    "description": "Come raggiungere la cappella su Triq Panoramika, scegliere la direzione del 201 e rientrare dalle scogliere di Dingli prima che faccia buio."
   },
   "header": {
     "languageSwitch": "Cambia lingua",
@@ -23,12 +23,12 @@
   },
   "intro": {
     "title": "Scopri le Dingli Cliffs",
-    "description": "Le Dingli Cliffs sono il punto naturale più alto di Malta, con un'altitudine di circa 253 metri sul livello del mare. Si trovano nella parte occidentale dell'isola, vicino al villaggio di Dingli, e offrono vedute spettacolari del mare e della costa. Questo luogo è famoso per il suo panorama, i tramonti e le aree naturali protette.",
+    "description": "Le scogliere di Dingli si estendono lungo la costa occidentale di Malta. Per una breve sosta con vista sul mare e su Filfla punta alla cappella di Santa Maria Maddalena su Triq Panoramika. Il centro di Dingli è più all’interno.",
     "visitGuide": {
       "title": "Consigli per la Visita",
       "items": [
-        "Il momento migliore per visitare è la primavera o l'autunno quando il clima è piacevole.",
-        "Durante la settimana al tramonto, scegli l'ora prima del calar del sole per le vedute più belle.",
+        "Torna alla fermata finché si distingue bene il sentiero.",
+        "Mantieni le distanze dal precipizio e non indietreggiare per scattare foto.",
         "Indossa scarpe comode per camminare sui sentieri naturali.",
         "Porta acqua e protezione solare specialmente durante l'estate."
       ]
@@ -41,7 +41,9 @@
         "Zona protetta Natura 2000",
         "Luogo ideale per l'osservazione delle stelle"
       ]
-    }
+    },
+    "busLink": "Orari e deviazioni del 201",
+    "chapelLink": "Mappa e indicazioni per la cappella"
   },
   "knowledge": {
     "title": "Informazioni sulle Dingli Cliffs",
@@ -96,7 +98,7 @@
     "bestTimeSummer": "Estate: Più fresco al mattino e al tramonto, evitare le ore calde",
     "bestTimeAutumn": "Autunno: Clima mite, ideale per passeggiate",
     "bestTimeWinter": "Inverno: Meno turisti, vedute pure della natura",
-    "tip": "Non c'è biglietto d'ingresso. È consigliato visitare durante la settimana per osservare le stelle o i tramonti."
+    "tip": "Con la luce del giorno è più facile riconoscere il terreno e la via del ritorno."
   },
   "tickets": {
     "title": "Informazioni sui Biglietti",
@@ -108,29 +110,29 @@
     "guidedPrice": "Disponibili tramite operatori turistici locali"
   },
   "transport": {
-    "title": "Come Arrivare",
-    "fromCenter": "Dal Centro (Mdina/Rabat)",
-    "fromCenterDesc": "Distanza di circa 3km da Mdina. Puoi arrivare con gli autobus 201 o 202, o in auto privata.",
-    "fromStation": "Dalla Stazione degli Autobus",
-    "fromStationDesc": "La linea 201 da Valletta/Blaquière o 202 da Sliema/Rabat.",
-    "fromAirport": "Dall'Aeroporto",
-    "fromAirportDesc": "Distanza di circa 12km. È consigliato prendere un taxi o un'auto a noleggio per Dingli.",
-    "publicTransport": "Trasporto Pubblico",
-    "publicTransportDesc": "Le linee 201 e 202 si fermano vicino a Dingli Village.",
-    "walking": "A Piedi",
-    "walkingDesc": "Passeggiata da Dingli Village alle scogliere in pochi minuti.",
-    "driving": "In Auto",
-    "drivingDesc": "Parcheggio disponibile vicino all'area delle scogliere."
+    "title": "Domande frequenti sulla visita a Dingli",
+    "fromCenter": "Da dove comincio se ho poco tempo?",
+    "fromCenterDesc": "Cerca la cappella di Santa Maria Maddalena vicino alla stazione radar. La riconosci dalla strada e puoi ammirare il mare anche quando la cappella è chiusa.",
+    "fromStation": "Il 201 parte da La Valletta?",
+    "fromStationDesc": "Il 201 collega Rabat e Ajruport. Da La Valletta cerca una coincidenza a Rabat e calcola il tempo per trovare la fermata. Dal paese di Dingli resta un tratto a piedi fino alla costa.",
+    "fromAirport": "Quale autobus prendo in aeroporto?",
+    "fromAirportDesc": "Prendi il 201 verso Rabat. Da Rabat la direzione è Ajruport. Nell’app Tallinja confronta la fermata Maddalena con la posizione della cappella e controlla eventuali deviazioni.",
+    "publicTransport": "Come rientro dopo il tramonto?",
+    "publicTransportDesc": "Prima di incamminarti individua la fermata di ritorno e l’ultima corsa utile per la coincidenza. Se parte troppo presto, anticipa il rientro o prenota un passaggio vicino alla cappella.",
+    "walking": "Si può arrivare in carrozzina o con il passeggino?",
+    "walkingDesc": "Verifica cordoli, pendenze e spazio di manovra tra la fermata e il panorama. Sul terreno roccioso non è garantito un percorso senza gradini. Scegli un fondo piano e compatto lontano dal traffico.",
+    "driving": "Dove posso farmi venire a prendere?",
+    "drivingDesc": "Invia la posizione della cappella su Triq Panoramika. Concorda un punto dove sia consentito fermarsi, lontano da curve e fermate. Aspetta sul lato interno, fuori dalla carreggiata."
   },
   "route": {
-    "title": "Itinerario Consigliato",
-    "overview": "Passeggiata lungo le scogliere e goditi le vedute naturalistiche.",
+    "title": "Breve passeggiata dalla cappella",
+    "overview": "Ritorna per la stessa strada. Decidi quanto proseguire in base alla luce e all’orario dell’autobus.",
     "steps": [
-      "Inizia dal parcheggio vicino al centro di Dingli Village",
-      "Cammina lungo il sentiero principale lungo le scogliere",
-      "Raggiungi il punto con la vista più bella sul Mar Mediterraneo",
-      "Esplora l'area della Maqluba (dolina collassata)",
-      "Concludi con il tramonto che non dimenticherai"
+      "Salva la posizione della fermata o del punto d’incontro prima di lasciare la strada.",
+      "Scegli un punto stabile con vista aperta sul mare, ben lontano dal ciglio.",
+      "Tieni i bambini accanto a te sul lato interno e non oltrepassare muretti o barriere.",
+      "Per fotografare Filfla usa lo zoom. Se le raffiche ti sbilanciano o la roccia è bagnata, allontanati dal precipizio.",
+      "Ripercorri il tragitto con la luce del giorno senza tagliare per i campi."
     ]
   },
   "photoSpots": {

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Dingli Cliffs, Malta — Highest Point & Best Sunset Views",
-    "description": "Visit Dingli Cliffs (Ħad-Dingli), the highest point in Malta at 253m. Panoramic Mediterranean views, sunset spots, free access, bus routes and local dining. Plan your trip."
+    "title": "Dingli Cliffs, Malta | Chapel viewpoint, bus 201 & sunset",
+    "description": "Find the chapel on Triq Panoramika, choose the right direction on bus 201 and plan a short walk back from Dingli Cliffs before dark."
   },
   "header": {
     "languageSwitch": "Switch language",
@@ -23,12 +23,12 @@
   },
   "intro": {
     "title": "Discover Dingli Cliffs",
-    "description": "Dingli Cliffs are the highest natural point in Malta, with an altitude of approximately 253 meters above sea level. Located on the western part of the island near the village of Dingli, they offer spectacular views of the sea and coastline. This location is famous for its panorama, sunsets, and protected natural areas.",
+    "description": "Dingli Cliffs stretch along Malta’s west coast. For a short visit with views of the sea and Filfla, start by St Mary Magdalene Chapel on Triq Panoramika. A pin for Dingli village takes you inland.",
     "visitGuide": {
       "title": "Visit Tips",
       "items": [
-        "The best time to visit is spring or autumn when the weather is pleasant.",
-        "During the week at sunset, choose the time before sunset for the best views.",
+        "Plan to be back at your stop while you can still see the path.",
+        "Keep well back from the edge. Never step backwards to frame a photo.",
         "Wear comfortable shoes for walking on natural paths.",
         "Bring water and sun protection especially during summer."
       ]
@@ -41,7 +41,9 @@
         "Natura 2000 protected area",
         "Ideal for stargazing"
       ]
-    }
+    },
+    "busLink": "201 timetable and diversions",
+    "chapelLink": "Chapel map and directions"
   },
   "knowledge": {
     "title": "About Dingli Cliffs",
@@ -96,7 +98,7 @@
     "bestTimeSummer": "Summer: Cooler at morning and sunset, avoid midday heat",
     "bestTimeAutumn": "Autumn: Mild weather, ideal for walking",
     "bestTimeWinter": "Winter: Fewer tourists, pure nature views",
-    "tip": "There is no entrance fee. It is recommended to visit during the week for stargazing or sunsets."
+    "tip": "Daylight is best for checking the ground and finding your way back."
   },
   "tickets": {
     "title": "Admission Information",
@@ -108,29 +110,29 @@
     "guidedPrice": "Available through local tourism operators"
   },
   "transport": {
-    "title": "How to Get Here",
-    "fromCenter": "From Center (Mdina/Rabat)",
-    "fromCenterDesc": "Distance of about 3km from Mdina. You can reach by bus 201 or 202, or by private car.",
-    "fromStation": "From Bus Station",
-    "fromStationDesc": "Line 201 from Valletta/Blaquière or 202 from Sliema/Rabat.",
-    "fromAirport": "From Airport",
-    "fromAirportDesc": "Distance of about 12km. It is recommended to take a taxi or rental car to Dingli.",
-    "publicTransport": "Public Transport",
-    "publicTransportDesc": "Lines 201 and 202 stop near Dingli Village.",
-    "walking": "Walking",
-    "walkingDesc": "Walk from Dingli Village to the cliffs in a few minutes.",
-    "driving": "Driving",
-    "drivingDesc": "Parking available near the cliff area."
+    "title": "Visiting Dingli Cliffs: six common questions",
+    "fromCenter": "Where do I start for a short visit?",
+    "fromCenterDesc": "Look for St Mary Magdalene Chapel near the radar station. Use the chapel as a landmark from the road. You can enjoy the view even when the building is closed.",
+    "fromStation": "Can I take the 201 from Valletta?",
+    "fromStationDesc": "The 201 runs between Rabat and Ajruport. From Valletta, plan a connection in Rabat and allow time to find the onward stop. A bus to Dingli village leaves a separate walk to the coast.",
+    "fromAirport": "Which bus leaves the airport?",
+    "fromAirportDesc": "Look for 201 towards Rabat. From Rabat take the opposite direction, Ajruport. Check Maddalena against the chapel pin in the Tallinja app and read any diversion notices.",
+    "publicTransport": "How do I get back after sunset?",
+    "publicTransportDesc": "Before you walk, locate the stop for your return direction and check the last useful departure, including any connection. If it leaves too early, shorten the visit or arrange a pickup by the chapel in advance.",
+    "walking": "Can I use a wheelchair or pushchair?",
+    "walkingDesc": "Check the stretch from your stop to the viewpoint for kerbs, slopes and room to turn. A step-free route across the rocky ground is not assured. Stick to firm, level ground away from traffic.",
+    "driving": "Where can a driver meet me?",
+    "drivingDesc": "Agree on the chapel on Triq Panoramika and share the pin. Pick a legal stopping place clear of bends and bus stops. Wait on the inland side away from moving cars."
   },
   "route": {
-    "title": "Recommended Route",
-    "overview": "Walk along the cliffs and enjoy the natural views.",
+    "title": "A short walk from the chapel",
+    "overview": "Follow the same route out and back. Let daylight and your return bus determine how far you go.",
     "steps": [
-      "Start from the parking near Dingli Village center",
-      "Walk along the main path along the cliffs",
-      "Reach the point with the best view of the Mediterranean Sea",
-      "Explore the Maqluba area (collapsed sinkhole)",
-      "Conclude with an unforgettable sunset"
+      "Save your stop or pickup point before leaving the road.",
+      "Find a firm, open spot with a sea view well back from the drop.",
+      "Keep children beside you on the inland side. Leave walls and barriers between you and the edge.",
+      "Use zoom for Filfla. If gusts affect your balance or the rock is wet, head inland.",
+      "Retrace your steps while the ground is visible. Avoid shortcuts through fields."
     ]
   },
   "photoSpots": {

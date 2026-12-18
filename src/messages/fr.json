@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Dingli Cliffs, Malte — Attractions : Point le Plus Haut & Coucher de Soleil",
-    "description": "Visitez Dingli Cliffs (Ħad-Dingli), le point le plus haut de Malte à 253 m. Vues panoramiques sur la Méditerranée, spots de coucher de soleil, accès gratuit, lignes de bus et restaurants locaux. Que voir à Malte : planifiez votre visite."
+    "title": "Falaises de Dingli à Malte | Chapelle, bus 201 et coucher de soleil",
+    "description": "Repérez la chapelle sur Triq Panoramika, choisissez le bon sens du bus 201 et prévoyez le retour des falaises de Dingli avant la nuit."
   },
   "header": {
     "languageSwitch": "Changer de langue",
@@ -23,12 +23,12 @@
   },
   "intro": {
     "title": "Découvrez les Dingli Cliffs",
-    "description": "Les Dingli Cliffs sont le point naturel le plus haut de Malte, s'élevant à environ 253 mètres au-dessus du niveau de la mer. Situées dans l'ouest de l'île près du village de Dingli, elles offrent une vue spectaculaire sur la mer et la côte. Ce lieu est célèbre pour son panorama, ses couchers de soleil et ses zones naturelles protégées.",
+    "description": "Les falaises de Dingli longent la côte ouest de Malte. Pour une courte halte face à la mer et à Filfla, visez la chapelle Sainte-Marie-Madeleine sur Triq Panoramika. Le village de Dingli se trouve plus à l’intérieur des terres.",
     "visitGuide": {
       "title": "Conseils de visite",
       "items": [
-        "La meilleure période pour visiter est le printemps ou l'automne, quand le temps est agréable.",
-        "En semaine au coucher du soleil, choisissez le moment avant le coucher pour les meilleures vues.",
+        "Rejoignez l’arrêt tant que vous distinguez encore le chemin.",
+        "Gardez vos distances avec le vide et ne reculez jamais pour cadrer une photo.",
         "Portez des chaussures confortables pour marcher sur les sentiers naturels.",
         "Emportez de l'eau et une protection solaire, surtout en été."
       ]
@@ -41,7 +41,9 @@
         "Zone protégée Natura 2000",
         "Idéal pour l'observation des étoiles"
       ]
-    }
+    },
+    "busLink": "Horaires et déviations du 201",
+    "chapelLink": "Carte et accès à la chapelle"
   },
   "knowledge": {
     "title": "À propos des Dingli Cliffs",
@@ -96,7 +98,7 @@
     "bestTimeSummer": "Été : Plus frais le matin et au coucher du soleil, évitez la chaleur de midi",
     "bestTimeAutumn": "Automne : Temps doux, idéal pour marcher",
     "bestTimeWinter": "Hiver : Moins de touristes, vues nature préservées",
-    "tip": "L'entrée est gratuite. Nous recommandons une visite en semaine pour l'observation des étoiles ou les couchers de soleil."
+    "tip": "De jour, on repère plus facilement les irrégularités du sol et le chemin du retour."
   },
   "tickets": {
     "title": "Informations d'entrée",
@@ -108,29 +110,29 @@
     "guidedPrice": "Disponibles auprès des opérateurs touristiques locaux"
   },
   "transport": {
-    "title": "Comment venir",
-    "fromCenter": "Du centre (Mdina/Rabat)",
-    "fromCenterDesc": "Distance d'environ 3 km de Mdina. Accessible par bus 201 ou 202, ou en voiture privée.",
-    "fromStation": "De la gare routière",
-    "fromStationDesc": "Ligne 201 depuis Valletta/Blaquière ou 202 depuis Sliema/Rabat.",
-    "fromAirport": "De l'aéroport",
-    "fromAirportDesc": "Distance d'environ 12 km. Un taxi ou une voiture de location est recommandé pour rejoindre Dingli.",
-    "publicTransport": "Transports publics",
-    "publicTransportDesc": "Les lignes 201 et 202 s'arrêtent près du village de Dingli.",
-    "walking": "À pied",
-    "walkingDesc": "Marchez du village de Dingli jusqu'aux falaises en quelques minutes.",
-    "driving": "En voiture",
-    "drivingDesc": "Stationnement disponible près des falaises."
+    "title": "Questions fréquentes sur la visite de Dingli",
+    "fromCenter": "Par où commencer si je dispose de peu de temps ?",
+    "fromCenterDesc": "Cherchez la chapelle Sainte-Marie-Madeleine près de la station radar. Elle sert de repère depuis la route et vous pouvez profiter du panorama même si elle est fermée.",
+    "fromStation": "Le 201 part-il de La Valette ?",
+    "fromStationDesc": "Le 201 relie Rabat à Ajruport. Depuis La Valette, cherchez une correspondance à Rabat et prévoyez du temps pour trouver l’arrêt. Depuis le village de Dingli, il reste un trajet à pied jusqu’à la côte.",
+    "fromAirport": "Quel bus prendre à l’aéroport ?",
+    "fromAirportDesc": "Prenez le 201 vers Rabat. Depuis Rabat, choisissez la direction Ajruport. Dans l’application Tallinja, situez l’arrêt Maddalena par rapport à la chapelle et vérifiez les déviations.",
+    "publicTransport": "Comment rentrer après le coucher du soleil ?",
+    "publicTransportDesc": "Avant la balade, repérez l’arrêt du retour et le dernier départ compatible avec votre correspondance. S’il est trop tôt, écourtez la visite ou réservez une voiture près de la chapelle.",
+    "walking": "Peut-on venir en fauteuil roulant ou avec une poussette ?",
+    "walkingDesc": "Entre l’arrêt et le point de vue, vérifiez les bordures, la pente et la place pour faire demi-tour. Sur les rochers, un accès sans marches n’est pas garanti. Restez sur un sol ferme et plat à l’écart des voitures.",
+    "driving": "Où donner rendez-vous au chauffeur ?",
+    "drivingDesc": "Envoyez la position de la chapelle sur Triq Panoramika. Choisissez un emplacement où l’arrêt est autorisé, loin des virages et des arrêts de bus. Attendez côté terre, hors de la chaussée."
   },
   "route": {
-    "title": "Itinéraire recommandé",
-    "overview": "Marchez le long des falaises et profitez des paysages naturels.",
+    "title": "Petite balade depuis la chapelle",
+    "overview": "Revenez par le même chemin. Adaptez la distance à la lumière restante et à l’heure du bus.",
     "steps": [
-      "Démarrez du parking près du centre du village de Dingli",
-      "Empruntez le sentier principal le long des falaises",
-      "Atteignez le point avec la meilleure vue sur la mer Méditerranée",
-      "Explorez la zone de Maqluba (effondrement karstique)",
-      "Terminez par un coucher de soleil inoubliable"
+      "Enregistrez la position de l’arrêt ou du rendez-vous avant de quitter la route.",
+      "Choisissez un sol stable avec une vue dégagée sur la mer, loin du bord.",
+      "Gardez les enfants près de vous côté terre et restez derrière les murets et barrières.",
+      "Pour photographier Filfla, utilisez le zoom. Si les rafales vous déséquilibrent ou si la roche est humide, éloignez-vous du bord.",
+      "Revenez tant que le sol est bien visible, sans couper à travers les champs."
     ]
   },
   "photoSpots": {

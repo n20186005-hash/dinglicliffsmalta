@@ -1,6 +1,8 @@
-import { useTranslations, useMessages } from 'next-intl';
+import Link from 'next/link';
+import { useLocale, useTranslations, useMessages } from 'next-intl';
 
 export default function Intro() {
+  const locale = useLocale();
   const t = useTranslations('intro');
   const tOff = useTranslations('officialManagement');
   const messages = useMessages() as any;
@@ -19,11 +21,15 @@ export default function Intro() {
         <div className="w-12 h-0.5 mb-8" style={{ background: 'var(--accent)' }} />
 
         <p
-          className="text-lg leading-relaxed mb-12"
+          className="text-lg leading-relaxed mb-4"
           style={{ color: 'var(--text-secondary)' }}
         >
           {t('description')}
         </p>
+        <div className="mb-12 flex flex-wrap gap-x-6 gap-y-3 underline underline-offset-4">
+          <Link href={`/${locale}/nearby/chapel`}>{t('chapelLink')}</Link>
+          <a href="https://www.publictransport.com.mt/route/201/">{t('busLink')}</a>
+        </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <div

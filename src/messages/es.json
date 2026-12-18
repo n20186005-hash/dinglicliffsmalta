@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Acantilados de Dingli, Malta — El Punto Más Alto y El Mejor Atardecer",
-    "description": "Visita los Acantilados de Dingli (Ħad-Dingli), el punto más alto de Malta a 253m. Vistas panorámicas del Mediterráneo, atardeceres, acceso gratuito, rutas de autobús y comida local."
+    "title": "Acantilados de Dingli, Malta | Capilla, autobús 201 y atardecer",
+    "description": "Localiza la capilla en Triq Panoramika, elige el sentido del autobús 201 y organiza la vuelta desde los acantilados de Dingli antes de que oscurezca."
   },
   "header": {
     "languageSwitch": "Cambiar idioma",
@@ -23,12 +23,12 @@
   },
   "intro": {
     "title": "Descubre los Acantilados de Dingli",
-    "description": "Los Acantilados de Dingli son el punto natural más alto de Malta, con una altitud de aproximadamente 253 metros sobre el nivel del mar. Situados en la parte occidental de la isla cerca del pueblo de Dingli, ofrecen vistas espectaculares del mar y la costa. Este lugar es famoso por su panorama, atardeceres y áreas naturales protegidas.",
+    "description": "Los acantilados de Dingli recorren la costa occidental de Malta. Para una visita corta con vistas al mar y a Filfla, busca la capilla de Santa María Magdalena en Triq Panoramika. El pueblo de Dingli queda tierra adentro.",
     "visitGuide": {
       "title": "Consejos de Visita",
       "items": [
-        "La mejor época para visitar es la primavera o el otoño cuando el clima es agradable.",
-        "Durante la semana al atardecer, elija la hora antes de la puesta del sol para las mejores vistas.",
+        "Vuelve a la parada mientras aún distingas el camino.",
+        "Mantente lejos del borde y nunca retrocedas para encuadrar una foto.",
         "Lleve zapatos cómodos para caminar por senderos naturales.",
         "Lleve agua y protección solar, especialmente durante el verano."
       ]
@@ -41,7 +41,9 @@
         "Área protegida Natura 2000",
         "Lugar ideal para observar las estrellas"
       ]
-    }
+    },
+    "busLink": "Horarios y desvíos del 201",
+    "chapelLink": "Mapa y acceso a la capilla"
   },
   "knowledge": {
     "title": "Sobre los Acantilados de Dingli",
@@ -96,7 +98,7 @@
     "bestTimeSummer": "Verano: Más fresco por las mañanas y atardeceres, evite el calor del mediodía",
     "bestTimeAutumn": "Otoño: Clima templado, ideal para caminar",
     "bestTimeWinter": "Invierno: Menos turistas, vistas puras de la naturaleza",
-    "tip": "No hay tarifa de entrada. Se recomienda visitar durante la semana para observar las estrellas o los atardeceres."
+    "tip": "Con luz de día es más fácil ver los desniveles y reconocer el camino de vuelta."
   },
   "tickets": {
     "title": "Información de Entradas",
@@ -108,29 +110,29 @@
     "guidedPrice": "Disponibles a través de operadores turísticos locales"
   },
   "transport": {
-    "title": "Cómo Llegar",
-    "fromCenter": "Desde el Centro (Mdina/Rabat)",
-    "fromCenterDesc": "Distancia de unos 3 km desde Mdina. Se puede llegar en el autobús 201 o 202, o en coche privado.",
-    "fromStation": "Desde la Estación de Autobuses",
-    "fromStationDesc": "Línea 201 desde La Valeta/Blaquière o 202 desde Sliema/Rabat.",
-    "fromAirport": "Desde el Aeropuerto",
-    "fromAirportDesc": "Distancia de unos 12 km. Se recomienda tomar un taxi o un coche de alquiler hasta Dingli.",
-    "publicTransport": "Transporte Público",
-    "publicTransportDesc": "Las líneas 201 y 202 tienen paradas cerca del pueblo de Dingli.",
-    "walking": "A Pie",
-    "walkingDesc": "Camine desde el pueblo de Dingli hasta los acantilados en unos pocos minutos.",
-    "driving": "En Coche",
-    "drivingDesc": "Aparcamiento disponible cerca de la zona de los acantilados."
+    "title": "Preguntas frecuentes sobre la visita a Dingli",
+    "fromCenter": "¿Por dónde empiezo si tengo poco tiempo?",
+    "fromCenterDesc": "Busca la capilla de Santa María Magdalena junto a la estación de radar. Se distingue desde la carretera y puedes disfrutar de las vistas aunque esté cerrada.",
+    "fromStation": "¿Sale el 201 de La Valeta?",
+    "fromStationDesc": "El 201 une Rabat y Ajruport. Desde La Valeta busca una conexión en Rabat y reserva tiempo para localizar la parada. Si llegas al pueblo de Dingli, aún tendrás que caminar hasta la costa.",
+    "fromAirport": "¿Qué autobús tomo en el aeropuerto?",
+    "fromAirportDesc": "Toma el 201 hacia Rabat. Desde Rabat, elige el sentido Ajruport. En la aplicación Tallinja compara la ubicación de la parada Maddalena con la de la capilla y consulta posibles desvíos.",
+    "publicTransport": "¿Cómo vuelvo después de la puesta de sol?",
+    "publicTransportDesc": "Antes de caminar, localiza la parada de vuelta y la última salida que te permita hacer el transbordo. Si sale demasiado pronto, acorta la visita o acuerda de antemano que te recojan junto a la capilla.",
+    "walking": "¿Se puede llegar en silla de ruedas o con carrito de bebé?",
+    "walkingDesc": "Comprueba los bordillos, la pendiente y el espacio para girar desde la parada hasta el mirador. En la zona rocosa no se garantiza un recorrido sin escalones. Elige terreno firme y llano lejos del tráfico.",
+    "driving": "¿Dónde puede recogerme un coche?",
+    "drivingDesc": "Comparte la ubicación de la capilla en Triq Panoramika. Elige un lugar donde esté permitido parar, lejos de curvas y paradas de autobús. Espera fuera de la calzada, hacia el interior."
   },
   "route": {
-    "title": "Ruta Recomendada",
-    "overview": "Camine a lo largo de los acantilados y disfrute de las vistas naturales.",
+    "title": "Paseo corto desde la capilla",
+    "overview": "Vuelve por el mismo camino. Decide hasta dónde llegar según la luz que quede y la hora del autobús.",
     "steps": [
-      "Comience desde el aparcamiento cerca del centro del pueblo de Dingli",
-      "Camine por el sendero principal a lo largo de los acantilados",
-      "Llegue al punto con la mejor vista del Mar Mediterráneo",
-      "Explore el área de Maqluba (sumidero colapsado)",
-      "Concluya con un atardecer inolvidable"
+      "Guarda la ubicación de la parada o del punto de encuentro antes de dejar la carretera.",
+      "Busca un lugar firme con vistas despejadas al mar, lejos del precipicio.",
+      "Lleva a los niños a tu lado, hacia el interior, y no cruces muros ni barreras.",
+      "Usa el zoom para fotografiar Filfla. Si las ráfagas te desequilibran o la roca está mojada, aléjate del borde.",
+      "Regresa mientras distingas el suelo y evita los atajos por los campos."
     ]
   },
   "photoSpots": {

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Dingli Cliffs, Malta — Bezienswaardigheden, Hoogste Punt & Zonsondergang",
-    "description": "Bezoek Dingli Cliffs (Ħad-Dingli), het hoogste punt van Malta op 253 m. Panoramisch uitzicht op de Middellandse Zee, zonsondergangsplekken, gratis toegang, buslijnen en lokale eetgelegenheden. Wat te zien op Malta: plan uw bezoek."
+    "title": "Dingli Cliffs op Malta | Kapel, bus 201 en zonsondergang",
+    "description": "Vind de kapel aan Triq Panoramika, kies de juiste richting voor bus 201 en plan de terugweg vanaf de kliffen van Dingli voor het donker wordt."
   },
   "header": {
     "languageSwitch": "Taal wijzigen",
@@ -23,12 +23,12 @@
   },
   "intro": {
     "title": "Ontdek de Dingli Cliffs",
-    "description": "De Dingli Cliffs zijn het hoogste natuurlijke punt van Malta, op ongeveer 253 meter boven zeeniveau. Ze liggen in het westen van het eiland nabij het dorp Dingli en bieden spectaculaire uitzichten op de zee en de kust. Deze locatie is beroemd om zijn panorama, zonsondergangen en beschermde natuurgebieden.",
+    "description": "De kliffen van Dingli liggen aan de westkust van Malta. Voor een kort bezoek met uitzicht op zee en Filfla begin je bij de kapel van Maria Magdalena aan Triq Panoramika. Het dorp Dingli ligt verder landinwaarts.",
     "visitGuide": {
       "title": "Bezoektips",
       "items": [
-        "De beste tijd om te bezoeken is de lente of herfst, wanneer het weer aangenaam is.",
-        "Doordeweeks bij zonsondergang kiest u het moment vóór zonsondergang voor de beste uitzichten.",
+        "Loop terug naar de halte zolang je het pad nog goed kunt zien.",
+        "Blijf ruim uit de buurt van de rand en stap nooit achteruit voor een foto.",
         "Draag comfortabele schoenen om over de natuurlijke paden te lopen.",
         "Neem water en zonnebescherming mee, vooral in de zomer."
       ]
@@ -41,7 +41,9 @@
         "Beschermd Natura 2000-gebied",
         "Ideaal voor sterrenkijken"
       ]
-    }
+    },
+    "busLink": "Dienstregeling en omleidingen van bus 201",
+    "chapelLink": "Kaart en route naar de kapel"
   },
   "knowledge": {
     "title": "Over de Dingli Cliffs",
@@ -96,7 +98,7 @@
     "bestTimeSummer": "Zomer: Koeler 's ochtends en bij zonsondergang, vermijd de middaghitte",
     "bestTimeAutumn": "Herfst: Zacht weer, ideaal om te wandelen",
     "bestTimeWinter": "Winter: Minder toeristen, ongerepte natuurzichten",
-    "tip": "De toegang is gratis. We raden een bezoek doordeweeks aan voor sterrenkijken of zonsondergangen."
+    "tip": "Bij daglicht zie je oneffenheden beter en herken je de terugweg."
   },
   "tickets": {
     "title": "Toegangsinformatie",
@@ -108,29 +110,29 @@
     "guidedPrice": "Beschikbaar via lokale touroperators"
   },
   "transport": {
-    "title": "Hoe hier te komen",
-    "fromCenter": "Vanuit het centrum (Mdina/Rabat)",
-    "fromCenterDesc": "Afstand ongeveer 3 km van Mdina. Bereikbaar met bus 201 of 202, of met de auto.",
-    "fromStation": "Vanaf het busstation",
-    "fromStationDesc": "Lijn 201 vanaf Valletta/Blaquière of 202 vanaf Sliema/Rabat.",
-    "fromAirport": "Vanaf de luchthaven",
-    "fromAirportDesc": "Afstand ongeveer 12 km. Een taxi of huurauto naar Dingli wordt aanbevolen.",
-    "publicTransport": "Openbaar vervoer",
-    "publicTransportDesc": "Lijn 201 en 202 stoppen nabij het dorp Dingli.",
-    "walking": "Lopend",
-    "walkingDesc": "Loop van het dorp Dingli in een paar minuten naar de kliffen.",
-    "driving": "Met de auto",
-    "drivingDesc": "Parkeren beschikbaar nabij de kliffen."
+    "title": "Veelgestelde vragen over Dingli Cliffs",
+    "fromCenter": "Waar begin ik als ik weinig tijd heb?",
+    "fromCenterDesc": "Zoek de kapel van Maria Magdalena bij het radarstation. Je ziet de kapel vanaf de weg en kunt ook van het uitzicht genieten als de deur dicht is.",
+    "fromStation": "Vertrekt bus 201 uit Valletta?",
+    "fromStationDesc": "Bus 201 rijdt tussen Rabat en Ajruport. Plan vanuit Valletta een overstap in Rabat en neem tijd om de halte te vinden. Vanaf het dorp Dingli moet je nog naar de kust lopen.",
+    "fromAirport": "Welke bus neem ik vanaf het vliegveld?",
+    "fromAirportDesc": "Neem bus 201 richting Rabat. Vanuit Rabat kies je richting Ajruport. Kijk in de Tallinja-app waar halte Maddalena ligt ten opzichte van de kapel en controleer of er omleidingen zijn.",
+    "publicTransport": "Hoe kom ik na zonsondergang terug?",
+    "publicTransportDesc": "Zoek vooraf de halte voor de terugrit en kijk met welke bus je nog kunt overstappen. Vertrekt die te vroeg, keer dan eerder om of spreek vooraf af dat iemand je bij de kapel ophaalt.",
+    "walking": "Kan ik er met een rolstoel of kinderwagen komen?",
+    "walkingDesc": "Let tussen de halte en het uitzichtpunt op stoepranden, hellingen en ruimte om te keren. Over de rotsen is een route zonder treden niet gegarandeerd. Blijf op vlakke, stevige grond uit de buurt van verkeer.",
+    "driving": "Waar kan ik me laten ophalen?",
+    "drivingDesc": "Deel de locatie van de kapel aan Triq Panoramika. Kies een plek waar stoppen is toegestaan, uit de buurt van bochten en bushaltes. Wacht aan de landzijde buiten de rijbaan."
   },
   "route": {
-    "title": "Aanbevolen route",
-    "overview": "Wandel langs de kliffen en geniet van de natuurlijke uitzichten.",
+    "title": "Korte wandeling vanaf de kapel",
+    "overview": "Loop langs dezelfde weg terug. Laat het daglicht en de vertrektijd van de bus bepalen hoe ver je gaat.",
     "steps": [
-      "Begin bij de parkeerplaats nabij het centrum van het dorp Dingli",
-      "Volg het hoofdpad langs de kliffen",
-      "Bereik het punt met het beste uitzicht op de Middellandse Zee",
-      "Verken het gebied van Maqluba (ingestort zinkgat)",
-      "Eindig met een onvergetelijke zonsondergang"
+      "Sla de locatie van de halte of ontmoetingsplek op voordat je de weg verlaat.",
+      "Kies een stevige plek met vrij uitzicht op zee, ruim voor de rand.",
+      "Houd kinderen naast je aan de landzijde en blijf achter muurtjes en hekken.",
+      "Zoom in voor een foto van Filfla. Loop landinwaarts als windvlagen je uit balans brengen of de rotsen nat zijn.",
+      "Keer terug zolang je de grond goed ziet en steek geen akkers over."
     ]
   },
   "photoSpots": {

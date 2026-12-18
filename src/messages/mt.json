@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Dingli Cliffs, Malta — L-ogħla Punt u L-aqwa Post għat-Tempesta tax-Xemx",
-    "description": "Żur Dingli Cliffs (Ħad-Dingli), l-ogħla punt f'Malta sa 253m. Veduti panoramiki tal-Mediterran, postijiet għat-tempesta tax-xemx, aċċess b'xejn, linji tal-bus u ikel lokali."
+    "title": "L-Irdum ta’ Ħad-Dingli | Il-kappella, tal-linja 201 u nżul ix-xemx",
+    "description": "Sib il-kappella fi Triq Panoramika, agħżel id-direzzjoni t-tajba tar-rotta 201 u ppjana r-ritorn mill-irdum qabel jidlam."
   },
   "header": {
     "languageSwitch": "Ibdel il-lingwa",
@@ -23,12 +23,12 @@
   },
   "intro": {
     "title": "Skopri d-Dingli Cliffs",
-    "description": "Id-Dingli Cliffs huma l-ogħla punt naturali f'Malta, b'altitudni ta' madwar 253 metru 'l fuq mil-livell tal-baħar. Jinsabu fil-parti tal-punent tal-gżira, ħdejn il-villaġġ ta' Dingli, u joffru veduti spettakolari tal-baħar u tal-kosta. Dan il-post huwa magħruf għall-panorama tiegħu, il-fażanatura, u l-żoni naturali protetti.",
+    "description": "L-irdum ta’ Ħad-Dingli jestendi tul il-kosta tal-punent ta’ Malta. Għal waqfa qasira b’veduta tal-baħar u ta’ Filfla, ibda mill-kappella ta’ Santa Marija Maddalena fi Triq Panoramika. Iċ-ċentru tar-raħal jinsab aktar ’il ġewwa.",
     "visitGuide": {
       "title": "Temiżuri għaż-Żjara",
       "items": [
-        "L-aħjar ħin biex iżżur huma l-żiffa jew l-istaġun tan-niżla tal-weraq billi t-temp huwa pjaċevoli.",
-        "Fil-ġimgħa ta' filgħaxija, tingħażel il-ħin qabel il-niżla tax-xemx għall-veduti l-isbaħ.",
+        "Erġa’ lura lejn il-waqfa waqt li tkun għadek tara l-mogħdija sew.",
+        "Żomm ’il bogħod minn xifer l-irdum u tersaqx lura biex tieħu ritratt.",
         "Iġbor żraben komdi għad-dawrien fuq il-passiġġati naturali.",
         "Ħu il-ma u l-protezzjoni tax-xemx speċjalment matul is-sajf."
       ]
@@ -41,7 +41,9 @@
         "Żona protetta Natura 2000",
         "Post ideali għall-osservazzjoni tal-istilel"
       ]
-    }
+    },
+    "busLink": "Ħinijiet u devjazzjonijiet tar-rotta 201",
+    "chapelLink": "Mappa u direzzjonijiet għall-kappella"
   },
   "knowledge": {
     "title": "Dwar id-Dingli Cliffs",
@@ -96,7 +98,7 @@
     "bestTimeSummer": "Sajf: Iktar frisk filgħodu u filgħaxija, evita n-noħla",
     "bestTimeAutumn": "Harifa: Temp ħlejvi, ideali għall-mixja",
     "bestTimeWinter": "Xitwa: Inqas turisti, veduti sħaħ tan-natura",
-    "tip": "M'hemmx ħlas għax-xkupilja. Huwa rakkomandat iżżur waqt iż-żiffa biex tar l-istilel jew il-ġranet."
+    "tip": "Fid-dawl tal-jum tara aħjar fejn qed tirfes u tagħraf it-triq lura."
   },
   "tickets": {
     "title": "Informazzjoni dwar id-Dħul",
@@ -108,29 +110,29 @@
     "guidedPrice": "Disponibbli minn operaturi tat-turiżmu lokali"
   },
   "transport": {
-    "title": "Kif Wasalna Hawn",
-    "fromCenter": "Miċ-Ċentru (Mdina/Rabat)",
-    "fromCenterDesc": "Distanza ta' madwar 3km minn Mdina. Tista' tilħaq bil-karozza tal-linja 201 jew 202, jew bil-karozza privata.",
-    "fromStation": "Mill-Istazzjon tal-Karozzi tal-Linja",
-    "fromStationDesc": "Il-linja 201 minn Valletta/Blaquière jew 202 minn Sliema/Rabat.",
-    "fromAirport": "Mill-Ajruport",
-    "fromAirportDesc": "Distanza ta' madwar 12km. Huwa rakkomandat li tieħu taxi jew karozza tal-kiri sa Dingli.",
-    "publicTransport": "Trasport Pubbliku",
-    "publicTransportDesc": "Il-linji 201 u 202 jieqfu ħdejn Dingli Village.",
-    "walking": "Mixja",
-    "walkingDesc": "Kapuljat minn Dingli Village saċ-Cliffs fi ftit minuti.",
-    "driving": "Sejħa",
-    "drivingDesc": "Parking disponibbli ħdejn iż-żona tal-irdumijiet."
+    "title": "Mistoqsijiet komuni dwar iż-żjara fl-irdum",
+    "fromCenter": "Minn fejn nibda jekk ftit għandi ħin?",
+    "fromCenterDesc": "Fittex il-kappella ta’ Santa Marija Maddalena ħdejn l-istazzjon tar-radar. Tista’ taraha mit-triq u tgawdi l-veduta tal-baħar anki jekk il-kappella tkun magħluqa.",
+    "fromStation": "Nista’ naqbad il-201 mill-Belt Valletta?",
+    "fromStationDesc": "Ir-rotta 201 tgħaqqad ir-Rabat mal-Ajruport. Mill-Belt ippjana li tibdel tal-linja fir-Rabat u ħalli ħin biex issib il-waqfa. Mir-raħal ta’ Ħad-Dingli jkun għad fadallek mixja sal-kosta.",
+    "fromAirport": "Liema karozza tal-linja naqbad mill-ajruport?",
+    "fromAirportDesc": "Aqbad il-201 lejn ir-Rabat. Mir-Rabat agħżel id-direzzjoni Ajruport. Fl-app Tallinja ara fejn tinsab il-waqfa Maddalena meta mqabbla mal-kappella u ċċekkja jekk hemmx devjazzjonijiet.",
+    "publicTransport": "Kif nerġa’ lura wara nżul ix-xemx?",
+    "publicTransportDesc": "Qabel titlaq għall-mixja, sib il-waqfa tar-ritorn u l-aħħar vjaġġ li jħallik tlaħħaq mal-konnessjoni. Jekk jitlaq kmieni wisq, qassar il-mixja jew ftiehem minn qabel biex jiġbruk ħdejn il-kappella.",
+    "walking": "Nista’ nasal b’siġġu tar-roti jew bi pram?",
+    "walkingDesc": "Ara jekk hemmx bankini għoljin, inklinazzjonijiet u spazju biex iddur bejn il-waqfa u l-post minn fejn tara l-baħar. Fuq il-blat m’hemmx garanzija ta’ passaġġ bla turġien. Agħżel art soda u ċatta ’l bogħod mit-traffiku.",
+    "driving": "Fejn nista’ niltaqa’ max-xufier?",
+    "drivingDesc": "Ibgħat il-post tal-kappella fi Triq Panoramika. Agħżel post fejn tista’ tieqaf bil-karozza skont ir-regoli, ’il bogħod mil-liwjiet u mill-waqfiet. Stenna fuq in-naħa tal-art, barra mill-karreġġjata."
   },
   "route": {
-    "title": "Rotta Rakkomandata",
-    "overview": "Saħħa mixja mal-irdumijiet u gawdi l-veduti naturalistiti.",
+    "title": "Mixja qasira mill-kappella",
+    "overview": "Erġa’ lura mill-istess triq. Iddeċiedi kemm se timxi skont id-dawl li fadal u l-ħin tat-tluq tal-karozza tal-linja.",
     "steps": [
-      "Ibda mill-parking ħdejn iċ-ċentru ta' Dingli Village",
-      "Mixja tul il-passiġġata prinċipali mal-irdumijiet",
-      "Resaq fil-punt fejn hemm il-veduta tal-aqwa tal-baħar Mediterran",
-      "Esplora ż-żona tal-Maqluba (fossa kollassata)",
-      "Imla l-ħin fil-ġdid bid-dawl tax-xemx li ma jinbidel"
+      "Qabel titlaq mit-triq, issejvja l-post tal-waqfa jew fejn se jiġbruk.",
+      "Agħżel post sod b’veduta miftuħa tal-baħar, ’il bogħod minn xifer l-irdum.",
+      "Żomm lit-tfal maġenbek fuq in-naħa tal-art u taqbiżx ħitan jew barrieri.",
+      "Uża ż-żum biex tieħu ritratt ta’ Filfla. Jekk ir-riħ itellfek il-bilanċ jew il-blat ikun imxarrab, ersaq ’il ġewwa.",
+      "Erġa’ lura waqt li għadek tara l-art sew u tqassarx it-triq mill-għelieqi."
     ]
   },
   "photoSpots": {

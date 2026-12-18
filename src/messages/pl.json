@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Dingli Cliffs, Malta — Atrakcje, Najwyższy Punkt i Zachód Słońca",
-    "description": "Odwiedź Dingli Cliffs (Ħad-Dingli) — najwyższy punkt Malty (253 m n.p.m.) i jedna z najlepszych atrakcji, co zobaczyć na Malcie. Panoramiczne widoki na Morze Śródziemne, punkty zachodu słońca, bezpłatny wstęp, linie autobusowe i lokalne jedzenie. Zaplanuj wycieczkę."
+    "title": "Klify Dingli na Malcie | Kaplica, autobus 201 i zachód słońca",
+    "description": "Znajdź kaplicę przy Triq Panoramika, sprawdź kierunek autobusu 201 i zaplanuj powrót z klifów Dingli przed zmrokiem."
   },
   "header": {
     "languageSwitch": "Zmień język",
@@ -23,12 +23,12 @@
   },
   "intro": {
     "title": "Odkryj Dingli Cliffs",
-    "description": "Dingli Cliffs to najwyższy naturalny punkt Malty, wznoszący się na wysokość około 253 metrów nad poziomem morza. Położone w zachodniej części wyspy niedaleko wsi Dingli, oferują spektakularne widoki na morze i wybrzeże. To miejsce słynie z panoramy, zachodów słońca i chronionych obszarów przyrody.",
+    "description": "Klify Dingli ciągną się wzdłuż zachodniego wybrzeża Malty. Na krótki postój z widokiem na morze i wyspę Filfla wybierz okolice kaplicy św. Marii Magdaleny przy Triq Panoramika. Centrum Dingli leży w głębi lądu.",
     "visitGuide": {
       "title": "Wskazówki na wizytę",
       "items": [
-        "Najlepsza pora na wizytę to wiosna lub jesień, gdy pogoda jest przyjemna.",
-        "W tygodniu o zachodzie słońca wybierz moment przed zachodem, aby uzyskać najlepsze widoki.",
+        "Wróć na przystanek, póki dobrze widać drogę.",
+        "Zachowaj duży odstęp od krawędzi i nie cofaj się podczas robienia zdjęć.",
         "Noś wygodne buty do chodzenia po naturalnych ścieżkach.",
         "Zabierz wodę i ochronę przeciwsłoneczną, szczególnie latem."
       ]
@@ -41,7 +41,9 @@
         "Obszar chroniony Natura 2000",
         "Idealne do obserwacji gwiazd"
       ]
-    }
+    },
+    "busLink": "Rozkład jazdy i objazdy linii 201",
+    "chapelLink": "Mapa i dojście do kaplicy"
   },
   "knowledge": {
     "title": "O Dingli Cliffs",
@@ -96,7 +98,7 @@
     "bestTimeSummer": "Lato: Chłodniej rano i o zachodzie słońca, unikaj południowego upału",
     "bestTimeAutumn": "Jesień: Łagodna pogoda, idealna do spacerów",
     "bestTimeWinter": "Zima: Mniej turystów, czyste widoki natury",
-    "tip": "Wstęp jest bezpłatny. Zalecamy wizytę w ciągu tygodnia, by obserwować gwiazdy lub zachody słońca."
+    "tip": "Za dnia łatwiej dostrzec nierówności terenu i rozpoznać drogę powrotną."
   },
   "tickets": {
     "title": "Informacje o wstępie",
@@ -108,29 +110,29 @@
     "guidedPrice": "Dostępne u lokalnych operatorów turystycznych"
   },
   "transport": {
-    "title": "Jak się dostać",
-    "fromCenter": "Z centrum (Mdina/Rabat)",
-    "fromCenterDesc": "Odległość około 3 km od Mdiny. Dojazd autobusem 201 lub 202 albo prywatnym samochodem.",
-    "fromStation": "Z dworca autobusowego",
-    "fromStationDesc": "Linia 201 z Valletta/Blaquière lub 202 z Sliema/Rabat.",
-    "fromAirport": "Z lotniska",
-    "fromAirportDesc": "Odległość około 12 km. Zalecamy taksówkę lub wynajem samochodu do Dingli.",
-    "publicTransport": "Transport publiczny",
-    "publicTransportDesc": "Linia 201 i 202 zatrzymują się niedaleko wsi Dingli.",
-    "walking": "Pieszo",
-    "walkingDesc": "Spacer z wsi Dingli do klifów zajmuje kilka minut.",
-    "driving": "Samochodem",
-    "drivingDesc": "Parking dostępny w pobliżu klifów."
+    "title": "Częste pytania o wizytę na klifach Dingli",
+    "fromCenter": "Od czego zacząć krótki spacer?",
+    "fromCenterDesc": "Znajdź kaplicę św. Marii Magdaleny przy stacji radarowej. Widać ją z drogi, a widok na morze można podziwiać także wtedy, gdy kaplica jest zamknięta.",
+    "fromStation": "Czy autobus 201 odjeżdża z Valletty?",
+    "fromStationDesc": "Linia 201 kursuje między Rabatem a lotniskiem Ajruport. Z Valletty zaplanuj przesiadkę w Rabacie i zostaw czas na znalezienie przystanku. Z miejscowości Dingli do wybrzeża trzeba jeszcze dojść pieszo.",
+    "fromAirport": "Który autobus wybrać na lotnisku?",
+    "fromAirportDesc": "Wsiądź do autobusu 201 w kierunku Rabatu. Z Rabatu wybierz kierunek Ajruport. W aplikacji Tallinja sprawdź położenie przystanku Maddalena względem kaplicy i komunikaty o objazdach.",
+    "publicTransport": "Jak wrócić po zachodzie słońca?",
+    "publicTransportDesc": "Przed spacerem znajdź przystanek powrotny i ostatni kurs, który pozwoli zdążyć na przesiadkę. Jeśli odjeżdża za wcześnie, skróć spacer lub wcześniej umów odbiór przy kaplicy.",
+    "walking": "Czy można dojechać wózkiem dziecięcym lub inwalidzkim?",
+    "walkingDesc": "Sprawdź krawężniki, nachylenie i miejsce na zawrócenie między przystankiem a punktem widokowym. Na skałach nie ma gwarancji przejazdu bez stopni. Wybierz równe, twarde podłoże z dala od ruchu drogowego.",
+    "driving": "Gdzie umówić się z kierowcą?",
+    "drivingDesc": "Prześlij lokalizację kaplicy przy Triq Panoramika. Wybierz miejsce, gdzie wolno się zatrzymać, z dala od zakrętów i przystanków. Poczekaj poza jezdnią, od strony lądu."
   },
   "route": {
-    "title": "Rekomendowana trasa",
-    "overview": "Idź wzdłuż klifów i ciesz się widokami natury.",
+    "title": "Krótki spacer od kaplicy",
+    "overview": "Wróć tą samą drogą. Długość spaceru dostosuj do godziny odjazdu autobusu i ilości światła dziennego.",
     "steps": [
-      "Zacznij od parkingu w pobliżu centrum wsi Dingli",
-      "Idź główną ścieżką wzdłuż klifów",
-      "Dotrzyj do punktu z najlepszym widokiem na Morze Śródziemne",
-      "Odkryj okolicę Maqluba (zapadlisko)",
-      "Zakończ niezapomnianym zachodem słońca"
+      "Zapisz lokalizację przystanku lub miejsca spotkania, zanim zejdziesz z drogi.",
+      "Znajdź stabilne miejsce z widokiem na morze, daleko od krawędzi.",
+      "Prowadź dzieci tuż przy sobie od strony lądu. Nie przekraczaj murków ani barierek.",
+      "Fotografując wyspę Filfla, użyj zoomu. Jeśli wiatr utrudnia utrzymanie równowagi lub skały są mokre, wycofaj się w głąb lądu.",
+      "Wróć, gdy podłoże jest jeszcze dobrze widoczne. Nie skracaj drogi przez pola."
     ]
   },
   "photoSpots": {
