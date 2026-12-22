@@ -1,9 +1,10 @@
 'use client';
 
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 
 export default function TicketsSection() {
   const t = useTranslations('tickets');
+  const locale = useLocale();
 
   return (
     <section className="section-padding" style={{ background: 'var(--bg-secondary)' }}>
@@ -74,9 +75,27 @@ export default function TicketsSection() {
             <line x1="12" y1="16" x2="12" y2="12"/>
             <line x1="12" y1="8" x2="12.01" y2="8"/>
           </svg>
-          <div>
+          <div className="min-w-0 flex-1">
             <p className="font-medium" style={{ color: 'var(--text-primary)' }}>{t('guided')}</p>
             <p className="text-sm" style={{ color: 'var(--text-secondary)' }}>{t('guidedPrice')}</p>
+            {locale === 'en' && (
+              <div className="mt-4">
+                <p className="text-sm mb-3" style={{ color: 'var(--text-secondary)' }}>
+                  Optional half-day guided tour of Mdina, Dingli Cliffs and San Anton Gardens, with transfers.
+                </p>
+                <a
+                  href="https://www.viator.com/tours/Mdina/Mdina-Dingli-Cliffs-and-San-Anton-Gardens-Half-Day-Guided-Tour-with-Transfers/d60460-6089P37?pid=P00339361&amp;mcid=42383&amp;medium=link&amp;campaign=dingli"
+                  rel="sponsored"
+                  className="inline-flex min-h-12 w-full sm:w-auto items-center justify-center rounded-lg px-5 py-3 text-center font-semibold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+                  style={{ background: 'var(--accent)', color: 'white' }}
+                >
+                  View the guided tour on Viator
+                </a>
+                <p className="mt-3 text-sm" style={{ color: 'var(--text-secondary)' }}>
+                  If you book through this link, we may earn a commission. Viator handles bookings and its privacy policy applies on its site.
+                </p>
+              </div>
+            )}
           </div>
         </div>
       </div>
